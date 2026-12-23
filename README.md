@@ -3,6 +3,7 @@
 묻는 언어마다 AI 1위가 달라요. 일본이나 미국 매장에서 장을 보는 한국인이 품목을 고르면, 그 나라 말로 AI에게 물었을 때 추천받은 제품을 보여주고, 직원에게 보여줄 현지어 이름을 화면 가득 띄워 줍니다.
 
 - 바로 써 보기: https://otherpick.pages.dev
+- 시연 영상(53초): https://www.youtube.com/watch?v=3SGObpmO8Uk
 - 일본 45개, 미국 41개 품목 (2026년 12월판)
 - 출처: [GenRank.com](https://www.genrank.com). 순위 옆마다 그 데이터가 나온 GenRank 페이지와 측정 주를 적었습니다.
 - GenRank.com 개발·영상 공모전 2027 개발 트랙 참가작, 참가번호 0403
@@ -95,6 +96,8 @@ cd web && npm run prep && npm run build
 - 화면 문구 다듬기: Gemini, Claude
 - 품목 그림: 이미지 생성 모델. 실제 제품 모습이 아닙니다.
 - 고칠 점 찾기: GPT, Claude, Gemini에게 대회 심사 기준으로 채점하게 하고 지적받은 곳을 고쳤습니다.
+
+시연 영상은 배포한 사이트를 녹화해 Claude로 편집했고, 목소리는 Gemini TTS입니다.
 
 글꼴은 [Pretendard](https://github.com/orioncactus/pretendard), BIZ UDPGothic, Overpass를 썼습니다. 모두 SIL Open Font License 1.1입니다.
 
