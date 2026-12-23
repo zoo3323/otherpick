@@ -1,0 +1,34 @@
+---
+// 제품 하나짜리 화면. 링크를 받은 사람이 열자마자 직원에게 보여줄 수 있다.
+import Base from '../../../layouts/Base.astro';
+import Station from '../../../components/Station.astro';
+import OtherRow from '../../../components/OtherRow.astro';
+import { books } from '../../../lib/site.js';
+import { COUNTRIES } from '../../../lib/countries.js';
+import { productSeo } from '../../../lib/seo.js';
+import { t } from '../../../lib/copy.js';
+export function getStaticPaths() {
+  return Object.values(books).flatMap((b) => b.items.flatMap((i) => i.products.map((p) => ({ params: { country: b.id, slug: i.slug, product: p.href.split('/').at(-2) } }))));
+}
+const { country, slug } = Astro.params;
+const book = books[country], item = book.bySlug[slug];
+const p = item.products.find((x) => x.href === `/${country}/${slug}/${Astro.params.product}/`);
+const { ask } = COUNTRIES[country];
+const asks = p.kind === 'brand' ? ask.brand(p.noun) : ask.product;
+---
+<Base seo={productSeo(p, item, book)} book={book} line={item.color} tint={item.tint} bodyClass="item">
+  <main id="main" class="spread" data-seen={item.slug} data-seen-country={book.id}>
+    <Station item={item} p={p} book={book} alone />
+    <div class="page-right">
+      <section aria-labelledby="say-h">
+        <h2 id="say-h">{t('product.say', { tongue: book.tongue })}</h2>
+        <ul class="says">{asks.map(([local, ko]) => <li><b lang={book.lang}>{local}</b><span>{ko}</span></li>)}</ul>
+      </section>
+      <section aria-labelledby="more-h">
+        <h2 id="more-h">{t('product.more', { item: item.name })}</h2>
+        <ul class="others">{item.products.filter((x) => x !== p).map((x) => <OtherRow item={item} p={x} top={p} />)}</ul>
+        <p class="more-link"><a href={item.href}>{t('product.all', { country: book.name, item: item.name })}</a></p>
+      </section>
+    </div>
+  </main>
+</Base>

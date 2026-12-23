@@ -1,0 +1,6 @@
+---
+// 매장 천장에 걸린 안내판처럼 보이는 표시. 매장에서 이 글자를 찾는다.
+import { t } from '../lib/copy.js';
+const { shelf, lang, skip } = Astro.props;
+---
+<span class="sign"><span class="sr">{t('item.shelf')} </span><b lang={lang}>{shelf.text}</b>{shelf.read !== skip && <span>{shelf.read}</span>}</span>

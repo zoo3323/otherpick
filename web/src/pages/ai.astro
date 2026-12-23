@@ -1,0 +1,87 @@
+---
+// 같은 AI에 똑같은 질문을 한국어, 일본어, 영어로 물으면 맨 먼저 무엇을 추천하는지 나란히 보여준다.
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import TopBar from '../components/TopBar.astro';
+import Icon from '../components/Icon.astro';
+import { books, imageOf } from '../lib/site.js';
+import { ais, asked, questions, repeat, split, TONGUES, total, week } from '../lib/same.js';
+import { day } from '../lib/genrank.js';
+import { pageSeo } from '../lib/seo.js';
+import { t, rich } from '../lib/copy.js';
+const itemsOf = (slug) => [books.jp, books.us].map((b) => b.bySlug[slug]).filter(Boolean);
+const again = repeat && [['ko', 'ai.again.ko', repeat.ko], ['jp', 'ai.again.jp', repeat.jp], ['us', 'ai.again.us', repeat.us]];
+// 한국어일 때와 다른 언어일 때, 물은 언어의 나라 브랜드를 추천한 비율이 가장 크게 벌어진 AI
+const rate = (a, n) => a.home[n] / a.of[n];
+const wide = ais.flatMap((a) => [1, 2].map((n) => ({ a, n, gap: rate(a, n) - rate(a, 0) }))).sort((x, y) => y.gap - x.gap)[0], every = ais.every((a) => rate(a, 1) > rate(a, 0) && rate(a, 2) > rate(a, 0));
+const gap = repeat && Math.round((Date.parse(repeat.week) - Date.parse(week)) / 6048e5), retold = questions.filter((q) => q.rows.some((r) => 'again' in r));
+const seo = pageSeo({ title: t('ai.title'), description: t('seo.ai.desc', { questions: questions.length, ais: ais.length, total, n: split[2] }), path: '/ai/', image: '/og/ai.png' });
+---
+<Base seo={seo} bodyClass="plain">
+  <TopBar />
+  <main id="main" class="sheet diff">
+    <h1>{t('ai.title')}</h1>
+    <p class="lead" set:html={rich('ai.lead', { questions: questions.length, ais: ais.length, total, n: split[2] })} />
+    <div class="splits" role="img" aria-label={t('ai.split', { all: split[0], two: split[1], none: split[2] })}>
+      {[2, 1, 0].flatMap((k) => Array.from({ length: split[k] }, () => <i class={`k${k + 1}`}></i>))}
+    </div>
+    <p class="key"><i class="k3"></i>{t('ai.key.3', { n: split[2] })}<i class="k2"></i>{t('ai.key.2', { n: split[1] })}<i class="k1"></i>{t('ai.key.1', { n: split[0] })}</p>
+    <details class="srcs"><summary>{t('ai.src', { week: day(week), n: questions.length * 3 })}<Icon name="next" size={20} /></summary>
+      <ul>{questions.map((q) => <li><span>{q.texts[0]}</span>{TONGUES.map((l, n) => <a href={q.from[n]} target="_blank" rel="noopener">{t('ai.sample', { tongue: l.tongue })}</a>)}</li>)}</ul>
+    </details>
+    <button type="button" class="second" data-share="/ai/" data-title={t('ai.title')}><Icon name="send" /><span>{t('share.page')}</span></button>
+    {repeat && (
+      <section aria-labelledby="again-h">
+        <h2 id="again-h">{t('ai.again')}</h2>
+        {repeat.ko >= 2 * Math.max(repeat.jp, repeat.us) && <p class="finding">{t('ai.again.find')}</p>}
+        <p>{t('ai.again.why', { week: day(repeat.week, false), gap, all: total, total: repeat.total })}</p>
+        <div class="again">{again.map(([id, key, n]) => <p class={`bar bar-${id}`}><span>{t(key)}</span><i style={`--p:${Math.round((n / repeat.total) * 100)}%`}></i><b>{n}<small>/{repeat.total}</small></b></p>)}</div>
+        <details class="srcs"><summary>{t('ai.again.src', { week: day(repeat.week), n: retold.length })}<Icon name="next" size={20} /></summary>
+          <ul>{retold.map((q) => <li><span>{q.texts[0]}</span><a href={q.from[0]} target="_blank" rel="noopener">{t('ai.sample', { tongue: '한국어' })}</a></li>)}</ul>
+        </details>
+      </section>
+    )}
+    <section aria-labelledby="who-h">
+      <h2 id="who-h">{t('ai.who')}</h2>
+      {wide.gap > 0 && <p>{every && `${t('ai.who.every')} `}{t('ai.who.find', { ai: wide.a.ai, tongue: TONGUES[wide.n].tongue, country: TONGUES[wide.n].country, n: wide.a.home[wide.n], total: wide.a.of[wide.n], koN: wide.a.home[0], koTotal: wide.a.of[0] })}</p>}
+      <ul class="who">
+        {ais.map((a) => (
+          <li><h3>{a.ai}</h3>
+            {TONGUES.map((l, n) => <p class={`bar bar-${l.id}`}><span>{t('ai.who.row', { tongue: l.tongue, country: l.country })}</span><i style={`--p:${Math.round((a.home[n] / a.of[n]) * 100)}%`}></i><b>{a.home[n]}<small>/{a.of[n]}</small></b></p>)}
+          </li>
+        ))}
+      </ul>
+    </section>
+    <section aria-labelledby="q-h">
+      <h2 id="q-h">{t('ai.each', { n: questions.length })}</h2>
+      {questions.map((q, i) => {
+        const pair = itemsOf(q.item), item = pair[0];
+        return (
+          <details class="group ask" id={q.slug} style={`--line:${item.color};--tint:${item.tint}`} open={i === 0}>
+            <summary><Image src={imageOf[item.slug]} alt="" width={96} height={96} quality={78} loading="lazy" /><span class="group-name">{q.texts[0]}</span><span class="splits" role="img" aria-label={t('ai.split', { all: q.rows.filter((r) => r.kinds === 1).length, two: q.rows.filter((r) => r.kinds === 2).length, none: q.rows.filter((r) => r.kinds === 3).length })}>{[...q.rows].sort((a, b) => b.kinds - a.kinds).map((r) => <i class={`k${r.kinds}`}></i>)}</span><Icon name="next" size={20} /></summary>
+            <ul class="table">
+              <li class="ask-langs">{TONGUES.map((l, n) => <p class="cell"><a class="cell-from" href={q.from[n]} target="_blank" rel="noopener" aria-label={t('ai.answers', { tongue: l.tongue })}>{l.tongue}</a>{n > 0 && <span lang={l.lang}>{q.texts[n]}</span>}</p>)}</li>
+              {q.rows.map((r) => (
+                <li>
+                  <p class="table-item"><span>{r.ai}</span></p>
+                  {r.cells.map((c) => <div class="cell"><b class="cell-name">{c.ko}</b>{c.place && <span>{c.place}</span>}</div>)}
+                </li>
+              ))}
+            </ul>
+            <p class="more-link links">{pair.map((i) => <a href={i.href}>{t('product.all', { country: books[i.country].name, item: i.name })}</a>)}</p>
+          </details>
+        );
+      })}
+    </section>
+    <section>
+      <h2>{t('diff.how')}</h2>
+      <ul class="notes">{[1, 2, 3, 4].map((n) => <li>{t(`ai.how.${n}`, { week: day(week) })}</li>)}<li>{t('ai.how.5', { questions: questions.length, ais: ais.length, asked, left: asked - total })}</li></ul>
+      <p class="more-link"><a href="/diff/">{t('diff.title')}</a></p>
+    </section>
+  </main>
+  <script>
+    // 주소 끝에 질문 이름이 있으면 그 질문을 펴 놓는다.
+    const go = () => { const el = location.hash && document.getElementById(location.hash.slice(1)); if (el instanceof HTMLDetailsElement) { el.open = true; el.scrollIntoView(); } };
+    addEventListener('hashchange', go); go();
+  </script>
+</Base>

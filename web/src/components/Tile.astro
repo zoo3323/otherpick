@@ -1,0 +1,10 @@
+---
+import { Image } from 'astro:assets';
+import { imageOf } from '../lib/site.js';
+const { item, eager = false } = Astro.props;
+---
+<a class="tile" href={item.href} data-tile={item.slug} style={`--line:${item.color};--tint:${item.tint}`}>
+  <span class="tile-img"><Image src={imageOf[item.slug]} alt="" width={360} height={360} quality={78} loading={eager ? 'eager' : 'lazy'} data-item-img={item.slug} /></span>
+  <span class="tile-ko">{item.name}</span>
+  <span class="tile-local" lang={item.lang}>{item.shelf.text}</span>
+</a>

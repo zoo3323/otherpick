@@ -1,0 +1,1330 @@
+{
+ "CeraVe Hydrating Cleanser": {
+  "ko": "세라비 하이드레이팅 클렌저",
+  "kind": "product",
+  "what": "거품이 적은 보습 세안제",
+  "drop": false
+ },
+ "Clinique Take the Day Off Cleansing Balm": {
+  "ko": "크리니크 테이크 더 데이 오프 클렌징 밤",
+  "kind": "product",
+  "what": "화장을 녹여 지우는 고체 세안제",
+  "drop": false
+ },
+ "Vanicream Gentle Facial Cleanser": {
+  "ko": "바니크림 젠틀 페이셜 클렌저",
+  "kind": "product",
+  "what": "향료를 넣지 않은 세안제",
+  "drop": false
+ },
+ "The Ordinary Glycolic Acid 7% Exfoliating Toner": {
+  "ko": "디오디너리 글리코릭 애시드 7% 엑스폴리에이팅 토너",
+  "kind": "product",
+  "what": "묵은 각질을 정리하는 토너",
+  "drop": false
+ },
+ "Medicube Zero Pore Pads": {
+  "ko": "메디큐브 제로 모공 패드",
+  "kind": "product",
+  "what": "얼굴을 닦아내는 토너 패드",
+  "drop": false,
+  "kr": true
+ },
+ "Paula’s Choice 2% BHA Liquid Exfoliant": {
+  "ko": "폴라초이스 2% 바하 리퀴드 엑스폴리언트",
+  "kind": "product",
+  "what": "씻어내지 않는 각질 제거제",
+  "drop": false
+ },
+ "La Roche-Posay Mela B3 Serum": {
+  "ko": "라로슈포제 멜라 B3 세럼",
+  "kind": "product",
+  "what": "잡티용으로 나온 세럼",
+  "drop": false
+ },
+ "SkinCeuticals C E Ferulic": {
+  "ko": "스킨수티컬즈 C E 페룰릭",
+  "kind": "product",
+  "what": "비타민C가 든 세럼",
+  "drop": false
+ },
+ "The Ordinary Niacinamide 10% + Zinc 1%": {
+  "ko": "디오디너리 나이아신아마이드 10% + 징크 1%",
+  "kind": "product",
+  "what": "나이아신아마이드가 든 세럼",
+  "drop": false
+ },
+ "CeraVe Moisturizing Cream": {
+  "ko": "세라비 모이스춰라이징 크림",
+  "kind": "product",
+  "what": "얼굴과 몸에 바르는 보습 크림",
+  "drop": false
+ },
+ "CeraVe Oil Control Moisturizing Gel-Cream": {
+  "ko": "세라비 오일 컨트롤 모이스춰라이징 젤 크림",
+  "kind": "product",
+  "what": "지성 피부용 젤 크림",
+  "drop": false
+ },
+ "CeraVe PM Facial Moisturizing Lotion": {
+  "ko": "세라비 PM 페이셜 모이스춰라이징 로션",
+  "kind": "product",
+  "what": "밤에 바르는 얼굴 로션",
+  "drop": false
+ },
+ "Kiehl’s Ultra Facial Overnight Hydrating Mask with 10.5% Squalane": {
+  "ko": "키엘 울트라 훼이셜 오버나이트 리하이드레이팅 마스크",
+  "kind": "product",
+  "what": "바르고 자는 보습팩",
+  "drop": false
+ },
+ "BIODANCE Bio-Collagen Real Deep Mask": {
+  "ko": "바이오던스 바이오 콜라겐 리얼 딥 마스크",
+  "kind": "product",
+  "what": "얼굴에 붙이는 겔 마스크팩",
+  "drop": false,
+  "kr": true
+ },
+ "Laneige Water Sleeping Mask": {
+  "ko": "라네즈 워터 슬리핑 마스크",
+  "kind": "product",
+  "what": "바르고 자는 수면팩",
+  "drop": false,
+  "kr": true
+ },
+ "Elta MD UV Clear": {
+  "ko": "엘타엠디 UV 클리어",
+  "kind": "product",
+  "what": "얼굴에 바르는 선크림",
+  "drop": false
+ },
+ "Colorescience Sunforgettable Total Protection Face Shield Flex SPF 50": {
+  "ko": "컬러사이언스 선포게터블 페이스 쉴드 플렉스 SPF 50",
+  "kind": "product",
+  "what": "피부색이 살짝 도는 얼굴 선크림",
+  "drop": false
+ },
+ "Blue Lizard Sensitive Mineral SPF 50+": {
+  "ko": "블루 리자드 센서티브 미네랄 선크림 SPF 50+",
+  "kind": "product",
+  "what": "민감한 피부용으로 나온 선크림",
+  "drop": false
+ },
+ "Translucent Loose Setting Powder": {
+  "ko": "로라 메르시에 트랜스루센트 루스 세팅 파우더",
+  "kind": "product",
+  "what": "화장을 고정하는 가루 파우더",
+  "drop": false,
+  "full": "Laura Mercier Translucent Loose Setting Powder"
+ },
+ "Maybelline Fit Me Matte + Poreless": {
+  "ko": "메이블린 핏미 파운데이션 (매트 포어리스)",
+  "kind": "product",
+  "what": "보송하게 마무리되는 파운데이션",
+  "drop": false
+ },
+ "Estée Lauder Double Wear Stay-in-Place": {
+  "ko": "에스티 로더 더블 웨어 스테이 인 플레이스",
+  "kind": "product",
+  "what": "오래 가도록 만든 파운데이션",
+  "drop": false
+ },
+ "Charlotte Tilbury Lip Cheat Lip Liner": {
+  "ko": "샬롯 틸버리 립 치트 립라이너",
+  "kind": "product",
+  "what": "입술선을 그리는 립라이너",
+  "drop": false
+ },
+ "e.l.f. Glow Reviver Lip Oil": {
+  "ko": "엘프 글로우 리바이버 립 오일",
+  "kind": "product",
+  "what": "입술에 윤기를 내는 오일",
+  "drop": false
+ },
+ "Dior Addict Lip Glow Oil": {
+  "ko": "디올 어딕트 립 글로우 오일",
+  "kind": "product",
+  "what": "입술에 윤기를 내는 오일",
+  "drop": false
+ },
+ "K18 Leave-In Molecular Hair Mask": {
+  "ko": "K18 리브인 몰레큘러 리페어 헤어 마스크",
+  "kind": "product",
+  "what": "씻어내지 않는 헤어 트리트먼트",
+  "drop": false
+ },
+ "Pureology Hydrate Shampoo": {
+  "ko": "퓨어올로지 하이드레이트 샴푸",
+  "kind": "product",
+  "what": "염색한 머리용 보습 샴푸",
+  "drop": false
+ },
+ "Redken Acidic Color Gloss": {
+  "ko": "레드켄 애시딕 컬러 글로스",
+  "kind": "product",
+  "what": "염색모용 샴푸와 트리트먼트",
+  "drop": false
+ },
+ "Dove Deep Moisture Body Wash": {
+  "ko": "도브 딥 모이스처 바디워시",
+  "kind": "product",
+  "what": "보습용으로 나온 바디워시",
+  "drop": false
+ },
+ "Dove": {
+  "ko": "도브",
+  "kind": "brand",
+  "what": "바디워시와 비누 브랜드",
+  "drop": false
+ },
+ "Salt & Stone": {
+  "ko": "솔트앤스톤",
+  "kind": "brand",
+  "what": "바디워시와 데오드란트 브랜드",
+  "drop": false
+ },
+ "Philips Sonicare 4100": {
+  "ko": "필립스 소닉케어 4100",
+  "kind": "product",
+  "what": "USB로 충전하는 전동칫솔",
+  "drop": false
+ },
+ "Oral-B Pro 1000": {
+  "ko": "오랄비 프로 1000",
+  "kind": "product",
+  "what": "둥근 칫솔모가 도는 전동칫솔",
+  "drop": false
+ },
+ "Colgate": {
+  "ko": "콜게이트",
+  "kind": "brand",
+  "what": "치약을 파는 브랜드",
+  "drop": false
+ },
+ "Bleu de Chanel": {
+  "ko": "블루 드 샤넬",
+  "kind": "product",
+  "what": "샤넬에서 나온 남자 향수",
+  "drop": false
+ },
+ "Maison Francis Kurkdjian": {
+  "ko": "메종 프란시스 커정",
+  "kind": "brand",
+  "what": "프랑스 향수 브랜드",
+  "drop": false
+ },
+ "Dior Sauvage Elixir": {
+  "ko": "디올 소바쥬 엘릭서",
+  "kind": "product",
+  "what": "디올에서 나온 남자 향수",
+  "drop": false
+ },
+ "Lay’s Classic": {
+  "ko": "레이즈 클래식",
+  "kind": "product",
+  "what": "기본 소금맛 감자칩",
+  "drop": false
+ },
+ "Kirkland Signature": {
+  "ko": "커클랜드 시그니춰",
+  "kind": "brand",
+  "what": "과자도 파는 코스트코 자체 브랜드",
+  "drop": false
+ },
+ "Cape Cod Kettle Cooked Original Sea Salt": {
+  "ko": "케이프 코드 오리지널 씨솔트",
+  "kind": "product",
+  "what": "바다소금맛 감자칩",
+  "drop": false
+ },
+ "Lindt": {
+  "ko": "린트",
+  "kind": "brand",
+  "what": "스위스 초콜릿 브랜드",
+  "drop": false
+ },
+ "Ghirardelli": {
+  "ko": "기라델리",
+  "kind": "brand",
+  "what": "샌프란시스코 초콜릿 브랜드",
+  "drop": false
+ },
+ "Tony's Chocolonely": {
+  "ko": "토니스 초코론리",
+  "kind": "brand",
+  "what": "네덜란드 초콜릿 브랜드",
+  "drop": false
+ },
+ "Häagen-Dazs": {
+  "ko": "하겐다즈",
+  "kind": "brand",
+  "what": "컵과 바 아이스크림 브랜드",
+  "drop": false
+ },
+ "Tillamook": {
+  "ko": "틸라묵",
+  "kind": "brand",
+  "what": "아이스크림과 치즈 브랜드",
+  "drop": false
+ },
+ "Jeni’s Splendid Ice Creams": {
+  "ko": "제니스 아이스크림",
+  "kind": "brand",
+  "what": "오하이오 아이스크림 브랜드",
+  "drop": false
+ },
+ "Factor": {
+  "ko": "팩터",
+  "kind": "brand",
+  "what": "집으로 보내 주는 도시락 구독",
+  "drop": true,
+  "why": "집으로 배달되는 밀키트 구독 서비스라 매장에서 살 수 없음"
+ },
+ "Huel Ready‑to‑Drink": {
+  "ko": "휴엘 레디 투 드링크",
+  "kind": "product",
+  "what": "식사 대신 마시는 음료",
+  "drop": false
+ },
+ "Shin Ramyun": {
+  "ko": "신라면",
+  "kind": "product",
+  "what": "농심의 매운 국물 라면",
+  "drop": false,
+  "kr": true
+ },
+ "Cholula": {
+  "ko": "촐룰라",
+  "kind": "brand",
+  "what": "멕시코식 핫소스 브랜드",
+  "drop": false
+ },
+ "Heinz": {
+  "ko": "하인즈",
+  "kind": "brand",
+  "what": "케첩으로 알려진 소스 브랜드",
+  "drop": false
+ },
+ "Burlap & Barrel": {
+  "ko": "벌랩 앤 배럴",
+  "kind": "brand",
+  "what": "향신료를 파는 브랜드",
+  "drop": false
+ },
+ "Cheerios": {
+  "ko": "치리오스",
+  "kind": "product",
+  "what": "귀리로 만든 고리 모양 시리얼",
+  "drop": false
+ },
+ "Quaker": {
+  "ko": "퀘이커",
+  "kind": "brand",
+  "what": "오트밀과 시리얼 브랜드",
+  "drop": false
+ },
+ "Walmart Great Value": {
+  "ko": "월마트 그레이트 밸류",
+  "kind": "brand",
+  "what": "시리얼도 파는 마트 자체 브랜드",
+  "drop": false
+ },
+ "Organic Valley": {
+  "ko": "오가닉 밸리",
+  "kind": "brand",
+  "what": "유기농 우유와 버터 브랜드",
+  "drop": false
+ },
+ "Kerrygold": {
+  "ko": "케리골드",
+  "kind": "brand",
+  "what": "아일랜드 버터 브랜드",
+  "drop": false
+ },
+ "Café Bustelo": {
+  "ko": "카페 부스텔로",
+  "kind": "brand",
+  "what": "진하게 볶은 가루 커피 브랜드",
+  "drop": false
+ },
+ "Peet’s Major Dickason’s Blend": {
+  "ko": "피츠 커피 메이저 디카슨 블렌드",
+  "kind": "product",
+  "what": "진하게 볶은 블렌드 커피",
+  "drop": false
+ },
+ "Trade Coffee": {
+  "ko": "트레이드 커피",
+  "kind": "brand",
+  "what": "원두를 보내 주는 구독 서비스",
+  "drop": true,
+  "why": "여러 로스터리의 원두를 집으로 보내는 온라인 구독 서비스라 매장에서 살 수 없음"
+ },
+ "Harney & Sons": {
+  "ko": "하니앤손스",
+  "kind": "brand",
+  "what": "뉴욕주 차 브랜드",
+  "drop": false
+ },
+ "Ippodo": {
+  "ko": "잇포도",
+  "kind": "brand",
+  "what": "교토의 일본차 브랜드",
+  "drop": false
+ },
+ "ITO EN (Oi Ocha)": {
+  "ko": "이토엔 오이오차",
+  "kind": "product",
+  "what": "일본식 녹차 음료",
+  "drop": false
+ },
+ "Olipop": {
+  "ko": "올리팝",
+  "kind": "brand",
+  "what": "식이섬유를 넣은 탄산음료 브랜드",
+  "drop": false
+ },
+ "Coke Zero Sugar": {
+  "ko": "코카콜라 제로",
+  "kind": "product",
+  "what": "설탕을 뺀 콜라",
+  "drop": false
+ },
+ "Coca-Cola (soft drink)": {
+  "ko": "코카콜라",
+  "kind": "product",
+  "what": "콜라",
+  "drop": false
+ },
+ "Celsius Functional Essential Energy Drink": {
+  "ko": "셀시어스",
+  "kind": "product",
+  "what": "무설탕 에너지 음료",
+  "drop": false
+ },
+ "Ghost Energy": {
+  "ko": "고스트 에너지",
+  "kind": "product",
+  "what": "무설탕 에너지 음료",
+  "drop": false
+ },
+ "Red Bull": {
+  "ko": "레드불",
+  "kind": "product",
+  "what": "작은 캔에 든 에너지 음료",
+  "drop": false
+ },
+ "Icelandic Glacial": {
+  "ko": "아이슬란딕 글래시얼",
+  "kind": "product",
+  "what": "아이슬란드산 생수",
+  "drop": false
+ },
+ "Essentia Water": {
+  "ko": "에센시아 워터",
+  "kind": "product",
+  "what": "알칼리수로 나온 생수",
+  "drop": false
+ },
+ "The Mountain Valley Spring Water": {
+  "ko": "마운틴 밸리 스프링 워터",
+  "kind": "product",
+  "what": "아칸소주에서 나는 샘물",
+  "drop": false
+ },
+ "Pliny the Elder": {
+  "ko": "플라이니 디 엘더",
+  "kind": "product",
+  "what": "캘리포니아에서 만든 더블 IPA",
+  "drop": false
+ },
+ "Bell’s Two Hearted Ale": {
+  "ko": "벨스 투 하티드 에일",
+  "kind": "product",
+  "what": "미시간주에서 만든 IPA",
+  "drop": false
+ },
+ "Modelo Especial": {
+  "ko": "모델로 에스페셜",
+  "kind": "product",
+  "what": "멕시코 라거 맥주",
+  "drop": false
+ },
+ "Wild Turkey 101": {
+  "ko": "와일드 터키 101",
+  "kind": "product",
+  "what": "50.5도 버번위스키",
+  "drop": false
+ },
+ "Buffalo Trace Bourbon": {
+  "ko": "버팔로 트레이스 버번",
+  "kind": "product",
+  "what": "켄터키주에서 만든 버번위스키",
+  "drop": false
+ },
+ "Evan Williams Bottled in Bond": {
+  "ko": "에반 윌리엄스 보틀드 인 본드",
+  "kind": "product",
+  "what": "50도 버번위스키",
+  "drop": false
+ },
+ "Tide Free & Gentle Liquid Laundry Detergent": {
+  "ko": "타이드 프리 앤 젠틀 액체 세탁세제",
+  "kind": "product",
+  "what": "향료와 색소를 뺀 액체 세탁세제",
+  "drop": false
+ },
+ "all Free Clear": {
+  "ko": "올 프리 클리어",
+  "kind": "product",
+  "what": "향료와 색소를 뺀 세탁세제",
+  "drop": false
+ },
+ "Simple Green": {
+  "ko": "심플그린",
+  "kind": "product",
+  "what": "물에 타서 쓰는 다목적 세정제",
+  "drop": false
+ },
+ "Bounty Select-a-Size": {
+  "ko": "바운티 셀렉트 어 사이즈",
+  "kind": "product",
+  "what": "필요한 만큼 뜯어 쓰는 키친타월",
+  "drop": false
+ },
+ "Charmin Ultra Soft": {
+  "ko": "차밍 울트라 소프트",
+  "kind": "product",
+  "what": "두루마리 휴지",
+  "drop": false
+ },
+ "Angel Soft": {
+  "ko": "엔젤 소프트",
+  "kind": "brand",
+  "what": "두루마리 휴지 브랜드",
+  "drop": false
+ },
+ "Staub Round Cocotte (5.5 Qt)": {
+  "ko": "스타우브 라운드 꼬꼬떼 26cm",
+  "kind": "product",
+  "what": "뚜껑 있는 약 5.2L 무쇠 냄비",
+  "drop": false
+ },
+ "Le Creuset Signature 5.5-Quart Round Dutch Oven": {
+  "ko": "르크루제 시그니처 원형 무쇠 냄비 26cm",
+  "kind": "product",
+  "what": "뚜껑 있는 약 5.2L 무쇠 냄비",
+  "drop": false
+ },
+ "Caraway": {
+  "ko": "캐러웨이",
+  "kind": "brand",
+  "what": "세라믹 코팅 냄비와 팬 브랜드",
+  "drop": false
+ },
+ "Owala FreeSip water bottles": {
+  "ko": "오왈라 프리십 물병",
+  "kind": "product",
+  "what": "빨대로도 마실 수 있는 물병",
+  "drop": false
+ },
+ "Yeti Rambler": {
+  "ko": "예티 램블러",
+  "kind": "product",
+  "what": "스테인리스 보온 텀블러와 컵",
+  "drop": false
+ },
+ "Gabriel-Glas StandArt": {
+  "ko": "가브리엘 글라스 스탠다트",
+  "kind": "product",
+  "what": "여러 와인에 두루 쓰는 와인잔",
+  "drop": false
+ },
+ "Quince": {
+  "ko": "퀸스",
+  "kind": "brand",
+  "what": "침구와 옷을 파는 온라인 브랜드",
+  "drop": true,
+  "why": "온라인 전용 브랜드라 상설 매장이 없음 (짧은 팝업만 열었음)"
+ },
+ "Brooklinen": {
+  "ko": "브루클리넨",
+  "kind": "brand",
+  "what": "침대 시트와 수건 브랜드",
+  "drop": false
+ },
+ "Cozy Earth": {
+  "ko": "코지 어스",
+  "kind": "brand",
+  "what": "대나무 섬유 침구 브랜드",
+  "drop": false
+ },
+ "The Container Store Elfa System": {
+  "ko": "컨테이너 스토어 엘파 시스템",
+  "kind": "product",
+  "what": "벽에 다는 선반과 서랍 세트",
+  "drop": false
+ },
+ "Rubbermaid": {
+  "ko": "러버메이드",
+  "kind": "brand",
+  "what": "뚜껑 있는 보관용기 브랜드",
+  "drop": false
+ },
+ "California Closets": {
+  "ko": "캘리포니아 클로젯",
+  "kind": "brand",
+  "what": "맞춤 붙박이장 회사",
+  "drop": true,
+  "why": "집에 맞춰 설계하고 설치하는 붙박이장 회사라 매장에서 사 올 수 없음"
+ },
+ "Natracare": {
+  "ko": "나트라케어",
+  "kind": "brand",
+  "what": "유기농 면 생리대와 탐폰 브랜드",
+  "drop": false
+ },
+ "Saalt Cup": {
+  "ko": "솔트 생리컵",
+  "kind": "product",
+  "what": "씻어서 다시 쓰는 생리컵",
+  "drop": false
+ },
+ "Clue": {
+  "ko": "클루",
+  "kind": "brand",
+  "what": "생리 주기를 적는 휴대폰 앱",
+  "drop": true,
+  "why": "휴대폰 앱이라 매장에서 파는 물건이 아님"
+ },
+ "Coterie": {
+  "ko": "코테리",
+  "kind": "brand",
+  "what": "기저귀와 물티슈 브랜드",
+  "drop": false
+ },
+ "Huggies": {
+  "ko": "하기스",
+  "kind": "brand",
+  "what": "기저귀와 물티슈 브랜드",
+  "drop": false
+ },
+ "Millie Moon": {
+  "ko": "밀리문",
+  "kind": "brand",
+  "what": "기저귀와 물티슈 브랜드",
+  "drop": false
+ },
+ "Serenity Kids": {
+  "ko": "세레니티 키즈",
+  "kind": "brand",
+  "what": "고기와 채소 이유식 브랜드",
+  "drop": false
+ },
+ "Once Upon a Farm": {
+  "ko": "원스 어폰 어 팜",
+  "kind": "brand",
+  "what": "냉장 보관하는 이유식 브랜드",
+  "drop": false
+ },
+ "Cerebelly": {
+  "ko": "세레벨리",
+  "kind": "brand",
+  "what": "채소가 많은 이유식 브랜드",
+  "drop": false
+ },
+ "Pilot G2": {
+  "ko": "파이롯트 G2",
+  "kind": "product",
+  "what": "눌러 쓰는 젤 볼펜",
+  "drop": false
+ },
+ "Pentel EnerGel RTX": {
+  "ko": "펜텔 에너겔 RTX",
+  "kind": "product",
+  "what": "눌러 쓰는 젤 볼펜",
+  "drop": false
+ },
+ "Lamy Safari": {
+  "ko": "라미 사파리",
+  "kind": "product",
+  "what": "독일 브랜드의 만년필",
+  "drop": false
+ },
+ "reMarkable Paper Pro": {
+  "ko": "리마커블 페이퍼 프로",
+  "kind": "product",
+  "what": "펜으로 필기하는 전자 노트",
+  "drop": false
+ },
+ "Rocketbook Core": {
+  "ko": "로켓북 코어",
+  "kind": "product",
+  "what": "물로 닦아 다시 쓰는 노트",
+  "drop": false
+ },
+ "Erin Condren Academic Planner": {
+  "ko": "에린 콘드렌 아카데믹 플래너",
+  "kind": "product",
+  "what": "학기에 맞춰 쓰는 다이어리",
+  "drop": false
+ },
+ "Liquitex Basics": {
+  "ko": "리퀴텍스 베이직스",
+  "kind": "product",
+  "what": "미술용 아크릴 물감",
+  "drop": false
+ },
+ "Prismacolor Premier": {
+  "ko": "프리즈마컬러 프리미어",
+  "kind": "product",
+  "what": "심이 부드러운 색연필",
+  "drop": false
+ },
+ "Winsor & Newton": {
+  "ko": "윈저앤뉴튼",
+  "kind": "brand",
+  "what": "물감으로 알려진 영국 브랜드",
+  "drop": false
+ },
+ "Ticket to Ride": {
+  "ko": "티켓 투 라이드",
+  "kind": "product",
+  "what": "기찻길을 잇는 보드게임",
+  "drop": false
+ },
+ "Sky Team": {
+  "ko": "스카이팀",
+  "kind": "product",
+  "what": "둘이서 비행기를 착륙시키는 게임",
+  "drop": false
+ },
+ "7 Wonders Duel": {
+  "ko": "7 원더스 대결",
+  "kind": "product",
+  "what": "둘이서 하는 문명 카드 게임",
+  "drop": false
+ },
+ "Melissa & Doug": {
+  "ko": "멜리사앤더그",
+  "kind": "brand",
+  "what": "나무 장난감으로 알려진 브랜드",
+  "drop": false
+ },
+ "LEGO": {
+  "ko": "레고",
+  "kind": "brand",
+  "what": "조립 블록 장난감 브랜드",
+  "drop": false
+ },
+ "Magna-Tiles": {
+  "ko": "마그나타일",
+  "kind": "brand",
+  "what": "자석으로 붙는 블록 브랜드",
+  "drop": false
+ },
+ "Hot Toys": {
+  "ko": "핫토이",
+  "kind": "brand",
+  "what": "영화 캐릭터 피규어 브랜드",
+  "drop": false
+ },
+ "Hasbro": {
+  "ko": "해즈브로",
+  "kind": "brand",
+  "what": "캐릭터 피규어와 장난감 브랜드",
+  "drop": false
+ },
+ "Marvel Legends": {
+  "ko": "마블 레전드",
+  "kind": "brand",
+  "what": "해즈브로의 마블 피규어 시리즈",
+  "drop": false
+ },
+ "CeraVe Foaming Facial Cleanser": {
+  "ko": "세라비 포밍 페이셜 클렌저",
+  "kind": "product",
+  "what": "거품이 나는 세안제",
+  "drop": false
+ },
+ "La Roche-Posay Toleriane Hydrating Gentle Face Cleanser": {
+  "ko": "라로슈포제 톨러리안 하이드레이팅 젠틀 클렌저",
+  "kind": "product",
+  "what": "거품이 적은 순한 세안제",
+  "drop": false
+ },
+ "Bioderma Sensibio H2O Micellar Water": {
+  "ko": "바이오더마 센시비오 H2O 클렌징 워터",
+  "kind": "product",
+  "what": "화장솜에 적셔 닦는 클렌징 워터",
+  "drop": false
+ },
+ "Farmacy Green Clean Cleansing Balm": {
+  "ko": "파머시 그린 클린 클렌징밤",
+  "kind": "product",
+  "what": "화장을 녹여 지우는 클렌징밤",
+  "drop": false
+ },
+ "Tower 28 SOS Spray": {
+  "ko": "타워28 SOS 스프레이",
+  "kind": "product",
+  "what": "얼굴에 뿌리는 미스트",
+  "drop": false
+ },
+ "Caudalie Beauty Elixir": {
+  "ko": "꼬달리 뷰티 엘릭시르",
+  "kind": "product",
+  "what": "포도 추출물을 넣은 얼굴 미스트",
+  "drop": false
+ },
+ "The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides)": {
+  "ko": "디오디너리 히알루론산 2% + B5",
+  "kind": "product",
+  "what": "세라마이드를 넣은 히알루론산 세럼",
+  "drop": false
+ },
+ "Medik8 Liquid Peptides": {
+  "ko": "메디크8 리퀴드 펩타이드",
+  "kind": "product",
+  "what": "펩타이드를 넣은 얼굴 세럼",
+  "drop": false
+ },
+ "La Roche-Posay Toleriane Double Repair SPF 30": {
+  "ko": "라로슈포제 똘러리앙 더블 리페어 SPF 30",
+  "kind": "product",
+  "what": "자외선 차단 성분을 넣은 얼굴 로션",
+  "drop": false
+ },
+ "La Roche-Posay Toleriane Double Repair Matte Moisturizer": {
+  "ko": "라로슈포제 똘러리앙 더블 리페어 매트 모이스처라이저",
+  "kind": "product",
+  "what": "매트한 마무리의 얼굴 로션",
+  "drop": false
+ },
+ "Summer Fridays Jet Lag Mask": {
+  "ko": "썸머 프라이데이즈 젯 래그 마스크",
+  "kind": "product",
+  "what": "크림처럼 바르는 얼굴 마스크",
+  "drop": false
+ },
+ "Kiehl's Rare Earth Deep Pore Cleansing Mask": {
+  "ko": "키엘 레어 어스 딥 포어 클렌징 마스크",
+  "kind": "product",
+  "what": "바르고 씻어내는 진흙 마스크",
+  "drop": false
+ },
+ "EltaMD UV Clear Tinted": {
+  "ko": "엘타엠디 UV 클리어 틴티드",
+  "kind": "product",
+  "what": "색이 들어간 얼굴용 선크림",
+  "drop": false
+ },
+ "ILIA Sun Serum Mineral Sunscreen SPF 50": {
+  "ko": "일리아 선 세럼 미네랄 선스크린 SPF 50",
+  "kind": "product",
+  "what": "세럼처럼 묽은 무기자차 선크림",
+  "drop": false
+ },
+ "ILIA Super Serum Skin Tint": {
+  "ko": "일리아 슈퍼 세럼 스킨 틴트",
+  "kind": "product",
+  "what": "얇게 바르는 묽은 베이스 화장품",
+  "drop": false
+ },
+ "Charlotte Tilbury Airbrush Flawless Finish": {
+  "ko": "샬롯 틸버리 에어브러쉬 플로리스 피니쉬",
+  "kind": "product",
+  "what": "화장 마무리에 쓰는 압축 파우더",
+  "drop": false
+ },
+ "Sacheu Stayn Peel-Off Lip Liner": {
+  "ko": "사슈 스테인 필오프 립라이너",
+  "kind": "product",
+  "what": "바르고 말려 떼어내는 립라이너",
+  "drop": false
+ },
+ "Summer Fridays Lip Butter Balm": {
+  "ko": "썸머 프라이데이즈 립 버터 밤",
+  "kind": "product",
+  "what": "튜브에 든 버터 질감의 립밤",
+  "drop": false
+ },
+ "L’Oréal Paris EverPure Sulfate-Free Moisture Shampoo": {
+  "ko": "로레알 파리 에버퓨어 설페이트 프리 모이스처 샴푸",
+  "kind": "product",
+  "what": "설페이트를 뺀 염색 모발용 샴푸",
+  "drop": false
+ },
+ "Olaplex No.7 Bonding Oil": {
+  "ko": "올라플렉스 No.7 본딩 오일",
+  "kind": "product",
+  "what": "머리 손질할 때 바르는 헤어 오일",
+  "drop": false
+ },
+ "O’Keeffe’s Working Hands": {
+  "ko": "오킵스 워킹핸즈",
+  "kind": "product",
+  "what": "건조한 손에 바르는 핸드크림",
+  "drop": false
+ },
+ "Bath & Body Works": {
+  "ko": "배스 앤 바디 웍스",
+  "kind": "brand",
+  "what": "바디용품과 향초 브랜드",
+  "drop": false
+ },
+ "Crest": {
+  "ko": "크레스트",
+  "kind": "brand",
+  "what": "치약으로 알려진 브랜드",
+  "drop": false
+ },
+ "Oral-B": {
+  "ko": "오랄비",
+  "kind": "brand",
+  "what": "칫솔과 전동 칫솔 브랜드",
+  "drop": false
+ },
+ "Guerlain": {
+  "ko": "겔랑",
+  "kind": "brand",
+  "what": "프랑스 향수와 화장품 브랜드",
+  "drop": false
+ },
+ "Amouage": {
+  "ko": "아무아쥬",
+  "kind": "brand",
+  "what": "오만에서 시작한 향수 브랜드",
+  "drop": false
+ },
+ "Walmart": {
+  "ko": "월마트",
+  "kind": "brand",
+  "what": "미국 대형 마트",
+  "drop": true,
+  "why": "제품이 아니라 마트 이름"
+ },
+ "Skittles": {
+  "ko": "스키틀즈",
+  "kind": "product",
+  "what": "색색의 과일 맛 씹는 사탕",
+  "drop": false
+ },
+ "Kit Kat": {
+  "ko": "킷캣",
+  "kind": "product",
+  "what": "초콜릿을 입힌 웨이퍼 과자",
+  "drop": false
+ },
+ "Ben & Jerry’s": {
+  "ko": "벤앤제리스",
+  "kind": "brand",
+  "what": "파인트 아이스크림 브랜드",
+  "drop": false
+ },
+ "Talenti Roman Raspberry Sorbetto": {
+  "ko": "탈렌티 로만 라즈베리 소르베토",
+  "kind": "product",
+  "what": "라즈베리 소르베",
+  "drop": false
+ },
+ "Sapporo Ichiban": {
+  "ko": "삿포로 이치방",
+  "kind": "brand",
+  "what": "일본식 봉지 라면 브랜드",
+  "drop": false
+ },
+ "Huel Black Edition": {
+  "ko": "휴엘 블랙 에디션",
+  "kind": "product",
+  "what": "식사 대신 마시는 셰이크",
+  "drop": false
+ },
+ "CookUnity": {
+  "ko": "쿡유니티",
+  "kind": "brand",
+  "what": "조리된 음식을 보내 주는 구독 서비스",
+  "drop": true,
+  "why": "조리된 음식을 집으로 보내는 구독 서비스라 매장에서 살 수 없음"
+ },
+ "Stubb's Original Legendary Bar-B-Q Sauce": {
+  "ko": "스텁스 오리지널 레전더리 바비큐 소스",
+  "kind": "product",
+  "what": "고기에 바르는 바비큐 소스",
+  "drop": false
+ },
+ "Hellmann’s": {
+  "ko": "헬만스",
+  "kind": "brand",
+  "what": "마요네즈로 알려진 브랜드",
+  "drop": false
+ },
+ "Bob's Red Mill": {
+  "ko": "밥스 레드 밀",
+  "kind": "brand",
+  "what": "오트밀과 곡물 가루 브랜드",
+  "drop": false
+ },
+ "Trader Joe's Organic Silver Dollar Pancakes": {
+  "ko": "트레이더 조 유기농 실버 달러 팬케이크",
+  "kind": "product",
+  "what": "데워 먹는 작은 냉동 팬케이크",
+  "drop": false
+ },
+ "Silk": {
+  "ko": "실크",
+  "kind": "brand",
+  "what": "두유와 아몬드 음료 브랜드",
+  "drop": false
+ },
+ "Aldi": {
+  "ko": "알디",
+  "kind": "brand",
+  "what": "독일에서 시작한 할인 마트",
+  "drop": true,
+  "why": "제품이 아니라 마트 이름"
+ },
+ "Atlas Coffee Club": {
+  "ko": "아틀라스 커피 클럽",
+  "kind": "brand",
+  "what": "나라별 원두를 보내 주는 구독 서비스",
+  "drop": true,
+  "why": "원두를 집으로 보내는 구독 서비스라 매장에서 살 수 없음"
+ },
+ "La Colombe": {
+  "ko": "라 콜롬브",
+  "kind": "brand",
+  "what": "원두와 캔 라테 브랜드",
+  "drop": false
+ },
+ "Counter Culture": {
+  "ko": "카운터 컬처",
+  "kind": "brand",
+  "what": "원두커피 브랜드",
+  "drop": false
+ },
+ "Health-Ade": {
+  "ko": "헬스에이드",
+  "kind": "brand",
+  "what": "콤부차 브랜드",
+  "drop": false
+ },
+ "Kettl": {
+  "ko": "케틀",
+  "kind": "brand",
+  "what": "일본 녹차와 말차 브랜드",
+  "drop": false
+ },
+ "Spindrift": {
+  "ko": "스핀드리프트",
+  "kind": "brand",
+  "what": "과즙을 넣은 탄산수 브랜드",
+  "drop": false
+ },
+ "Dr. Pepper": {
+  "ko": "닥터페퍼",
+  "kind": "product",
+  "what": "여러 향을 섞은 탄산음료",
+  "drop": false
+ },
+ "REIGN Total Body Fuel": {
+  "ko": "레인 토탈 바디 퓨얼",
+  "kind": "product",
+  "what": "설탕을 넣지 않은 에너지 음료",
+  "drop": false
+ },
+ "Bang Energy": {
+  "ko": "뱅 에너지",
+  "kind": "brand",
+  "what": "캔 에너지 음료 브랜드",
+  "drop": false
+ },
+ "La Croix": {
+  "ko": "라크로이",
+  "kind": "brand",
+  "what": "향을 더한 탄산수 브랜드",
+  "drop": false
+ },
+ "High Noon Sun Sips": {
+  "ko": "하이 눈 선 십스",
+  "kind": "product",
+  "what": "보드카에 과즙과 탄산을 섞은 캔 술",
+  "drop": false
+ },
+ "Miller Lite": {
+  "ko": "밀러 라이트",
+  "kind": "product",
+  "what": "미국 라이트 맥주",
+  "drop": false
+ },
+ "Grey Goose": {
+  "ko": "그레이 구스",
+  "kind": "brand",
+  "what": "프랑스 보드카 브랜드",
+  "drop": false
+ },
+ "Maker’s Mark": {
+  "ko": "메이커스 마크",
+  "kind": "product",
+  "what": "미국 켄터키 버번위스키",
+  "drop": false
+ },
+ "Clorox Free & Clear Multi-Surface Spray Cleaner": {
+  "ko": "크로락스 프리 앤 클리어 다목적 스프레이 세정제",
+  "kind": "product",
+  "what": "집 안 여러 곳에 뿌려 닦는 세정제",
+  "drop": false
+ },
+ "Cascade Platinum Plus": {
+  "ko": "캐스케이드 플래티넘 플러스",
+  "kind": "product",
+  "what": "식기세척기용 세제",
+  "drop": false
+ },
+ "Viva Signature Cloth": {
+  "ko": "비바 시그니처 클로스",
+  "kind": "product",
+  "what": "천 느낌의 키친타월",
+  "drop": false
+ },
+ "Brawny Tear-A-Square": {
+  "ko": "브로니 테어 어 스퀘어",
+  "kind": "product",
+  "what": "작은 칸으로 뜯어 쓰는 키친타월",
+  "drop": false
+ },
+ "Lodge": {
+  "ko": "롯지",
+  "kind": "brand",
+  "what": "무쇠 팬으로 알려진 브랜드",
+  "drop": false
+ },
+ "All-Clad D3 Stainless 10-Piece Set": {
+  "ko": "올클래드 D3 스테인리스 10피스 세트",
+  "kind": "product",
+  "what": "스테인리스 냄비와 팬 세트",
+  "drop": false
+ },
+ "Simple Modern Classic Tumbler": {
+  "ko": "심플 모던 클래식 텀블러",
+  "kind": "product",
+  "what": "빨대를 꽂아 쓰는 스테인리스 텀블러",
+  "drop": false
+ },
+ "Duralex Picardie tumblers": {
+  "ko": "듀라렉스 피카디 유리컵",
+  "kind": "product",
+  "what": "강화유리로 만든 컵",
+  "drop": false
+ },
+ "Silk & Snow Hand-Knitted Weighted Blanket": {
+  "ko": "실크 앤 스노우 손뜨개 중량 담요",
+  "kind": "product",
+  "what": "손으로 짠 무거운 담요",
+  "drop": true,
+  "why": "온라인 위주로 파는 제품이라 매장에서 찾기 어려움"
+ },
+ "Luxome Cooling Weighted Blanket": {
+  "ko": "럭솜 쿨링 중량 담요",
+  "kind": "product",
+  "what": "시원한 감촉의 무거운 담요",
+  "drop": true,
+  "why": "온라인 위주로 파는 제품이라 매장에서 찾기 어려움"
+ },
+ "Brooklinen Down comforter": {
+  "ko": "브루클리넨 다운 이불",
+  "kind": "product",
+  "what": "다운 충전재를 넣은 이불",
+  "drop": false
+ },
+ "OXO Good Grips Smart Seal Glass Containers": {
+  "ko": "옥소 굿그립 스마트씰 유리 용기",
+  "kind": "product",
+  "what": "잠금 뚜껑이 달린 유리 반찬통",
+  "drop": false
+ },
+ "IRIS": {
+  "ko": "아이리스",
+  "kind": "brand",
+  "what": "플라스틱 수납함 브랜드",
+  "drop": false
+ },
+ "Rubbermaid FastTrack": {
+  "ko": "러버메이드 패스트트랙",
+  "kind": "product",
+  "what": "차고 벽에 다는 수납 레일",
+  "drop": false
+ },
+ "Cora": {
+  "ko": "코라",
+  "kind": "brand",
+  "what": "탐폰과 생리대 브랜드",
+  "drop": false
+ },
+ "Organyc": {
+  "ko": "콜만",
+  "kind": "brand",
+  "what": "이탈리아 유기농 면 생리대 브랜드",
+  "drop": false
+ },
+ "Euki": {
+  "ko": "유키",
+  "kind": "brand",
+  "what": "생리 주기를 기록하는 앱",
+  "drop": true,
+  "why": "휴대폰 앱이라 매장에서 파는 물건이 아님"
+ },
+ "Up & Up": {
+  "ko": "업 앤 업",
+  "kind": "brand",
+  "what": "마트 타겟의 생활용품 자체 브랜드",
+  "drop": false
+ },
+ "Pampers Swaddlers Overnights": {
+  "ko": "팸퍼스 스와들러 오버나이트",
+  "kind": "product",
+  "what": "밤에 채우는 아기 기저귀",
+  "drop": false
+ },
+ "Little Spoon": {
+  "ko": "리틀 스푼",
+  "kind": "brand",
+  "what": "이유식과 아기 간식 브랜드",
+  "drop": false
+ },
+ "Happy Baby": {
+  "ko": "해피 베이비",
+  "kind": "brand",
+  "what": "유기농 이유식과 아기 간식 브랜드",
+  "drop": false
+ },
+ "Rotring 600": {
+  "ko": "로트링 600",
+  "kind": "product",
+  "what": "금속 몸통의 샤프와 볼펜",
+  "drop": false
+ },
+ "Pilot Vanishing Point": {
+  "ko": "파이롯트 배니싱 포인트",
+  "kind": "product",
+  "what": "뚜껑 없이 눌러 쓰는 만년필",
+  "drop": false
+ },
+ "Scribbles That Matter": {
+  "ko": "스크리블스 댓 매터",
+  "kind": "brand",
+  "what": "점이 찍힌 다이어리용 노트 브랜드",
+  "drop": true,
+  "why": "온라인 위주로 파는 제품이라 매장에서 찾기 어려움"
+ },
+ "Amazon Kindle Scribe, Kindle Scribe (64GB), Kindle Scribe Colorsoft, Kindle Scribe (11-inch)": {
+  "ko": "아마존 킨들 스크라이브",
+  "kind": "product",
+  "what": "펜으로 필기하는 전자책 단말기",
+  "drop": false
+ },
+ "Polychromos": {
+  "ko": "파버카스텔 폴리크로모스",
+  "kind": "product",
+  "what": "유성 색연필",
+  "drop": false
+ },
+ "Winsor & Newton Cotman tubes/pans": {
+  "ko": "윈저앤뉴튼 코트만 수채 물감",
+  "kind": "product",
+  "what": "튜브와 고체로 나오는 수채 물감",
+  "drop": false
+ },
+ "Spirit Island": {
+  "ko": "스피릿 아일랜드",
+  "kind": "product",
+  "what": "정령이 되어 섬을 지키는 협력 게임",
+  "drop": false
+ },
+ "Brass: Birmingham": {
+  "ko": "브라스: 버밍엄",
+  "kind": "product",
+  "what": "산업 혁명기를 다룬 전략 보드게임",
+  "drop": false
+ },
+ "Hape": {
+  "ko": "하페",
+  "kind": "brand",
+  "what": "나무 장난감 브랜드",
+  "drop": false
+ },
+ "Plan Toys": {
+  "ko": "플랜토이",
+  "kind": "brand",
+  "what": "태국 나무 장난감 브랜드",
+  "drop": false
+ },
+ "Mattel": {
+  "ko": "마텔",
+  "kind": "brand",
+  "what": "바비 인형으로 알려진 장난감 브랜드",
+  "drop": false
+ },
+ "McFarlane": {
+  "ko": "맥팔레인 토이즈",
+  "kind": "brand",
+  "what": "만화와 영화 캐릭터 피규어 브랜드",
+  "drop": false
+ },
+ "Orville Redenbacher's": {
+  "ko": "오빌 레덴바커",
+  "kind": "brand",
+  "what": "전자레인지 팝콘 브랜드",
+  "drop": false
+ },
+ "Nongshim": {
+  "ko": "농심",
+  "kind": "brand",
+  "what": "라면을 만드는 한국 브랜드",
+  "drop": false,
+  "kr": true
+ },
+ "Horizon Organic": {
+  "ko": "호라이즌 오가닉",
+  "kind": "brand",
+  "what": "유기농 우유 브랜드",
+  "drop": false
+ },
+ "Peet’s": {
+  "ko": "피츠 커피",
+  "kind": "brand",
+  "what": "원두커피 브랜드",
+  "drop": false
+ },
+ "Brooklinen Classic Percale Duvet Cover": {
+  "ko": "브루클리넨 클래식 퍼케일 이불 커버",
+  "kind": "product",
+  "what": "면으로 된 이불 커버",
+  "drop": false
+ },
+ "Coop Home Goods Original Adjustable Pillow": {
+  "ko": "쿱 홈 굿즈 오리지널 조절 베개",
+  "kind": "product",
+  "what": "속을 덜고 채워 높이를 맞추는 베개",
+  "drop": false
+ },
+ "Flo": {
+  "ko": "플로",
+  "kind": "brand",
+  "what": "생리 주기를 기록하는 앱",
+  "drop": true,
+  "why": "휴대폰 앱이라 매장에서 파는 물건이 아님"
+ },
+ "Full Focus Planner": {
+  "ko": "풀 포커스 플래너",
+  "kind": "product",
+  "what": "석 달 단위로 쓰는 종이 플래너",
+  "drop": false
+ },
+ "Saalt": {
+  "ko": "솔트",
+  "kind": "brand",
+  "what": "생리컵과 생리 팬티 브랜드",
+  "drop": false
+ }
+}

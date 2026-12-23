@@ -1,0 +1,10 @@
+---
+// 묶음 다섯 개를 한 줄 노선으로 보여준다. 지금 보는 묶음의 역만 커진다.
+import { t } from '../lib/copy.js';
+const { chapters, base = '', current } = Astro.props;
+---
+<nav class="lines" aria-label={t('lines.label')}>
+  <div class="lines-in">
+    {chapters.map((c) => <a href={`${base}#${c.id}`} style={`--line:${c.color}`} aria-current={c.id === current ? 'true' : undefined}><span>{c.name}</span></a>)}
+  </div>
+</nav>

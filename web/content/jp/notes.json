@@ -1,0 +1,41 @@
+{
+ "_설명": "사기 전에 알아야 할 주의. 확인한 사실만 적는다. products는 일본어 원문 이름, items는 품목 slug.",
+ "products": {
+  "リポビタンD": {
+   "text": "15세 이상만 하루 1병까지 마시라고 제조사가 안내해요.",
+   "source": "https://brand.taisho.co.jp/lipovitan/lipod/about"
+  },
+  "ウエラトーン 2+1 クリームタイプ": {
+   "text": "염색약이에요. 쓰기 48시간 전에 피부 알레르기 시험을 하라고 제조사가 안내해요.",
+   "source": "https://www.wella.com/retail/jp-JP/haircolor/assets/download/WELLATON2_1_CREAM_instruction.pdf"
+  }
+ },
+ "items": {
+  "beer": {
+   "text": "일본은 20살부터 술을 살 수 있어요."
+  },
+  "chuhai": {
+   "text": "일본은 20살부터 술을 살 수 있어요."
+  },
+  "sake": {
+   "text": "일본은 20살부터 술을 살 수 있어요."
+  },
+  "whisky": {
+   "text": "일본은 20살부터 술을 살 수 있어요."
+  },
+  "cookware": {
+   "text": "칼은 비행기에 못 들고 타요. 부치는 짐에 넣어야 해요."
+  },
+  "instant": {
+   "text": "고기가 든 식품은 한국에 들어올 때 검역 신고 대상일 수 있어요.",
+   "source": "https://www.mafra.go.kr"
+  },
+  "dairy": {
+   "text": "우유, 치즈, 버터는 한국에 들어올 때 검역 신고 대상이에요.",
+   "source": "https://www.mafra.go.kr"
+  },
+  "babyfood": {
+   "text": "먹는 개월 수와 알레르기 표시를 직원에게 꼭 확인하세요."
+  }
+ }
+}

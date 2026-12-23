@@ -1,0 +1,172 @@
+{
+ "_설명": "한국어 2~3위 가운데 현지어 추천에도 있는 것만 사람이 적는다. 1위는 content/<나라>/ko-match.json 에 있다. same: 제품(같은 제품), 브랜드(브랜드 이름끼리 같거나 현지어 쪽이 브랜드 이름), 다른 제품(브랜드만 같은 다른 제품). local 이 1~3위 밖이어도 답에 나왔으면 적는다. ko 와 local 이 모두 이번 데이터와 같을 때만 쓰인다.",
+ "jp": {
+  "masks": [
+   {
+    "ko": "이니스프리 수퍼 화산송이 모공 마스크",
+    "local": "innisfree スーパーヴォルカニック ポア クレイマスク",
+    "same": "제품"
+   }
+  ],
+  "chocolate": [
+   {
+    "ko": "린트",
+    "local": "リンツ",
+    "same": "브랜드"
+   }
+  ],
+  "pens": [
+   {
+    "ko": "카쿠노",
+    "local": "パイロット「カクノ」",
+    "same": "제품"
+   },
+   {
+    "ko": "라미 사파리",
+    "local": "ラミー サファリ",
+    "same": "제품"
+   }
+  ],
+  "diapers": [
+   {
+    "ko": "팸퍼스",
+    "local": "パンパース",
+    "same": "브랜드"
+   }
+  ],
+  "art": [
+   {
+    "ko": "Daniel Smith",
+    "local": "ダニエル・スミス",
+    "same": "브랜드"
+   }
+  ],
+  "icecream": [
+   {
+    "ko": "Häagen-Dazs",
+    "local": "ハーゲンダッツ ミニカップ バニラ",
+    "same": "브랜드"
+   },
+   {
+    "ko": "하겐다즈 마카다미아넛",
+    "local": "ハーゲンダッツ ミニカップ バニラ",
+    "same": "다른 제품"
+   }
+  ],
+  "energy": [
+   {
+    "ko": "레드불",
+    "local": "レッドブル",
+    "same": "브랜드"
+   }
+  ],
+  "coffee": [
+   {
+    "ko": "스타벅스",
+    "local": "スターバックス カフェ モーメント スムース",
+    "same": "브랜드"
+   }
+  ],
+  "water": [
+   {
+    "ko": "Evian",
+    "local": "エビアン",
+    "same": "브랜드"
+   }
+  ],
+  "cookware": [
+   {
+    "ko": "스타우브",
+    "local": "STAUB",
+    "same": "브랜드"
+   }
+  ]
+ },
+ "us": {
+  "base-makeup": [
+   {
+    "ko": "에스티 로더 – 더블웨어 스테이 인 플레이스 메이크업",
+    "local": "Estée Lauder Double Wear Stay-in-Place",
+    "same": "제품"
+   }
+  ],
+  "fragrance": [
+   {
+    "ko": "Bleu de Chanel",
+    "local": "Bleu de Chanel",
+    "same": "제품"
+   }
+  ],
+  "chocolate": [
+   {
+    "ko": "린트",
+    "local": "Lindt",
+    "same": "브랜드"
+   }
+  ],
+  "icecream": [
+   {
+    "ko": "Häagen-Dazs",
+    "local": "Häagen-Dazs",
+    "same": "브랜드"
+   },
+   {
+    "ko": "하겐다즈 마카다미아넛",
+    "local": "Häagen-Dazs",
+    "same": "브랜드"
+   }
+  ],
+  "oral": [
+   {
+    "ko": "Philips Sonicare",
+    "local": "Philips Sonicare 4100",
+    "same": "브랜드"
+   }
+  ],
+  "pens": [
+   {
+    "ko": "라미 사파리",
+    "local": "Lamy Safari",
+    "same": "제품"
+   },
+   {
+    "ko": "카쿠노",
+    "local": "Pilot Vanishing Point",
+    "same": "다른 제품"
+   }
+  ],
+  "energy": [
+   {
+    "ko": "레드불",
+    "local": "Red Bull",
+    "same": "브랜드"
+   }
+  ],
+  "whisky": [
+   {
+    "ko": "Wild Turkey 101",
+    "local": "Wild Turkey 101",
+    "same": "제품"
+   }
+  ],
+  "cookware": [
+   {
+    "ko": "스타우브",
+    "local": "Staub Round Cocotte (5.5 Qt)",
+    "same": "브랜드"
+   }
+  ],
+  "diapers": [
+   {
+    "ko": "하기스 네이처메이드",
+    "local": "Huggies",
+    "same": "브랜드"
+   },
+   {
+    "ko": "팸퍼스",
+    "local": "Pampers Swaddlers Overnights",
+    "same": "브랜드"
+   }
+  ]
+ }
+}

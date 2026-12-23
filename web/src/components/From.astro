@@ -1,0 +1,10 @@
+---
+// 데이터 바로 옆에 붙이는 출처 줄. 그 데이터가 나온 GenRank.com 페이지와 측정 주를 함께 적는다.
+// links: [{ href, text, week }] 같은 주에 잰 것은 한 번만 적는다.
+import { day } from '../lib/genrank.js';
+import { t } from '../lib/copy.js';
+const { links, class: cls = '' } = Astro.props;
+const weeks = [...new Set(links.map((l) => l.week))];
+const groups = weeks.map((w) => ({ week: w, links: links.filter((l) => l.week === w) }));
+---
+<p class:list={['from', cls]}>{t('from.source')} {groups.map((g, i) => <>{i > 0 && ', '}{g.links.map((l, j) => <>{j > 0 && ', '}<a href={l.href} target="_blank" rel="noopener" data-from={l.id}>{l.text}</a></>)}{g.week && <> <span class="nb">{t('from.week', { week: day(g.week) })}</span></>}</>)}</p>

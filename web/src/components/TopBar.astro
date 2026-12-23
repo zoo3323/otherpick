@@ -1,0 +1,9 @@
+---
+import Icon from './Icon.astro';
+import { t } from '../lib/copy.js';
+const { back = '/', label = t('bar.home'), list = true } = Astro.props;
+---
+<header class="topbar">
+  <a href={back} class="bar-link"><Icon name="back" />{label}</a>
+  {list && <a href="/list/" class="bar-link"><Icon name="bag" />{t('bar.list')}<span class="count" data-list-count hidden></span></a>}
+</header>

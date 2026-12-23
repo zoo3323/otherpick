@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import TopBar from '../components/TopBar.astro';
+import Votes from '../components/Votes.astro';
+import { books } from '../lib/site.js';
+import { pageSeo } from '../lib/seo.js';
+import { t, rich } from '../lib/copy.js';
+import { day } from '../lib/genrank.js';
+const { jp, us } = books;
+const lines = jp.chapters.map((c) => ({ line: c.color, tint: c.tint }));
+const sample = jp.bySlug.cleansing.products[0];
+const ais = [...new Set([...jp.edition.ais, ...us.edition.ais])].sort();
+const label = jp.edition.label === us.edition.label ? jp.edition.label : `${jp.edition.label}, ${us.edition.label}`;
+// AI 이름이 GPT- 와 6 으로 나뉘지 않게 이름마다 묶는다.
+const aiLine = ais.reduce((s, a) => s.replace(a, `<span class="nb">${a}</span>`), rich('about.2.ais', { ais: ais.join(', ') }));
+const style = (n) => `--line:${lines[n].line};--tint:${lines[n].tint}`;
+---
+<Base seo={pageSeo({ title: t('about.title'), description: t('seo.about.desc'), path: '/about/', image: '/og/about.png' })} bodyClass="plain">
+  <TopBar />
+  <main id="main" class="sheet about">
+    <h1>{t('about.title')}</h1>
+    <ol class="steps">
+      <li style={style(0)}>
+        <div class="step-text"><h2>{t('about.1.title')}</h2><p>{t('about.1.body', { jpTotal: jp.diff.total, jpAway: jp.diff.away, usTotal: us.diff.total, usAway: us.diff.away })} <a class="nb" href="/diff/#far-jp">{t('about.1.jp', { n: jp.diff.away })}</a> <a class="nb" href="/diff/#far-us">{t('about.1.us', { n: us.diff.away })}</a></p></div>
+        <p class="step-art asks-art"><span>세안제 추천해 줘</span><span lang="ja">おすすめの<wbr />洗顔料は？</span><span lang="en">What are the best face washes?</span></p>
+      </li>
+      <li style={style(2)}>
+        <div class="step-text"><h2>{t('about.2.title')}</h2><p>{t('about.2.body')}{ais.length > 0 && <> <span set:html={aiLine} /></>}</p></div>
+        <div class="step-art">{sample.ais ? <Votes ais={sample.ais} total={sample.aisTotal} question={sample.questionKo} href={sample.asked} from={sample.askedFrom} /> : <Votes ais={0} total={6} />}</div>
+      </li>
+      <li style={style(3)}>
+        <div class="step-text"><h2>{t('about.3.title')}</h2><p set:html={rich('about.3.body', { label, jpItems: jp.items.length, usItems: us.items.length })} /></div>
+        <p class="step-art nums-art" aria-hidden="true">{[1, 2, 3].map((rank) => <span class="num">{t('route.place', { rank })}</span>)}</p>
+      </li>
+    </ol>
+    <section>
+      <h2>{t('about.notes')}</h2>
+      <ul class="notes">{[1, 2, 3, 4, 5, 6, 7, 8].map((n) => <li>{t(`about.note.${n}`)}</li>)}{jp.edition.got && <li>{t('about.note.9', { day: day(jp.edition.got) })}</li>}</ul>
+    </section>
+  </main>
+</Base>

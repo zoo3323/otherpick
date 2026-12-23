@@ -1,0 +1,33 @@
+---
+// 품목 하나의 1위가 언어마다 갈라지는 노선. book 의 언어만 색으로 칠하고 나머지는 회색으로 둔다.
+import { t } from '../lib/copy.js';
+const { item, book, other = null, showLocal = false } = Astro.props;
+// 1위가 매장에서 살 수 없는 것이면 이름은 그대로 보여주고 살 수 없다고 적는다.
+const firstOf = (i) => { const p = i.products[0]; return p.rank === 1 ? { name: p.ko, local: p.local } : { name: i.skipped.find((s) => s.rank === 1)?.ko, dropped: true }; };
+const rows = [
+  { id: 'ko', tongue: '한국어', name: item.koTop, place: item.koPlace },
+  ...['jp', 'us'].map((id) => {
+    const [b, i] = id === book.id ? [book, item] : [other?.book, other?.item];
+    if (!i) return null;
+    return { id, tongue: b.tongue, ...firstOf(i), place: i.place, lang: b.lang, href: id !== book.id ? i.href : null, country: b.name, here: id === book.id };
+  }),
+].filter((r) => r?.name || r?.local);
+---
+<div class="route" data-route>
+  <p class="route-from"><span class="route-q">{t('route.ask', { item: item.name })}</span></p>
+  <ol class="route-to" style={`--n:${rows.length}`}>
+    {rows.map((r, i) => {
+      const Tag = r.href ? 'a' : 'div';
+      return (
+        <li class:list={['stop', r.here && 'here']} style={`--i:${i}`}>
+          <Tag class="stop-in" href={r.href}>
+            <span class="stop-tongue">{t('route.in', { tongue: r.tongue })}<span class="made" data-made={r.id}>{r.dropped ? t('route.dropped') : r.place}</span></span>
+            <strong class="stop-name" data-stop={r.id}>{r.name || <span lang={r.lang}>{r.local}</span>}</strong>
+            {r.here && showLocal && <span class="stop-local" lang={r.lang} data-stop-local>{r.local}</span>}
+            {r.href && <span class="stop-go">{t('route.go', { country: r.country })}</span>}
+          </Tag>
+        </li>
+      );
+    })}
+  </ol>
+</div>

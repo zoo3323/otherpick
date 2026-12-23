@@ -1,0 +1,43 @@
+---
+import { getImage } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import TopBar from '../components/TopBar.astro';
+import Icon from '../components/Icon.astro';
+import { books, imageOf } from '../lib/site.js';
+import { pageSeo } from '../lib/seo.js';
+import { t } from '../lib/copy.js';
+import { day } from '../lib/genrank.js';
+import { card } from '../lib/show.js';
+const map = {};
+for (const b of Object.values(books)) for (const i of b.items) map[`${b.id}/${i.slug}`] = { name: i.name, place: b.name, lang: b.lang, color: i.color, tint: i.tint, from: i.from, cards: i.products.map(card), ranks: Object.fromEntries(i.products.filter((p) => p.rank).map((p) => [p.local, p.rank])), fromText: `GenRank.com ${t('from.item', { tongue: b.tongue, item: i.name })}`, week: b.edition.week ? t('from.week', { week: day(b.edition.week) }) : '', img: (await getImage({ src: imageOf[i.slug], width: 280, height: 280, quality: 80 })).src };
+const json = JSON.stringify(map).replace(/</g, '\\u003c');
+---
+<Base seo={pageSeo({ title: t('list.title'), description: t('seo.list.desc'), path: '/list/' })} bodyClass="plain">
+  <TopBar list={false} />
+  <main id="main" class="sheet">
+    <h1>{t('list.title')}</h1>
+    <p class="lead" data-list-lead hidden>{t('list.lead')}</p>
+    <button type="button" class="primary list-tour" data-tour hidden><Icon name="show" /><span>{t('list.tour')}</span></button>
+    <button type="button" class="second list-send" data-send-list hidden><Icon name="send" /><span>{t('list.send')}</span></button>
+    <ul class="picked" data-picked></ul>
+    <div class="empty" data-empty hidden>
+      <p>{t('list.empty')}</p>
+      <a class="primary" href="/">{t('list.toHome')}</a>
+    </div>
+    <noscript><p>{t('list.noscript')}</p></noscript>
+  </main>
+  <template id="row">
+    <li>
+      <a class="picked-img"></a>
+      <div class="other-text"><span class="local mid"></span><p class="ko"><b class="place"></b><span></span></p><p class="replied"></p><p class="moved"></p><p class="from"><a target="_blank" rel="noopener"></a> <span class="nb"></span></p></div>
+      <button type="button" class="second swap" data-show data-swap></button>
+      <div class="other-acts">
+        <button type="button" class="small" data-done aria-pressed="false"><Icon name="check" size={20} /><span>{t('list.done')}</span></button>
+        <button type="button" class="small" data-show=""><Icon name="show" size={20} />{t('row.show')}</button>
+        <button type="button" class="small" data-remove><Icon name="trash" size={20} />{t('list.remove')}</button>
+      </div>
+    </li>
+  </template>
+  <script is:inline type="application/json" id="item-map" set:html={json} />
+  <script>import '../scripts/picked.js';</script>
+</Base>

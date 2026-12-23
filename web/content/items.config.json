@@ -1,0 +1,361 @@
+{
+ "chapters": [
+  {
+   "id": "beauty",
+   "name": "세안·화장",
+   "color": "#C9245F",
+   "items": [
+    "cleansing",
+    "toner",
+    "serum",
+    "moisturizer",
+    "masks",
+    "suncare",
+    "base-makeup",
+    "lip",
+    "haircare",
+    "bodycare",
+    "oral",
+    "fragrance"
+   ],
+   "tint": "#FCEBF2"
+  },
+  {
+   "id": "food",
+   "name": "간식·먹을 것",
+   "color": "#CB4B00",
+   "items": [
+    "snacks",
+    "chocolate",
+    "icecream",
+    "instant",
+    "souvenirs",
+    "condiments",
+    "cereal",
+    "bread",
+    "dairy"
+   ],
+   "tint": "#FDEEE2"
+  },
+  {
+   "id": "drink",
+   "name": "마실 것",
+   "color": "#007A56",
+   "items": [
+    "coffee",
+    "tea",
+    "softdrinks",
+    "energy",
+    "water",
+    "beer",
+    "chuhai",
+    "sake",
+    "whisky"
+   ],
+   "tint": "#E3F4ED"
+  },
+  {
+   "id": "home",
+   "name": "생활용품",
+   "color": "#1A5FCB",
+   "items": [
+    "cleaning",
+    "paper",
+    "cookware",
+    "tableware",
+    "towels",
+    "storage",
+    "feminine",
+    "diapers",
+    "babyfood"
+   ],
+   "tint": "#E6EFFC"
+  },
+  {
+   "id": "fun",
+   "name": "문구·취미",
+   "color": "#6A42BC",
+   "items": [
+    "pens",
+    "notebooks",
+    "art",
+    "boardgames",
+    "toys",
+    "figures"
+   ],
+   "tint": "#F0EAFA"
+  }
+ ],
+ "items": [
+  {
+   "slug": "cleansing",
+   "name": "클렌징",
+   "chapter": "beauty",
+   "key": "products-beauty-cleansing"
+  },
+  {
+   "slug": "toner",
+   "name": "토너",
+   "chapter": "beauty",
+   "key": "products-beauty-toner"
+  },
+  {
+   "slug": "serum",
+   "name": "세럼",
+   "chapter": "beauty",
+   "key": "products-beauty-serum"
+  },
+  {
+   "slug": "moisturizer",
+   "name": "크림·로션",
+   "chapter": "beauty",
+   "key": "products-beauty-moisturizer"
+  },
+  {
+   "slug": "masks",
+   "name": "마스크팩",
+   "chapter": "beauty",
+   "key": "products-beauty-masks"
+  },
+  {
+   "slug": "suncare",
+   "name": "선크림",
+   "chapter": "beauty",
+   "key": "products-beauty-suncare"
+  },
+  {
+   "slug": "base-makeup",
+   "name": "쿠션·베이스",
+   "chapter": "beauty",
+   "key": "products-beauty-base-makeup"
+  },
+  {
+   "slug": "lip",
+   "name": "립",
+   "chapter": "beauty",
+   "key": "products-beauty-lip"
+  },
+  {
+   "slug": "haircare",
+   "name": "헤어케어",
+   "chapter": "beauty",
+   "key": "products-beauty-haircare"
+  },
+  {
+   "slug": "bodycare",
+   "name": "바디·핸드",
+   "chapter": "beauty",
+   "key": "products-beauty-bath"
+  },
+  {
+   "slug": "oral",
+   "name": "양치용품",
+   "chapter": "beauty",
+   "key": "products-beauty-oral"
+  },
+  {
+   "slug": "fragrance",
+   "name": "향수",
+   "chapter": "beauty",
+   "key": "products-beauty-fragrance"
+  },
+  {
+   "slug": "snacks",
+   "name": "과자",
+   "chapter": "food",
+   "key": "products-food-snacks"
+  },
+  {
+   "slug": "chocolate",
+   "name": "초콜릿·사탕",
+   "chapter": "food",
+   "key": "products-food-chocolate"
+  },
+  {
+   "slug": "icecream",
+   "name": "아이스크림",
+   "chapter": "food",
+   "key": "products-food-frozen"
+  },
+  {
+   "slug": "instant",
+   "name": "간편식",
+   "chapter": "food",
+   "key": "products-food-instant"
+  },
+  {
+   "slug": "souvenirs",
+   "name": "선물용 과자",
+   "chapter": "food",
+   "key": "products-food-souvenirs"
+  },
+  {
+   "slug": "condiments",
+   "name": "소스·조미료",
+   "chapter": "food",
+   "key": "products-food-condiments"
+  },
+  {
+   "slug": "cereal",
+   "name": "시리얼",
+   "chapter": "food",
+   "key": "products-food-breakfast"
+  },
+  {
+   "slug": "bread",
+   "name": "빵",
+   "chapter": "food",
+   "key": "products-food-bread"
+  },
+  {
+   "slug": "dairy",
+   "name": "우유·두유",
+   "chapter": "food",
+   "key": "products-food-dairy"
+  },
+  {
+   "slug": "coffee",
+   "name": "커피",
+   "chapter": "drink",
+   "key": "products-food-coffee"
+  },
+  {
+   "slug": "tea",
+   "name": "차",
+   "chapter": "drink",
+   "key": "products-food-tea"
+  },
+  {
+   "slug": "softdrinks",
+   "name": "탄산·주스",
+   "chapter": "drink",
+   "key": "products-food-softdrinks"
+  },
+  {
+   "slug": "energy",
+   "name": "에너지 음료",
+   "chapter": "drink",
+   "key": "products-food-energy-drinks"
+  },
+  {
+   "slug": "water",
+   "name": "생수",
+   "chapter": "drink",
+   "key": "products-food-water"
+  },
+  {
+   "slug": "beer",
+   "name": "맥주",
+   "chapter": "drink",
+   "key": "products-food-beer"
+  },
+  {
+   "slug": "chuhai",
+   "name": "츄하이",
+   "chapter": "drink",
+   "key": "products-food-rtd"
+  },
+  {
+   "slug": "sake",
+   "name": "사케",
+   "chapter": "drink",
+   "key": "products-food-sake"
+  },
+  {
+   "slug": "whisky",
+   "name": "위스키",
+   "chapter": "drink",
+   "key": "products-food-spirits"
+  },
+  {
+   "slug": "cleaning",
+   "name": "세제",
+   "chapter": "home",
+   "key": "products-home-cleaning"
+  },
+  {
+   "slug": "paper",
+   "name": "휴지·키친타월",
+   "chapter": "home",
+   "key": "products-home-paper"
+  },
+  {
+   "slug": "cookware",
+   "name": "칼·조리도구",
+   "chapter": "home",
+   "key": "products-home-cookware"
+  },
+  {
+   "slug": "tableware",
+   "name": "그릇·컵",
+   "chapter": "home",
+   "key": "products-home-tableware"
+  },
+  {
+   "slug": "towels",
+   "name": "침구·수건",
+   "chapter": "home",
+   "key": "products-home-bedding"
+  },
+  {
+   "slug": "storage",
+   "name": "보관용기",
+   "chapter": "home",
+   "key": "products-home-storage"
+  },
+  {
+   "slug": "feminine",
+   "name": "생리용품",
+   "chapter": "home",
+   "key": "products-beauty-feminine"
+  },
+  {
+   "slug": "diapers",
+   "name": "기저귀·물티슈",
+   "chapter": "home",
+   "key": "products-baby-diapering"
+  },
+  {
+   "slug": "babyfood",
+   "name": "이유식",
+   "chapter": "home",
+   "key": "products-baby-food"
+  },
+  {
+   "slug": "pens",
+   "name": "펜",
+   "chapter": "fun",
+   "key": "products-office-pens"
+  },
+  {
+   "slug": "notebooks",
+   "name": "노트·다이어리",
+   "chapter": "fun",
+   "key": "products-office-notebooks"
+  },
+  {
+   "slug": "art",
+   "name": "미술용품",
+   "chapter": "fun",
+   "key": "products-office-art"
+  },
+  {
+   "slug": "boardgames",
+   "name": "보드게임",
+   "chapter": "fun",
+   "key": "products-baby-boardgames"
+  },
+  {
+   "slug": "toys",
+   "name": "장난감",
+   "chapter": "fun",
+   "key": "products-baby-toys"
+  },
+  {
+   "slug": "figures",
+   "name": "피규어·프라모델",
+   "chapter": "fun",
+   "key": "products-baby-dolls"
+  }
+ ]
+}

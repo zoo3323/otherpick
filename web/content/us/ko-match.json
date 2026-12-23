@@ -1,0 +1,23 @@
+{
+ "_설명": "한국어 지수 1위(ko)와 같은 제품이나 브랜드가 영어 순위(local)에 있는 품목만 사람이 적는다. 두 이름이 모두 이번 달 데이터와 같을 때만 쓰인다.",
+ "instant": {
+  "ko": "농심 신라면",
+  "local": "Shin Ramyun",
+  "same": "제품"
+ },
+ "toys": {
+  "ko": "레고",
+  "local": "LEGO",
+  "same": "브랜드"
+ },
+ "diapers": {
+  "ko": "하기스",
+  "local": "Huggies",
+  "same": "브랜드"
+ },
+ "cleansing": {
+  "ko": "바이오더마 센시비오 H2O",
+  "local": "Bioderma Sensibio H2O Micellar Water",
+  "same": "제품"
+ }
+}

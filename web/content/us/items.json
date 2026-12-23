@@ -1,0 +1,214 @@
+{
+ "cleansing": {
+  "shelf": "Facial Cleansers",
+  "read": "페이셜 클렌저즈",
+  "noun": "facial cleanser"
+ },
+ "toner": {
+  "shelf": "Toner",
+  "read": "토너",
+  "noun": "toner"
+ },
+ "serum": {
+  "shelf": "Serum",
+  "read": "세럼",
+  "noun": "serum"
+ },
+ "moisturizer": {
+  "shelf": "Moisturizers",
+  "read": "모이스처라이저즈",
+  "noun": "moisturizer"
+ },
+ "masks": {
+  "shelf": "Face Masks",
+  "read": "페이스 마스크스",
+  "noun": "face masks"
+ },
+ "suncare": {
+  "shelf": "Sunscreen",
+  "read": "선스크린",
+  "noun": "sunscreen"
+ },
+ "base-makeup": {
+  "shelf": "Foundation",
+  "read": "파운데이션",
+  "noun": "foundation",
+  "name": "베이스 화장"
+ },
+ "lip": {
+  "shelf": "Lips",
+  "read": "립스",
+  "noun": "lip makeup"
+ },
+ "haircare": {
+  "shelf": "Hair Care",
+  "read": "헤어 케어",
+  "noun": "hair care products"
+ },
+ "bodycare": {
+  "shelf": "Bath & Body",
+  "read": "배스 앤 바디",
+  "noun": "body wash"
+ },
+ "oral": {
+  "shelf": "Oral Care",
+  "read": "오럴 케어",
+  "noun": "toothpaste"
+ },
+ "fragrance": {
+  "shelf": "Fragrance",
+  "read": "프레이그런스",
+  "noun": "perfume"
+ },
+ "snacks": {
+  "shelf": "Snacks",
+  "read": "스낵스",
+  "noun": "snacks"
+ },
+ "chocolate": {
+  "shelf": "Candy",
+  "read": "캔디",
+  "noun": "chocolate"
+ },
+ "icecream": {
+  "shelf": "Ice Cream",
+  "read": "아이스크림",
+  "noun": "ice cream"
+ },
+ "instant": {
+  "shelf": "Instant Meals",
+  "read": "인스턴트 밀스",
+  "noun": "instant meals"
+ },
+ "condiments": {
+  "shelf": "Condiments",
+  "read": "칸디먼츠",
+  "noun": "sauces or spices"
+ },
+ "cereal": {
+  "shelf": "Cereal",
+  "read": "시리얼",
+  "noun": "cereal"
+ },
+ "dairy": {
+  "shelf": "Dairy",
+  "read": "데어리",
+  "noun": "dairy products",
+  "name": "우유·버터·치즈"
+ },
+ "coffee": {
+  "shelf": "Coffee",
+  "read": "커피",
+  "noun": "coffee"
+ },
+ "tea": {
+  "shelf": "Tea",
+  "read": "티",
+  "noun": "tea"
+ },
+ "softdrinks": {
+  "shelf": "Soda",
+  "read": "소다",
+  "noun": "soda",
+  "name": "탄산음료"
+ },
+ "energy": {
+  "shelf": "Energy Drinks",
+  "read": "에너지 드링크스",
+  "noun": "energy drinks"
+ },
+ "water": {
+  "shelf": "Bottled Water",
+  "read": "보틀드 워터",
+  "noun": "bottled water"
+ },
+ "beer": {
+  "shelf": "Beer",
+  "read": "비어",
+  "noun": "beer"
+ },
+ "whisky": {
+  "shelf": "Whiskey",
+  "read": "위스키",
+  "noun": "whiskey"
+ },
+ "cleaning": {
+  "shelf": "Laundry",
+  "read": "론드리",
+  "noun": "laundry detergent"
+ },
+ "paper": {
+  "shelf": "Toilet Paper",
+  "read": "토일릿 페이퍼",
+  "noun": "toilet paper"
+ },
+ "cookware": {
+  "shelf": "Cookware",
+  "read": "쿡웨어",
+  "noun": "cookware",
+  "name": "냄비·조리도구"
+ },
+ "tableware": {
+  "shelf": "Drinkware",
+  "read": "드링크웨어",
+  "noun": "drinkware",
+  "name": "텀블러·컵"
+ },
+ "towels": {
+  "shelf": "Bedding",
+  "read": "베딩",
+  "noun": "bedding"
+ },
+ "storage": {
+  "shelf": "Storage & Organization",
+  "read": "스토리지 앤 오거나이제이션",
+  "noun": "storage containers",
+  "name": "수납·보관용품"
+ },
+ "feminine": {
+  "shelf": "Feminine Care",
+  "read": "페미닌 케어",
+  "noun": "pads or tampons"
+ },
+ "diapers": {
+  "shelf": "Diapers",
+  "read": "다이퍼즈",
+  "noun": "diapers"
+ },
+ "babyfood": {
+  "shelf": "Baby Food",
+  "read": "베이비 푸드",
+  "noun": "baby food"
+ },
+ "pens": {
+  "shelf": "Pens",
+  "read": "펜즈",
+  "noun": "pens"
+ },
+ "notebooks": {
+  "shelf": "Notebooks",
+  "read": "노트북스",
+  "noun": "notebooks"
+ },
+ "art": {
+  "shelf": "Art Supplies",
+  "read": "아트 서플라이즈",
+  "noun": "art supplies"
+ },
+ "boardgames": {
+  "shelf": "Board Games",
+  "read": "보드 게임즈",
+  "noun": "board games"
+ },
+ "toys": {
+  "shelf": "Toys",
+  "read": "토이즈",
+  "noun": "toys"
+ },
+ "figures": {
+  "shelf": "Action Figures",
+  "read": "액션 피겨즈",
+  "noun": "action figures",
+  "name": "피규어"
+ }
+}

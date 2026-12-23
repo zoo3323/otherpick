@@ -1,0 +1,112 @@
+---
+// 세 언어의 1위를 같은 품목끼리 견준다. 색을 채운 역은 묻는 말을 쓰는 나라의 브랜드, 빈 역은 다른 나라 브랜드.
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import TopBar from '../components/TopBar.astro';
+import From from '../components/From.astro';
+import Icon from '../components/Icon.astro';
+import { alsoHome, books, byChapter, compared, homeCount, imageOf, moved, nearCount, sameWeek, strict } from '../lib/site.js';
+import { day, genrank } from '../lib/genrank.js';
+import { pageSeo } from '../lib/seo.js';
+import { t } from '../lib/copy.js';
+const { jp, us } = books, total = compared.length;
+const rails = [['ko', '한국어', '한국'], ['jp', '일본어', '일본'], ['us', '영어', '미국']].map(([id, tongue, country], n) => ({ id, tongue, country, n, cells: compared.map((r) => ({ home: r.cells[n].home, color: r.color })).sort((a, b) => b.home - a.home) }));
+const korean = [jp, us].flatMap((b) => b.items.flatMap((i) => i.products.filter((p) => p.kr && p.rank).map((p) => ({ b, i, p }))));
+// 묶음 가운데 한국어와 일본어의 차이가 가장 큰 것
+const gap = byChapter.map((c) => ({ ...c, wide: (c.home[1] - c.home[0]) / c.rows.length })).sort((a, b) => b.wide - a.wide).find((c) => c.wide > 0);
+// 줄마다 붙는 이름표: 1위가 외국 브랜드인 언어, 한국어 1위가 현지 1~3위에 있는지
+const tagsOf = (r) => [...r.cells.filter((c) => !c.home).map((c) => `away-${c.id}`), ...['jp', 'us'].map((id) => `${r.near[id] ? 'near' : 'far'}-${id}`), ...(r.alike ? ['alike'] : [])].join(' ');
+const near = (kind) => [jp, us].map((b) => ({ id: `${kind}-${b.id}`, text: b.tongue, n: kind === 'near' ? nearCount[b.id] : total - nearCount[b.id] }));
+const filters = [
+  { name: t('diff.filter.away'), list: rails.map((r) => ({ id: `away-${r.id}`, text: r.tongue, n: total - homeCount[r.id] })) },
+  { name: t('diff.filter.near'), list: near('near') },
+  { name: t('diff.filter.far'), list: near('far') },
+  { name: t('diff.filter.alike'), list: [{ id: 'alike', text: t('diff.filter.alike.all'), n: strict.total }] },
+];
+const share = pageSeo({ title: t('diff.title'), description: t('seo.diff.desc', { total, ko: homeCount.ko, jp: homeCount.jp, us: homeCount.us }), path: '/diff/' });
+---
+<Base seo={{ ...share, image: '/og/diff.png' }} bodyClass="plain">
+  <TopBar />
+  <main id="main" class="sheet diff">
+    <h1>{t('diff.title')}</h1>
+    <p class="lead">{t(homeCount.ko < homeCount.jp ? 'diff.lead' : 'diff.lead.plain', { total, ...homeCount })}</p>
+    <ul class="rails">
+      {rails.map((r) => (
+        <li>
+          <p><span>{t('route.in', { tongue: r.tongue })}</span><strong>{t('diff.count', { country: r.country, n: homeCount[r.id] })}</strong></p>
+          <div class="rail" aria-hidden="true">{r.cells.map((c) => <i class={c.home ? 'on' : ''} style={`--line:${c.color}`}></i>)}</div>
+        </li>
+      ))}
+    </ul>
+    <p class="key"><i class="on"></i>{t('diff.key.home')}<i></i>{t('diff.key.away')}</p>
+    <From links={[['ko', '한국어', jp.edition.koWeek], ['ja', '일본어', jp.edition.week], ['en', '영어', us.edition.week]].map(([lang, tongue, week]) => ({ href: genrank(lang, 'c', 'products'), text: t('from.rank', { tongue }), week }))} />
+    <button type="button" class="second" data-share="/diff/" data-title={t('diff.title')}><Icon name="send" /><span>{t('share.page')}</span></button>
+    {korean.length > 0 && (
+      <section aria-labelledby="kr-h">
+        <h2 id="kr-h">{t('diff.korean')}</h2>
+        <p>{t('diff.korean.why')}</p>
+        <ul class="krs">{korean.map(({ b, i, p }) => <li><a href={p.href} style={`--tint:${i.tint}`}><Image src={imageOf[i.slug]} alt="" width={160} height={160} quality={78} /><span><small>{t('diff.korean.place', { country: b.name, item: i.name, rank: p.rank })}</small><b>{p.ko}</b></span></a><p class="from"><a href={p.from} target="_blank" rel="noopener">{t(p.kind === 'brand' ? 'from.brand' : 'from.product')}</a></p></li>)}</ul>
+      </section>
+    )}
+    {moved.rows.length > 0 && (
+      <section aria-labelledby="moved">
+        <h2 id="moved">{t('diff.moved', { n: moved.rows.length })}</h2>
+        <p>{t('diff.moved.why', { total: moved.total, week: day(moved.week, false) })}</p>
+        <ul class="moves">{moved.rows.map((m) => <li style={`--tint:${m.tint};--line:${m.color}`}><Image src={imageOf[m.slug]} alt="" width={128} height={128} quality={78} loading="lazy" /><p><a href={`${m.href}#week-h`}>{m.name}</a><s>{m.was}</s><b>{m.now}</b><a class="to-src" href={m.from} target="_blank" rel="noopener">{t('diff.moved.src')}</a></p></li>)}</ul>
+        <p class="from">{t('from.source')} <span class="nb">{t('from.week', { week: day(moved.week) })}</span></p>
+      </section>
+    )}
+    <section aria-labelledby="all-h">
+      <h2 id="all-h">{t('diff.table')}</h2>
+      {gap && <p>{t('diff.gap', { chapter: gap.name, total: gap.rows.length, ko: gap.home[0], jp: gap.home[1] })}</p>}
+      <div class="filters" role="group" aria-label={t('diff.filter')}>
+        <button type="button" data-filter="" aria-pressed="true">{t('diff.filter.all', { n: total })}</button>
+        {filters.map((f) => <div role="group" aria-label={f.name}><span aria-hidden="true">{f.name}</span>{f.list.map((x) => <button type="button" data-filter={x.id} aria-pressed="false">{x.text} {x.n}</button>)}</div>)}
+      </div>
+      {byChapter.map((c, n) => (
+        <details class="group" style={`--line:${c.color};--tint:${c.tint}`} open={n === 0}>
+          <summary><span class="group-name">{c.name}<Icon name="next" size={20} /></span><span class="group-counts">{rails.map((r, i) => <span>{r.tongue} <b>{c.home[i]}</b><small>/{c.rows.length}</small></span>)}</span></summary>
+          <ul class="table">
+            {c.rows.map((r) => (
+              <li id={r.slug} data-tags={tagsOf(r)}>
+                <p class="table-item"><Image src={imageOf[r.slug]} alt="" width={96} height={96} quality={78} loading="lazy" /><span>{r.name}{r.mixed && <small>{r.mixed}</small>}{Object.entries(r.near).filter(([, rank]) => rank).map(([id, rank]) => <small>{t('diff.near', { tongue: books[id].tongue, rank })}</small>)}</span></p>
+                {r.cells.map((x, i) => (
+                  <div class:list={['cell', x.home && 'on']}>
+                    <a class="cell-from" href={x.from} target="_blank" rel="noopener" aria-label={`GenRank.com ${t('from.item', { tongue: rails[i].tongue, item: r.name })}`}>{rails[i].tongue}</a>
+                    {x.href ? <a class="cell-name" href={x.href}>{x.name}</a> : <b class="cell-name">{x.name}</b>}
+                    <span>{x.place}{x.dropped && `, ${t('route.dropped')}`}</span>
+                  </div>
+                ))}
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
+      <p class="from">{t('diff.cells')}</p>
+    </section>
+    <section>
+      <h2>{t('diff.how')}</h2>
+      <ul class="notes">{[1, 2, 3, 4].map((n) => <li>{t(`diff.how.${n}`, { total })}</li>)}{strict.mixed > 0 && <li>{t('diff.how.5', { mixed: strict.mixed, total: strict.total, ko: strict.ko, jp: strict.jp, us: strict.us })}</li>}{alsoHome.map((x) => <li>{t('diff.how.now', { brand: x.brand, now: x.now, n: x.jp })}</li>)}<li>{sameWeek ? t('diff.how.6', { week: day(jp.edition.week) }) : t('diff.how.6.gap')}</li></ul>
+      <p class="more-link"><a href="/ai/">{t('ai.title')}</a></p>
+    </section>
+  </main>
+  <script>
+    const rows = [...document.querySelectorAll<HTMLElement>('[data-tags]')], buttons = [...document.querySelectorAll<HTMLElement>('[data-filter]')], groups = [...document.querySelectorAll<HTMLDetailsElement>('.group')];
+    const wide = matchMedia('(min-width: 960px)').matches;
+    function pick(id: string) {
+      document.querySelector('.diff')!.classList.toggle('some', !!id); // 골라 보는 동안에는 묶음 전체의 수를 감춘다
+      for (const o of buttons) o.setAttribute('aria-pressed', String(o.dataset.filter === id));
+      for (const r of rows) r.hidden = !!id && !r.dataset.tags!.split(' ').includes(id);
+      groups.forEach((g, n) => { const left = [...g.querySelectorAll<HTMLElement>('[data-tags]')].some((r) => !r.hidden); g.hidden = !left; g.open = wide || !!id || n === 0; });
+    }
+    for (const b of buttons) b.addEventListener('click', () => { pick(b.dataset.filter!); history.replaceState(null, '', b.dataset.filter ? `#${b.dataset.filter}` : location.pathname); });
+    // 다른 화면에서 "/diff/#near-jp" 처럼 골라진 채로 들어올 수 있다.
+    function follow() {
+      const id = location.hash.slice(1), row = id && document.getElementById(id);
+      if (buttons.some((b) => id && b.dataset.filter === id)) { pick(id); document.querySelector('#all-h')!.scrollIntoView(); }
+      else if (row && row.closest('details')) { row.closest('details')!.open = true; row.scrollIntoView(); }
+    }
+    if (wide) groups.forEach((g) => { g.open = true; });
+    addEventListener('hashchange', follow); follow();
+  </script>
+</Base>

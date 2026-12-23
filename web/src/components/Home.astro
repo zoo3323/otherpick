@@ -1,0 +1,103 @@
+---
+// 첫 화면. 나라마다 같은 틀을 쓴다: / 는 일본, /us/ 는 미국.
+import { getImage } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Lines from './Lines.astro';
+import Tile from './Tile.astro';
+import Route from './Route.astro';
+import From from './From.astro';
+import Where from './Where.astro';
+import Icon from './Icon.astro';
+import KnownRow from './KnownRow.astro';
+import { otherBook, imageOf, mixedOf, moved } from '../lib/site.js';
+import { split, total as asked } from '../lib/same.js';
+import { homeSeo } from '../lib/seo.js';
+import { buildIndex } from '../lib/search.js';
+import { t, rich } from '../lib/copy.js';
+import { showAttrs, showData } from '../lib/show.js';
+import { knownOf, leadsOf } from '../lib/known.js';
+import aliases from '../../content/aliases.json';
+const { book } = Astro.props;
+const { items, bySlug, chapters } = book;
+const other = otherBook(book);
+// 첫 화면에서 바로 직원에게 보여줄 수 있는 예시. 세 언어 1위가 모두 매장에서 살 수 있는 품목만 쓰고, 없으면 묶음마다 하나씩 채운다.
+const good = (s) => { const i = bySlug[s], o = other.bySlug[s]; return i?.koTop && [i, o].every((x) => x?.products[0].rank === 1 && x.products[0].ko); };
+// 세 언어 1위의 종류가 같은 품목만 놓는다. 종류가 다르면 언어 때문에 달라진 것처럼 보인다.
+const LEAD = ['toner', 'snacks', 'beer', 'energy', 'suncare', 'water'].filter((s) => good(s) && !mixedOf(s));
+const picks = (LEAD.length > 2 ? LEAD : chapters.map((c) => c.items.find(good)).filter(Boolean)).map((s) => bySlug[s]);
+const demo = await Promise.all(picks.map(async (i) => {
+  const o = other.bySlug[i.slug], p = i.products[0], img = async (size) => (await getImage({ src: imageOf[i.slug], width: size, height: size, quality: 84 })).src;
+  return {
+    slug: i.slug, name: i.name, mixed: mixedOf(i.slug), ask: t('route.ask', { item: i.name }), line: i.color, tint: i.tint, img: await img(560), thumb: await img(112),
+    ko: i.koTop, [book.id]: p.ko, [other.id]: o.products[0].ko, href: o.href, here: i.href,
+    made: { ko: i.koPlace, [book.id]: i.place, [other.id]: o.place },
+    show: showData(i, p),
+    from: { ko: i.koFrom, [book.id]: i.from, [other.id]: o.from },
+  };
+}));
+const first = showAttrs(picks[0], picks[0].products[0]);
+// 다른 나라에만 있는 품목도 찾아 주고 그쪽으로 잇는다.
+const away = other.items.filter((i) => !bySlug[i.slug]);
+// 매장 진열대에 적힌 말로도 찾는다.
+const words = Object.fromEntries([...items, ...away].map((i) => [i.slug, [...(aliases[i.slug] ?? []), ...[book, other].map((b) => b.bySlug[i.slug]?.shelf.text).filter(Boolean)]]));
+const products = [book, other].flatMap((b) => b.items.flatMap((i) => i.products.map((p) => ({ ko: p.ko, local: p.local, href: p.href, item: b === book ? i.name : `${b.name} ${i.name}`, far: b === book ? 0 : 1 }))));
+const safe = (v) => JSON.stringify(v).replace(/</g, '\\u003c');
+---
+<Base seo={homeSeo(book)} book={book} bodyClass="home">
+  {book.home === '/' && (
+    <script is:inline slot="head">
+      // 홈 화면에 설치해 쓰는 사람이 지난번에 미국을 골랐으면 바로 미국으로 간다. 링크로 들어온 사람은 그대로 둔다.
+      try { if (localStorage.getItem('country') === 'us' && matchMedia('(display-mode: standalone)').matches && !location.hash && !document.referrer.startsWith(location.origin)) location.replace('/us/'); } catch {}
+    </script>
+  )}
+  <header class="hero">
+    <div class="hero-head">
+      <h1>{t('site.name')}</h1>
+      <a href="/list/" class="bar-link"><Icon name="bag" />{t('bar.list')}<span class="count" data-list-count hidden></span></a>
+      <p class="lead">{t('home.lead', { country: book.name, tongue: book.tongue })}</p>
+    </div>
+    <div class="find">
+      <Where current={book.id} />
+      <form class="search" role="search" action={book.home} data-country={book.id} data-away={other.id} data-away-name={other.name}>
+        <label for="q">{t('search.label')}</label>
+        <Icon name="search" />
+        <input id="q" name="q" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder={t(`hint.${book.id}`)} />
+        <button type="reset" aria-label={t('search.clear')}><Icon name="close" size={20} /></button>
+      </form>
+      <div id="found" class="found" aria-live="polite" hidden></div>
+      <p class="to-my"><a href={book.id === 'jp' ? '/my/' : `/my/?in=${book.id}`}>{t('home.my')}<Icon name="next" size={20} /></a></p>
+    </div>
+    <section class="board" data-demo style={`--line:${picks[0].color};--tint:${picks[0].tint}`} aria-label={t('home.examples')}>
+      <div class="board-picks" role="group" aria-label={t('home.examples')}>
+        {demo.map((d, n) => <button type="button" data-pick={n} aria-pressed={n === 0 ? 'true' : 'false'}><img src={d.thumb} alt="" width="40" height="40" />{d.name}</button>)}
+      </div>
+      <a class="board-img" href={demo[0].here} tabindex="-1" aria-hidden="true"><img src={demo[0].img} alt="" width="280" height="280" fetchpriority="high" /></a>
+      <Route item={picks[0]} book={book} other={{ book: other, item: other.bySlug[picks[0].slug] }} showLocal />
+      <p class="mixed" data-mixed hidden={!mixedOf(picks[0].slug)}>{mixedOf(picks[0].slug)}</p>
+      <div class="board-acts">
+        <button type="button" class="primary" data-show data-board-show {...first}><Icon name="show" />{t('home.show')}</button>
+        <a class="second" href={demo[0].here} data-board-more>{t('home.more')}</a>
+      </div>
+      <From links={[{ id: 'ko', href: demo[0].from.ko, text: t('from.rank', { tongue: '한국어' }), week: book.edition.koWeek }, ...[book, other].map((b) => ({ id: b.id, href: demo[0].from[b.id], text: t('from.rank', { tongue: b.tongue }), week: b.edition.week }))]} />
+    </section>
+    <p class="stat"><a href="/ai/"><span set:html={rich('home.stat', { total: asked, n: split[2] })} /> <b>{t('home.stat.go')}</b><Icon name="next" size={20} /><span class="splits" aria-hidden="true">{[2, 1, 0].flatMap((k) => Array.from({ length: split[k] }, () => <i class={`k${k + 1}`}></i>))}</span></a></p>
+    {moved.rows.length > 0 && <p class="news"><a href="/diff/#moved"><span set:html={rich('home.moved', { n: moved.rows.length })} /><Icon name="next" size={20} /></a></p>}
+  </header>
+  <p class="left" data-left hidden><a href="/list/"><Icon name="bag" /><span></span><Icon name="next" size={20} /></a></p>
+  <p class="seen" data-seen-list hidden><span>{t('home.seen')}</span></p>
+  <Lines chapters={chapters} />
+  <main id="main" class="chapters">
+    {chapters.map((c, n) => (
+      <section id={c.id} class={`chapter chapter-${c.id}`} style={`--line:${c.color};--tint:${c.tint};--cols:${c.items.length % 4 === 3 ? 4 : 3}`} aria-labelledby={`${c.id}-h`}>
+        <h2 id={`${c.id}-h`} class="band">{c.name}</h2>
+        <ul class="tiles">{c.items.map((s, i) => <li><Tile item={bySlug[s]} eager={n === 0 && i < 6} /></li>)}</ul>
+      </section>
+    ))}
+  </main>
+  <script is:inline type="application/json" id="search-index" set:html={safe(buildIndex([...items, ...away], words))} />
+  <script is:inline type="application/json" id="product-index" set:html={safe(products)} />
+  <KnownRow />
+  <script is:inline type="application/json" id="known" set:html={safe({ known: knownOf(book), leads: leadsOf(book) })} />
+  <script is:inline type="application/json" id="demo" set:html={safe(demo)} />
+  <script>import '../scripts/home.js';</script>
+</Base>

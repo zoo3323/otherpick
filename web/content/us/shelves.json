@@ -1,0 +1,185 @@
+{
+ "_설명": "상품마다 매대 글자가 품목 기본값(items.json의 shelf)과 다를 때만 적는다. 열쇠는 영어 원문 이름. 같은 이름이 두 품목에 나오면 \"품목/이름\"으로 적는다. noun은 직원에게 묻는 문장에 넣는 말이 매대 글자와 다를 때만.",
+ "Clinique Take the Day Off Cleansing Balm": {
+  "text": "Makeup Remover",
+  "read": "메이크업 리무버"
+ },
+ "Paula’s Choice 2% BHA Liquid Exfoliant": {
+  "text": "Exfoliators",
+  "read": "엑스폴리에이터즈"
+ },
+ "BIODANCE Bio-Collagen Real Deep Mask": {
+  "text": "Sheet Masks",
+  "read": "시트 마스크스"
+ },
+ "Laura Mercier Translucent Loose Setting Powder": {
+  "text": "Setting Powder",
+  "read": "세팅 파우더"
+ },
+ "Charlotte Tilbury Lip Cheat Lip Liner": {
+  "text": "Lip Liner",
+  "read": "립 라이너"
+ },
+ "e.l.f. Glow Reviver Lip Oil": {
+  "text": "Lip Oil",
+  "read": "립 오일"
+ },
+ "Dior Addict Lip Glow Oil": {
+  "text": "Lip Oil",
+  "read": "립 오일"
+ },
+ "K18 Leave-In Molecular Hair Mask": {
+  "text": "Hair Treatment",
+  "read": "헤어 트리트먼트"
+ },
+ "Pureology Hydrate Shampoo": {
+  "text": "Shampoo",
+  "read": "샴푸"
+ },
+ "Dove Deep Moisture Body Wash": {
+  "text": "Body Wash",
+  "read": "바디 워시"
+ },
+ "Philips Sonicare 4100": {
+  "text": "Electric Toothbrushes",
+  "read": "일렉트릭 투스브러시즈"
+ },
+ "Oral-B Pro 1000": {
+  "text": "Electric Toothbrushes",
+  "read": "일렉트릭 투스브러시즈"
+ },
+ "Colgate": {
+  "text": "Toothpaste",
+  "read": "투스페이스트"
+ },
+ "Lay’s Classic": {
+  "text": "Chips",
+  "read": "칩스"
+ },
+ "Cape Cod Kettle Cooked Original Sea Salt": {
+  "text": "Chips",
+  "read": "칩스"
+ },
+ "Huel Ready‑to‑Drink": {
+  "text": "Meal Replacement",
+  "read": "밀 리플레이스먼트"
+ },
+ "Cholula": {
+  "text": "Hot Sauce",
+  "read": "핫 소스"
+ },
+ "Burlap & Barrel": {
+  "text": "Spices",
+  "read": "스파이시즈"
+ },
+ "Quaker": {
+  "text": "Oatmeal",
+  "read": "오트밀"
+ },
+ "Organic Valley": {
+  "text": "Milk",
+  "read": "밀크"
+ },
+ "Kerrygold": {
+  "text": "Butter",
+  "read": "버터"
+ },
+ "Pliny the Elder": {
+  "text": "Craft Beer",
+  "read": "크래프트 비어"
+ },
+ "Bell’s Two Hearted Ale": {
+  "text": "Craft Beer",
+  "read": "크래프트 비어"
+ },
+ "Wild Turkey 101": {
+  "text": "Bourbon",
+  "read": "버번"
+ },
+ "Buffalo Trace Bourbon": {
+  "text": "Bourbon",
+  "read": "버번"
+ },
+ "Evan Williams Bottled in Bond": {
+  "text": "Bourbon",
+  "read": "버번"
+ },
+ "Simple Green": {
+  "text": "Cleaning Supplies",
+  "read": "클리닝 서플라이즈"
+ },
+ "Bounty Select-a-Size": {
+  "text": "Paper Towels",
+  "read": "페이퍼 타월즈"
+ },
+ "Staub Round Cocotte (5.5 Qt)": {
+  "text": "Dutch Ovens",
+  "read": "더치 오븐즈"
+ },
+ "Le Creuset Signature 5.5-Quart Round Dutch Oven": {
+  "text": "Dutch Ovens",
+  "read": "더치 오븐즈"
+ },
+ "Owala FreeSip water bottles": {
+  "text": "Water Bottles",
+  "read": "워터 보틀즈"
+ },
+ "Yeti Rambler": {
+  "text": "Tumblers",
+  "read": "텀블러즈"
+ },
+ "Gabriel-Glas StandArt": {
+  "text": "Wine Glasses",
+  "read": "와인 글래시즈"
+ },
+ "The Container Store Elfa System": {
+  "text": "Shelving",
+  "read": "셸빙"
+ },
+ "Rubbermaid": {
+  "text": "Food Storage",
+  "read": "푸드 스토리지",
+  "noun": "food containers"
+ },
+ "Lamy Safari": {
+  "text": "Fountain Pens",
+  "read": "파운틴 펜즈"
+ },
+ "reMarkable Paper Pro": {
+  "text": "Tablets",
+  "read": "태블릿츠"
+ },
+ "Erin Condren Academic Planner": {
+  "text": "Planners",
+  "read": "플래너즈"
+ },
+ "Liquitex Basics": {
+  "text": "Acrylic Paint",
+  "read": "아크릴릭 페인트"
+ },
+ "Prismacolor Premier": {
+  "text": "Colored Pencils",
+  "read": "컬러드 펜슬즈"
+ },
+ "LEGO": {
+  "text": "Building Sets",
+  "read": "빌딩 세츠"
+ },
+ "Magna-Tiles": {
+  "text": "Building Sets",
+  "read": "빌딩 세츠"
+ },
+ "Hot Toys": {
+  "text": "Collectibles",
+  "read": "컬렉터블즈"
+ },
+ "Heinz": {
+  "text": "Condiments",
+  "read": "칸디먼츠",
+  "noun": "ketchup"
+ },
+ "dairy/Tillamook": {
+  "text": "Cheese",
+  "read": "치즈"
+ }
+}

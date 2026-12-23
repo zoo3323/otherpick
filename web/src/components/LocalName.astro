@@ -1,0 +1,8 @@
+---
+import { layoutName } from '../lib/name.js';
+const { name, lang, class: cls = '' } = Astro.props;
+const { parts, len } = layoutName(name, lang);
+// 이름 전체가 차지하는 넓이의 제곱근. 긴 이름은 이 값으로 글자를 줄여 버튼이 첫 화면에 남게 한다.
+const area = Math.sqrt([...name].reduce((n, c) => n + (c.charCodeAt(0) < 0x2000 || c === '’' ? 0.56 : 1), 0)).toFixed(2);
+---
+<span lang={lang} class:list={['local', cls]} style={`--len:${len};--area:${area}`}>{parts.map((p, i) => <>{i > 0 && ' '}<span class="t">{p.map((s, j) => <>{j > 0 && <wbr />}{s}</>)}</span></>)}</span>

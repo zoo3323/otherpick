@@ -1,0 +1,29 @@
+---
+// 화면 전체가 안내판 하나가 된다. 물어볼 말과 직원의 답은 고른 상품의 나라에 맞춰 app.js 가 채운다.
+import Icon from './Icon.astro';
+import { t } from '../lib/copy.js';
+---
+<dialog id="show" class="show" aria-label={t('show.label')}>
+  <div class="show-card" data-show-card>
+    <p class="show-ask" data-show-ask></p>
+    <div class="show-box"><p class="show-local" data-show-local></p></div>
+    <div class="answers" data-show-answers hidden>
+      <p data-show-point></p>
+      {[0, 1, 2].map(() => <button type="button" data-answer aria-pressed="false"></button>)}
+    </div>
+    <div class="show-band" aria-hidden="true"></div>
+  </div>
+  <div class="show-panel">
+    <div class="show-top"><p class="show-ko" data-show-ko></p><p class="show-reply" data-show-reply aria-live="assertive"></p></div>
+    <div class="show-next" data-show-next hidden></div>
+    <div class="asks" role="group" aria-label={t('show.asks')} data-show-asks>
+      {[0, 1, 2].map(() => <button type="button" data-ask aria-pressed="false"></button>)}
+    </div>
+    <div class="show-tools">
+      <button type="button" class="tool" data-show-turn aria-pressed="false"><Icon name="turn" /><span>{t('show.turn')}</span></button>
+      <button type="button" class="tool" data-show-speak hidden><Icon name="sound" /><span>{t('show.speak')}</span></button>
+      <button type="button" class="tool" data-show-tour hidden><Icon name="next" /><span></span></button>
+      <button type="button" class="tool" data-show-close><Icon name="close" /><span>{t('show.close')}</span></button>
+    </div>
+  </div>
+</dialog>

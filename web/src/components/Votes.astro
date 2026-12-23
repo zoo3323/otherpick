@@ -1,0 +1,11 @@
+---
+// 추천한 AI 수를 한 줄에 놓인 역으로 센다. 채운 것이 추천한 AI.
+import { rich, t } from '../lib/copy.js';
+// href: 이 사이트의 질문 화면, from: GenRank.com 의 AI 답 원문
+const { ais, total, question, href, from, by = [] } = Astro.props;
+---
+<span class="votes">
+  <span class="dots" aria-hidden="true">{Array.from({ length: total }, (_, i) => <i class={i < ais ? 'on' : ''}></i>)}</span>
+  {by.length > 0 && <small>{t('votes.by', { names: by.join(', ') })}</small>}
+  <span><Fragment set:html={question ? rich('votes.q', { question, ais, total }) : rich('votes', { ais, total })} />{href && <> <a class="nb" href={href}>{t('votes.more')}</a></>}{from && <> <a class="nb" href={from} target="_blank" rel="noopener">{t('from.question')}</a></>}</span>
+</span>

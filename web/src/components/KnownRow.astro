@@ -1,0 +1,20 @@
+---
+// 한국에서 쓰던 제품 하나가 현지어 추천에도 있는지 보여주는 칸의 틀. src/scripts/known.js 가 채운다. 첫 화면 검색과 /my/ 가 함께 쓴다.
+import Icon from './Icon.astro';
+import { t } from '../lib/copy.js';
+---
+<template id="known-row">
+  <div class="known">
+    <div class="route"><p class="route-from"><span class="route-q"></span></p>
+      <ol class="route-to" style="--n:2">
+        <li class="stop" style="--i:0"><a class="stop-in" target="_blank" rel="noopener"><span class="stop-tongue"></span><strong class="stop-name"></strong></a></li>
+        <li class="stop here" style="--i:1"><a class="stop-in" target="_blank" rel="noopener"><span class="stop-tongue"></span><strong class="stop-name"></strong></a></li>
+      </ol>
+    </div>
+    <p class="known-say"></p>
+    <p class="known-local local"></p>
+    <p class="known-ko"></p>
+    <div class="board-acts"><button type="button" class="primary" data-show><Icon name="show" />{t('home.show')}</button><a class="second"></a></div>
+    <p class="from"></p>
+  </div>
+</template>

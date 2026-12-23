@@ -1,0 +1,58 @@
+---
+// 한국에서 쓰던 제품을 여러 개 골라, 현지어로 물어도 추천받는지 한 번에 본다. 고른 것은 주소에 담겨서 그대로 보낼 수 있다.
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import TopBar from '../components/TopBar.astro';
+import KnownRow from '../components/KnownRow.astro';
+import Icon from '../components/Icon.astro';
+import { books, imageOf } from '../lib/site.js';
+import { knownOf, leadsOf } from '../lib/known.js';
+import { pageSeo } from '../lib/seo.js';
+import { t } from '../lib/copy.js';
+const { jp } = books;
+const data = Object.fromEntries(Object.values(books).map((b) => [b.id, { tongue: b.tongue, known: knownOf(b), leads: leadsOf(b) }]));
+const safe = JSON.stringify(data).replace(/</g, '\\u003c');
+const groups = jp.chapters.map((c) => ({ ...c, items: c.items.map((s) => jp.bySlug[s]).filter((i) => i.known.length) })).filter((c) => c.items.length);
+---
+<Base seo={{ ...pageSeo({ title: t('my.title'), description: t('seo.my.desc'), path: '/my/' }), image: '/og/my.png' }} bodyClass="plain">
+  <TopBar />
+  <main id="main" class="sheet my">
+    <h1>{t('my.title')}</h1>
+    <p class="lead">{t('my.lead')}</p>
+    <div class="where" role="group" aria-label={t('where.label')}>
+      {Object.values(books).map((b) => <button type="button" data-in={b.id} aria-pressed={b.id === 'jp' ? 'true' : 'false'}>{b.name}<span lang={b.lang}>{b.native}</span></button>)}
+    </div>
+    <section class="mine" data-mine hidden aria-live="polite">
+      <h2 data-mine-say tabindex="-1"></h2>
+      <p data-mine-note></p>
+      <div class="mine-dots" data-mine-dots aria-hidden="true"></div>
+      <div class="mine-acts">
+        <button type="button" class="second" data-mine-save><Icon name="bag" /><span></span></button>
+        <button type="button" class="second" data-mine-send><Icon name="send" /><span>{t('my.send')}</span></button>
+        <button type="button" class="second" data-mine-clear>{t('my.clear')}</button>
+      </div>
+      <div class="mine-cards" data-mine-cards></div>
+    </section>
+    <section aria-labelledby="pick-h">
+      <h2 id="pick-h">{t('my.pick')}</h2>
+      <p class="search my-find"><Icon name="search" /><input type="text" inputmode="search" enterkeyhint="search" autocomplete="off" data-mine-find aria-label={t('my.find')} placeholder={t('my.find')} /></p>
+      <p data-mine-nofind role="status" hidden>{t('my.find.none')}</p>
+      {groups.map((c) => (
+        <div class="my-group" style={`--line:${c.color};--tint:${c.tint}`}>
+          <h3 class="band">{c.name}</h3>
+          <ul>{c.items.map((i) => (
+            <li data-slug={i.slug}>
+              <p><Image src={imageOf[i.slug]} alt="" width={96} height={96} quality={78} loading="lazy" /><span>{i.name}</span></p>
+              <div class="chips">{i.known.map((k) => <button type="button" data-chip={`${i.slug}.${k.id}`} aria-pressed="false">{k.ko}</button>)}</div>
+            </li>
+          ))}</ul>
+        </div>
+      ))}
+    </section>
+    <noscript><p>{t('my.noscript')}</p></noscript>
+    <button type="button" class="primary my-more" data-mine-more hidden></button>
+  </main>
+  <KnownRow />
+  <script is:inline type="application/json" id="my-data" set:html={safe} />
+  <script>import '../scripts/my.js';</script>
+</Base>

@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import TopBar from '../components/TopBar.astro';
+import Tile from '../components/Tile.astro';
+import { books } from '../lib/site.js';
+import { pageSeo } from '../lib/seo.js';
+import { t } from '../lib/copy.js';
+const kinds = [[books.jp, ['suncare', 'snacks', 'chuhai']], [books.us, ['suncare', 'snacks', 'tableware']]];
+---
+<Base seo={pageSeo({ title: t('404.title'), description: t('seo.404.desc'), path: '/404' })} bodyClass="plain">
+  <TopBar />
+  <main id="main" class="sheet">
+    <h1>{t('404.title')}</h1>
+    <p class="lead">{t('404.lead')}</p>
+    {kinds.map(([b, slugs], n) => (
+      <div data-lost={b.id} hidden={n > 0}>
+        <ul class="tiles lost">{slugs.map((s) => <li><Tile item={b.bySlug[s]} eager /></li>)}</ul>
+        <a class="primary" href={b.home}>{t('404.go', { country: b.name })}</a>
+      </div>
+    ))}
+    <script is:inline>if (location.pathname.startsWith('/us')) for (const el of document.querySelectorAll('[data-lost]')) el.hidden = el.dataset.lost !== 'us';</script>
+  </main>
+</Base>

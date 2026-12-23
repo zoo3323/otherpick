@@ -1,0 +1,1608 @@
+{
+ "キュレル 潤浸保湿 泡洗顔料": {
+  "ko": "큐렐 촉촉 보습 거품 세안제",
+  "kind": "product",
+  "what": "거품으로 나오는 보습 세안제",
+  "drop": false
+ },
+ "ファンケル マイルドクレンジング オイル": {
+  "ko": "판클 마일드 클렌징 오일",
+  "kind": "product",
+  "what": "화장을 지우는 오일",
+  "drop": false
+ },
+ "パーフェクトワンフォーカス スムースクレンジングバーム": {
+  "ko": "퍼펙트원 포커스 스무스 클렌징밤",
+  "kind": "product",
+  "what": "화장을 녹여 지우는 고체 세안제",
+  "drop": false
+ },
+ "ナチュリエ ハトムギ化粧水": {
+  "ko": "나츄리에 하토무기 스킨 (율무 스킨)",
+  "kind": "product",
+  "what": "율무가 들어간 스킨",
+  "drop": false
+ },
+ "無印良品 敏感肌用化粧水 高保湿": {
+  "ko": "무인양품 민감성 스킨 고보습",
+  "kind": "product",
+  "what": "민감 피부용으로 나온 고보습 스킨",
+  "drop": false
+ },
+ "リフトモイスト ローション": {
+  "ko": "엘릭시르 리프트 모이스트 스킨",
+  "kind": "product",
+  "what": "이름은 로션이지만 스킨",
+  "drop": false
+ },
+ "ロート製薬 メラノCC プレミアム美容液": {
+  "ko": "로토제약 멜라노CC 프리미엄 에센스",
+  "kind": "product",
+  "what": "비타민C가 든 에센스",
+  "drop": false
+ },
+ "HAKU メラノフォーカスIV": {
+  "ko": "하쿠 멜라노 포커스 IV",
+  "kind": "product",
+  "what": "시세이도에서 나온 에센스",
+  "drop": false
+ },
+ "SHISEIDO アルティミューン パワライジング セラム": {
+  "ko": "시세이도 얼티뮨 파워라이징 세럼",
+  "kind": "product",
+  "what": "시세이도에서 나온 세럼",
+  "drop": false
+ },
+ "キュレル 潤浸保湿 フェイスクリーム": {
+  "ko": "큐렐 촉촉 보습 페이스 크림",
+  "kind": "product",
+  "what": "얼굴에 바르는 보습 크림",
+  "drop": false
+ },
+ "潤浸保湿 乳液": {
+  "ko": "큐렐 촉촉 보습 로션",
+  "kind": "product",
+  "what": "얼굴에 바르는 보습 로션",
+  "drop": false
+ },
+ "白潤プレミアム 薬用浸透美白乳液": {
+  "ko": "하다라보 시로쥰 프리미엄 미백 로션",
+  "kind": "product",
+  "what": "미백용으로 나온 얼굴 로션",
+  "drop": false
+ },
+ "毛穴撫子 お米のパック": {
+  "ko": "케아나 나데시코 쌀 팩",
+  "kind": "product",
+  "what": "바르고 씻어내는 쌀 팩",
+  "drop": false
+ },
+ "innisfree スーパーヴォルカニック ポア クレイマスク": {
+  "ko": "이니스프리 화산송이 모공 클레이 마스크",
+  "kind": "product",
+  "what": "바르고 씻어내는 진흙 팩",
+  "drop": false,
+  "kr": true
+ },
+ "ルルルン ハイドラ EX マスク": {
+  "ko": "룰루룬 하이드라 EX 마스크팩",
+  "kind": "product",
+  "what": "얼굴에 붙이는 시트 마스크",
+  "drop": false
+ },
+ "キュレル 潤浸保湿 スキンリペアUVセラム": {
+  "ko": "큐렐 촉촉 보습 스킨 리페어 UV 세럼",
+  "kind": "product",
+  "what": "얼굴과 몸에 바르는 선크림",
+  "drop": false
+ },
+ "ミノン UVマイルドミルク": {
+  "ko": "미논 UV 마일드 밀크",
+  "kind": "product",
+  "what": "로션처럼 묽은 선크림",
+  "drop": false
+ },
+ "アネッサ パーフェクトUV スキンケアミルク NA": {
+  "ko": "아넷사 퍼펙트 UV 스킨케어 밀크 NA",
+  "kind": "product",
+  "what": "로션처럼 묽은 선크림",
+  "drop": false
+ },
+ "TIRTIR マスク フィット レッド クッション": {
+  "ko": "티르티르 마스크 핏 레드 쿠션",
+  "kind": "product",
+  "what": "한국 브랜드의 쿠션 파운데이션",
+  "drop": false,
+  "kr": true
+ },
+ "マキアージュ ドラマティックスキンセンサーベース NEO": {
+  "ko": "마끼아쥬 드라마틱 스킨 센서 베이스 NEO",
+  "kind": "product",
+  "what": "파운데이션 전에 바르는 베이스",
+  "drop": false
+ },
+ "マキアージュ ドラマティックポアスムーザー": {
+  "ko": "마끼아쥬 드라마틱 포어 스무더",
+  "kind": "product",
+  "what": "모공 부분에 바르는 프라이머",
+  "drop": false
+ },
+ "リップモンスター": {
+  "ko": "케이트 립몬스터",
+  "kind": "product",
+  "what": "립스틱",
+  "drop": false
+ },
+ "キュレル リップケアクリーム": {
+  "ko": "큐렐 립케어 크림",
+  "kind": "product",
+  "what": "입술에 바르는 크림",
+  "drop": false
+ },
+ "セザンヌ ウォータリーティントリップ": {
+  "ko": "세잔느 워터리 틴트 립",
+  "kind": "product",
+  "what": "입술에 바르는 틴트",
+  "drop": false
+ },
+ "LIPPS マットハードワックス": {
+  "ko": "립스 매트 하드 왁스",
+  "kind": "product",
+  "what": "머리 모양을 잡는 헤어 왁스",
+  "drop": false
+ },
+ "ウエラトーン 2+1 クリームタイプ": {
+  "ko": "웰라톤 2+1 크림 타입",
+  "kind": "product",
+  "what": "새치를 물들이는 크림 염색약",
+  "drop": false
+ },
+ "ミノン薬用ヘアシャンプー": {
+  "ko": "미논 약용 샴푸",
+  "kind": "product",
+  "what": "머리 감는 샴푸",
+  "drop": false
+ },
+ "ロクシタン": {
+  "ko": "록시땅",
+  "kind": "brand",
+  "what": "핸드크림과 바디 제품 브랜드",
+  "drop": false
+ },
+ "ロクシタン シア ハンドクリーム": {
+  "ko": "록시땅 시어버터 핸드크림",
+  "kind": "product",
+  "what": "손에 바르는 시어버터 크림",
+  "drop": false
+ },
+ "デオナチュレ ソフトストーンW": {
+  "ko": "데오나츄레 소프트스톤 W",
+  "kind": "product",
+  "what": "겨드랑이에 바르는 데오드란트",
+  "drop": false
+ },
+ "クリニカ アドバンテージ ハミガキ": {
+  "ko": "클리니카 어드밴티지 치약",
+  "kind": "product",
+  "what": "치약",
+  "drop": false
+ },
+ "チェックアップ スタンダード": {
+  "ko": "체크업 스탠다드 치약",
+  "kind": "product",
+  "what": "치약",
+  "drop": false
+ },
+ "アース製薬 モンダミン プレミアムケア": {
+  "ko": "몬다민 프리미엄 케어 가글",
+  "kind": "product",
+  "what": "입을 헹구는 가글",
+  "drop": false
+ },
+ "SHIRO サボン オードパルファン": {
+  "ko": "시로 사봉 오 드 퍼퓸 (비누 향)",
+  "kind": "product",
+  "what": "비누 향이 나는 향수",
+  "drop": false
+ },
+ "AQUA SAVON 大好きなせっけんの香り オードトワレ": {
+  "ko": "아쿠아 사봉 비누 향 오 드 뚜왈렛",
+  "kind": "product",
+  "what": "비누 향이 나는 향수",
+  "drop": false
+ },
+ "レールデュサボン オードトワレ センシュアルタッチ": {
+  "ko": "레르 뒤 사봉 센슈얼 터치 오 드 뚜왈렛",
+  "kind": "product",
+  "what": "갓 빤 빨래 같은 향의 향수",
+  "drop": false
+ },
+ "亀田製菓 ハッピーターン": {
+  "ko": "가메다제과 해피턴",
+  "kind": "product",
+  "what": "달고 짭짤한 가루를 묻힌 쌀과자",
+  "drop": false
+ },
+ "BEYOND SWEETS（ビヨンドスイーツ）": {
+  "ko": "비욘드 스위츠",
+  "kind": "brand",
+  "what": "밀가루를 안 쓰는 디저트 브랜드",
+  "drop": false
+ },
+ "カルビー じゃがりこ（サラダ）": {
+  "ko": "가루비 자가리코 샐러드 맛",
+  "kind": "product",
+  "what": "막대 모양 샐러드 맛 감자 과자",
+  "drop": false
+ },
+ "GODIVA": {
+  "ko": "고디바",
+  "kind": "brand",
+  "what": "초콜릿으로 알려진 브랜드",
+  "drop": false
+ },
+ "リンツ": {
+  "ko": "린트",
+  "kind": "brand",
+  "what": "초콜릿으로 알려진 브랜드",
+  "drop": false
+ },
+ "果汁グミ": {
+  "ko": "메이지 과즙 구미",
+  "kind": "product",
+  "what": "과일 맛 구미 젤리",
+  "drop": false
+ },
+ "ハーゲンダッツ ミニカップ バニラ": {
+  "ko": "하겐다즈 미니컵 바닐라",
+  "kind": "product",
+  "what": "작은 컵에 든 바닐라 아이스크림",
+  "drop": false
+ },
+ "森永製菓 チョコモナカジャンボ": {
+  "ko": "모리나가 초코 모나카 점보",
+  "kind": "product",
+  "what": "초콜릿이 든 모나카 아이스크림",
+  "drop": false
+ },
+ "SUNAO": {
+  "ko": "스나오",
+  "kind": "brand",
+  "what": "글리코의 아이스크림 브랜드",
+  "drop": false
+ },
+ "ニチレイ 本格炒め炒飯®": {
+  "ko": "니치레이 볶음밥",
+  "kind": "product",
+  "what": "데워 먹는 냉동 볶음밥",
+  "drop": false
+ },
+ "サトウのごはん": {
+  "ko": "사토 즉석밥",
+  "kind": "product",
+  "what": "데워 먹는 흰쌀밥",
+  "drop": false
+ },
+ "カップヌードル シーフードヌードル": {
+  "ko": "닛신 컵누들 해물 맛",
+  "kind": "product",
+  "what": "해물 맛 컵라면",
+  "drop": false
+ },
+ "シガール": {
+  "ko": "요쿠모쿠 시가르 쿠키",
+  "kind": "product",
+  "what": "돌돌 만 버터 쿠키",
+  "drop": false
+ },
+ "ドゥーブルフロマージュ": {
+  "ko": "르타오 더블 치즈케이크",
+  "kind": "product",
+  "what": "두 겹으로 된 치즈케이크",
+  "drop": false
+ },
+ "小形羊羹": {
+  "ko": "도라야 작은 양갱",
+  "kind": "product",
+  "what": "한입 크기로 포장한 양갱",
+  "drop": false
+ },
+ "ハウス食品「バーモントカレー」": {
+  "ko": "하우스 버몬트 카레",
+  "kind": "product",
+  "what": "끓여서 녹이는 고형 카레",
+  "drop": false
+ },
+ "久原本家 茅乃舎だし": {
+  "ko": "가야노야 다시 육수팩",
+  "kind": "product",
+  "what": "국물 내는 육수 팩",
+  "drop": false
+ },
+ "ヒゲタ醤油「本膳」": {
+  "ko": "히게타 간장 혼젠",
+  "kind": "product",
+  "what": "간장",
+  "drop": false
+ },
+ "BASE BREAD": {
+  "ko": "베이스 브레드",
+  "kind": "product",
+  "what": "식사 대신 먹는 빵",
+  "drop": false
+ },
+ "カルビー フルグラ": {
+  "ko": "가루비 후루구라",
+  "kind": "product",
+  "what": "말린 과일이 든 그래놀라",
+  "drop": false
+ },
+ "日食 プレミアムピュアオートミール": {
+  "ko": "닛쇼쿠 프리미엄 오트밀",
+  "kind": "product",
+  "what": "귀리만 든 오트밀",
+  "drop": false
+ },
+ "Pasco「超熟」": {
+  "ko": "파스코 초숙 식빵",
+  "kind": "product",
+  "what": "파스코에서 만든 식빵",
+  "drop": false
+ },
+ "ロイヤルブレッド": {
+  "ko": "야마자키 로열 브레드",
+  "kind": "product",
+  "what": "야마자키에서 만든 식빵",
+  "drop": false
+ },
+ "Pasco": {
+  "ko": "파스코",
+  "kind": "brand",
+  "what": "식빵과 빵을 만드는 브랜드",
+  "drop": false
+ },
+ "明治": {
+  "ko": "메이지",
+  "kind": "brand",
+  "what": "우유와 초콜릿을 만드는 브랜드",
+  "drop": false
+ },
+ "キッコーマンソイフーズ": {
+  "ko": "기꼬만 소이푸드",
+  "kind": "brand",
+  "what": "두유를 만드는 브랜드",
+  "drop": false
+ },
+ "よつ葉乳業": {
+  "ko": "요츠바 유업",
+  "kind": "brand",
+  "what": "홋카이도 우유와 버터 브랜드",
+  "drop": false
+ },
+ "AGF ブレンディ": {
+  "ko": "AGF 블렌디",
+  "kind": "brand",
+  "what": "커피로 알려진 브랜드",
+  "drop": false
+ },
+ "マウントハーゲン オーガニック フェアトレード インスタントコーヒー": {
+  "ko": "마운트 하겐 유기농 인스턴트커피",
+  "kind": "product",
+  "what": "물에 타 먹는 유기농 커피",
+  "drop": false
+ },
+ "ネスカフェ ゴールドブレンド": {
+  "ko": "네스카페 골드 블렌드",
+  "kind": "product",
+  "what": "물에 타 먹는 커피",
+  "drop": false
+ },
+ "生茶": {
+  "ko": "기린 나마차 녹차",
+  "kind": "product",
+  "what": "병에 든 녹차",
+  "drop": false
+ },
+ "伊右衛門": {
+  "ko": "산토리 이에몬 녹차",
+  "kind": "product",
+  "what": "병에 든 녹차",
+  "drop": false
+ },
+ "ルピシア": {
+  "ko": "루피시아",
+  "kind": "brand",
+  "what": "찻잎과 티백을 파는 브랜드",
+  "drop": false
+ },
+ "ウィルキンソン タンサン": {
+  "ko": "윌킨슨 탄산수",
+  "kind": "product",
+  "what": "단맛 없는 탄산수",
+  "drop": false
+ },
+ "カゴメ「野菜一日これ一本」": {
+  "ko": "가고메 하루 한 병 야채주스",
+  "kind": "product",
+  "what": "채소 주스",
+  "drop": false
+ },
+ "野菜生活100 オリジナル": {
+  "ko": "야채생활 100 오리지널",
+  "kind": "product",
+  "what": "채소와 과일을 섞은 주스",
+  "drop": false
+ },
+ "リポビタンD": {
+  "ko": "리포비탄 D",
+  "kind": "product",
+  "what": "작은 병에 든 드링크",
+  "drop": false
+ },
+ "レッドブル": {
+  "ko": "레드불",
+  "kind": "brand",
+  "what": "에너지 음료 브랜드",
+  "drop": false
+ },
+ "アクエリアス": {
+  "ko": "아쿠아리우스",
+  "kind": "product",
+  "what": "이온 음료",
+  "drop": false
+ },
+ "サントリー天然水": {
+  "ko": "산토리 천연수",
+  "kind": "product",
+  "what": "산토리에서 나온 생수",
+  "drop": false
+ },
+ "い・ろ・は・す": {
+  "ko": "이로하스",
+  "kind": "product",
+  "what": "생수",
+  "drop": false
+ },
+ "Amazon.co.jp": {
+  "ko": "아마존 재팬",
+  "kind": "brand",
+  "what": null,
+  "drop": true,
+  "why": "생수 제품이 아니라 온라인 쇼핑몰 이름"
+ },
+ "キリン 一番搾り": {
+  "ko": "기린 이치방 시보리",
+  "kind": "product",
+  "what": "기린에서 나온 캔맥주",
+  "drop": false
+ },
+ "アサヒ スーパードライ": {
+  "ko": "아사히 슈퍼 드라이",
+  "kind": "product",
+  "what": "아사히에서 나온 캔맥주",
+  "drop": false
+ },
+ "キリン 本格醸造ノンアルコール ラガーゼロ": {
+  "ko": "기린 라거 제로 (무알코올)",
+  "kind": "product",
+  "what": "알코올 0.00% 맥주 맛 음료",
+  "drop": false
+ },
+ "キリン 氷結®無糖 レモン": {
+  "ko": "기린 효케츠 무가당 레몬",
+  "kind": "product",
+  "what": "단맛 없는 레몬 츄하이",
+  "drop": false
+ },
+ "サントリー こだわり酒場のレモンサワー": {
+  "ko": "산토리 술집 레몬사워",
+  "kind": "product",
+  "what": "레몬 맛 츄하이",
+  "drop": false
+ },
+ "サントリー 角ハイボール缶": {
+  "ko": "산토리 가쿠 하이볼 캔",
+  "kind": "product",
+  "what": "캔에 든 위스키 하이볼",
+  "drop": false
+ },
+ "獺祭 純米大吟醸 45": {
+  "ko": "닷사이 45 준마이 다이긴조",
+  "kind": "product",
+  "what": "쌀로 빚은 일본술",
+  "drop": false
+ },
+ "上善如水 純米吟醸": {
+  "ko": "조젠 미즈노고토시 준마이 긴조",
+  "kind": "product",
+  "what": "쌀로 빚은 일본술",
+  "drop": false
+ },
+ "八海山 特別本醸造": {
+  "ko": "핫카이산 특별 혼조조",
+  "kind": "product",
+  "what": "쌀로 빚은 일본술",
+  "drop": false
+ },
+ "サントリー 角瓶": {
+  "ko": "산토리 가쿠빈",
+  "kind": "product",
+  "what": "네모난 병의 일본 위스키",
+  "drop": false
+ },
+ "メーカーズマーク": {
+  "ko": "메이커스 마크",
+  "kind": "product",
+  "what": "미국 버번위스키",
+  "drop": false
+ },
+ "ブラックニッカ クリア": {
+  "ko": "블랙 닛카 클리어",
+  "kind": "product",
+  "what": "일본에서 만든 위스키",
+  "drop": false
+ },
+ "アタック抗菌EX": {
+  "ko": "어택 항균 EX 세탁세제",
+  "kind": "product",
+  "what": "빨래 세제",
+  "drop": false
+ },
+ "ヤシノミ洗剤 野菜・食器用": {
+  "ko": "야시노미 주방세제 (채소·식기용)",
+  "kind": "product",
+  "what": "채소와 식기 씻는 세제",
+  "drop": false
+ },
+ "ハミングフレア": {
+  "ko": "허밍 플레어 섬유유연제",
+  "kind": "product",
+  "what": "빨래 헹굴 때 넣는 유연제",
+  "drop": false
+ },
+ "エリエール 超吸収キッチンタオル": {
+  "ko": "엘리에르 초흡수 키친타월",
+  "kind": "product",
+  "what": "키친타월",
+  "drop": false
+ },
+ "ネピア 激吸収キッチンタオル": {
+  "ko": "네피아 강력 흡수 키친타월",
+  "kind": "product",
+  "what": "키친타월",
+  "drop": false
+ },
+ "ネピア 鼻セレブ": {
+  "ko": "네피아 하나세레브 보습 티슈",
+  "kind": "product",
+  "what": "코 풀 때 쓰는 부드러운 티슈",
+  "drop": false
+ },
+ "グローバル（GLOBAL）": {
+  "ko": "글로벌",
+  "kind": "brand",
+  "what": "손잡이까지 금속인 부엌칼 브랜드",
+  "drop": false
+ },
+ "貝印": {
+  "ko": "카이 (가이지루시)",
+  "kind": "brand",
+  "what": "부엌칼과 면도기 브랜드",
+  "drop": false
+ },
+ "藤次郎": {
+  "ko": "도지로",
+  "kind": "brand",
+  "what": "부엌칼 브랜드",
+  "drop": false
+ },
+ "イッタラ": {
+  "ko": "이딸라",
+  "kind": "brand",
+  "what": "핀란드 유리컵과 그릇 브랜드",
+  "drop": false
+ },
+ "アラビア": {
+  "ko": "아라비아 핀란드",
+  "kind": "brand",
+  "what": "핀란드 그릇 브랜드",
+  "drop": false
+ },
+ "象印": {
+  "ko": "조지루시",
+  "kind": "brand",
+  "what": "보온병과 밥솥 브랜드",
+  "drop": false
+ },
+ "西川": {
+  "ko": "니시카와",
+  "kind": "brand",
+  "what": "이불과 베개 브랜드",
+  "drop": false
+ },
+ "昭和西川": {
+  "ko": "쇼와 니시카와",
+  "kind": "brand",
+  "what": "이불과 침구 브랜드",
+  "drop": false
+ },
+ "ニトリ": {
+  "ko": "니토리",
+  "kind": "brand",
+  "what": "가구와 생활용품 가게",
+  "drop": false
+ },
+ "iwaki パック＆レンジ": {
+  "ko": "이와키 팩 앤 레인지",
+  "kind": "product",
+  "what": "뚜껑 있는 내열 유리 보관용기",
+  "drop": false
+ },
+ "ルミナス レギュラー": {
+  "ko": "루미나스 레귤러 철제 선반",
+  "kind": "product",
+  "what": "조립해서 쓰는 큰 철제 선반",
+  "drop": false
+ },
+ "アイリスオーヤマ": {
+  "ko": "아이리스 오야마",
+  "kind": "brand",
+  "what": "수납함과 생활용품 브랜드",
+  "drop": false
+ },
+ "ソフィ": {
+  "ko": "소피",
+  "kind": "brand",
+  "what": "생리대 브랜드",
+  "drop": false
+ },
+ "UNIQLO": {
+  "ko": "유니클로",
+  "kind": "brand",
+  "what": "생리용 팬티도 파는 옷 가게",
+  "drop": false
+ },
+ "ユニ・チャーム": {
+  "ko": "유니참",
+  "kind": "brand",
+  "what": "생리대 소피를 만드는 회사",
+  "drop": false
+ },
+ "グーン": {
+  "ko": "군",
+  "kind": "brand",
+  "what": "기저귀 브랜드",
+  "drop": false
+ },
+ "パンパース": {
+  "ko": "팸퍼스",
+  "kind": "brand",
+  "what": "기저귀 브랜드",
+  "drop": false
+ },
+ "パンパース 肌へのいちばん": {
+  "ko": "팸퍼스 하다에노 이치방",
+  "kind": "product",
+  "what": "아기용 기저귀",
+  "drop": false
+ },
+ "和光堂": {
+  "ko": "와코도",
+  "kind": "brand",
+  "what": "이유식과 아기 과자 브랜드",
+  "drop": false
+ },
+ "江崎グリコ「1歳からの幼児食」": {
+  "ko": "글리코 한 살부터 먹는 유아식",
+  "kind": "product",
+  "what": "한 살부터 먹는 간편 유아식",
+  "drop": false
+ },
+ "the kindest": {
+  "ko": "더 카인데스트",
+  "kind": "brand",
+  "what": "이유식 브랜드",
+  "drop": false
+ },
+ "パイロット「カクノ」": {
+  "ko": "파이롯트 카쿠노 만년필",
+  "kind": "product",
+  "what": "처음 쓰기 쉬운 만년필",
+  "drop": false
+ },
+ "プラチナ プレピー": {
+  "ko": "플래티넘 프레피 만년필",
+  "kind": "product",
+  "what": "가볍게 쓰는 만년필",
+  "drop": false
+ },
+ "ラミー サファリ": {
+  "ko": "라미 사파리 만년필",
+  "kind": "product",
+  "what": "독일 브랜드 만년필",
+  "drop": false
+ },
+ "ほぼ日手帳 オリジナル": {
+  "ko": "호보니치 테초 오리지널",
+  "kind": "product",
+  "what": "하루 한 쪽 쓰는 다이어리",
+  "drop": false
+ },
+ "コクヨ キャンパス スタディプランナー": {
+  "ko": "고쿠요 캠퍼스 스터디 플래너",
+  "kind": "product",
+  "what": "공부 계획을 적는 플래너",
+  "drop": false
+ },
+ "コクヨ ジブン手帳": {
+  "ko": "고쿠요 지분 테초",
+  "kind": "product",
+  "what": "시간별로 적는 다이어리",
+  "drop": false
+ },
+ "ホルベイン": {
+  "ko": "홀베인",
+  "kind": "brand",
+  "what": "물감과 미술용품 브랜드",
+  "drop": false
+ },
+ "ウィンザー&ニュートン": {
+  "ko": "윈저앤뉴튼",
+  "kind": "brand",
+  "what": "영국 물감 브랜드",
+  "drop": false
+ },
+ "ダニエル・スミス": {
+  "ko": "다니엘 스미스",
+  "kind": "brand",
+  "what": "미국 수채화 물감 브랜드",
+  "drop": false
+ },
+ "ナンジャモンジャ": {
+  "ko": "난자몬자",
+  "kind": "product",
+  "what": "이름 짓고 외치는 카드 게임",
+  "drop": false
+ },
+ "テンヨー": {
+  "ko": "텐요",
+  "kind": "brand",
+  "what": "퍼즐과 마술용품 회사",
+  "drop": false
+ },
+ "エポック社": {
+  "ko": "에포크사",
+  "kind": "brand",
+  "what": "게임과 퍼즐을 만드는 회사",
+  "drop": false
+ },
+ "タカラトミー": {
+  "ko": "타카라토미",
+  "kind": "brand",
+  "what": "토미카를 만드는 장난감 회사",
+  "drop": false
+ },
+ "レゴ": {
+  "ko": "레고",
+  "kind": "brand",
+  "what": "블록 장난감 브랜드",
+  "drop": false
+ },
+ "マグフォーマー": {
+  "ko": "맥포머스",
+  "kind": "brand",
+  "what": "자석 블록 장난감 브랜드",
+  "drop": false
+ },
+ "コトブキヤ": {
+  "ko": "고토부키야",
+  "kind": "brand",
+  "what": "피규어와 프라모델 회사",
+  "drop": false
+ },
+ "グッドスマイルカンパニー": {
+  "ko": "굿스마일컴퍼니",
+  "kind": "brand",
+  "what": "넨도로이드를 만드는 피규어 회사",
+  "drop": false
+ },
+ "タミヤ": {
+  "ko": "타미야",
+  "kind": "brand",
+  "what": "프라모델과 미니카 회사",
+  "drop": false
+ },
+ "DUO ザ クレンジングバーム ブラックリペア": {
+  "ko": "듀오 더 클렌징밤 블랙 리페어",
+  "kind": "product",
+  "what": "화장 녹이는 검은 고체 세안제",
+  "drop": false
+ },
+ "JPSLAB unlabel モイストボタニカル クレンジングバームN": {
+  "ko": "언라벨 모이스트 보태니컬 클렌징밤 N",
+  "kind": "product",
+  "what": "화장을 녹여 지우는 고체 세안제",
+  "drop": false
+ },
+ "CLAYGE クレージュ リニューイング クレンジングセラムバーム 95g": {
+  "ko": "클레이지 리뉴잉 클렌징 세럼 밤 95g",
+  "kind": "product",
+  "what": "화장을 녹여 지우는 고체 세안제",
+  "drop": false
+ },
+ "メディビタ「シルキークレンジングバーム ディープブラック」": {
+  "ko": "메디비타 실키 클렌징밤 딥 블랙",
+  "kind": "product",
+  "what": "화장 녹이는 검은 고체 세안제",
+  "drop": false
+ },
+ "スイサイ ビューティクリア メルティハンター バーム": {
+  "ko": "스이사이 뷰티클리어 멜티 헌터 밤",
+  "kind": "product",
+  "what": "화장을 녹여 지우는 고체 세안제",
+  "drop": false
+ },
+ "ラ・シューム LHA ディープクレンジング ポンピングバーム": {
+  "ko": "라쉼 LHA 딥 클렌징 펌핑밤",
+  "kind": "product",
+  "what": "눌러서 쓰는 클렌징밤",
+  "drop": false
+ },
+ "バニラコ クリーン イット ゼロ クレンジングバーム": {
+  "ko": "바닐라코 클린 잇 제로 클렌징밤",
+  "kind": "product",
+  "what": "한국 브랜드 클렌징밤",
+  "drop": false,
+  "kr": true
+ },
+ "CLAYGE スキンリファイニング クレンジングバーム": {
+  "ko": "클레이지 스킨 리파이닝 클렌징밤",
+  "kind": "product",
+  "what": "화장을 녹여 지우는 고체 세안제",
+  "drop": false
+ },
+ "CLINIQUE テイク ザ デイ オフ クレンジング バーム 125ml": {
+  "ko": "크리니크 테이크 더 데이 오프 클렌징밤 125ml",
+  "kind": "product",
+  "what": "화장을 녹여 지우는 고체 세안제",
+  "drop": false
+ },
+ "カネボウ化粧品 スイサイ ビューティクリア ゴールド クレンジングバター": {
+  "ko": "스이사이 뷰티클리어 골드 클렌징 버터",
+  "kind": "product",
+  "what": "화장을 녹여 지우는 고체 세안제",
+  "drop": false
+ },
+ "THREE バランシング クレンジング バーム": {
+  "ko": "쓰리 밸런싱 클렌징밤",
+  "kind": "product",
+  "what": "화장을 녹여 지우는 고체 세안제",
+  "drop": false
+ },
+ "菊正宗 米と発酵 クレンジングバームRN": {
+  "ko": "기쿠마사무네 쌀과 발효 클렌징밤 RN",
+  "kind": "product",
+  "what": "화장을 녹여 지우는 고체 세안제",
+  "drop": false
+ },
+ "KAHI クレンジングバーム ビタケア": {
+  "ko": "가히 클렌징밤 비타 케어",
+  "kind": "product",
+  "what": "한국 브랜드 클렌징밤",
+  "drop": false,
+  "kr": true
+ },
+ "マニョ ピュアクレンジングバーム": {
+  "ko": "마녀공장 퓨어 클렌징밤",
+  "kind": "product",
+  "what": "한국 브랜드 클렌징밤",
+  "drop": false,
+  "kr": true
+ },
+ "セザンヌ うるオフクレンジングバーム": {
+  "ko": "세잔느 우루오프 클렌징밤",
+  "kind": "product",
+  "what": "화장을 녹여 지우는 고체 세안제",
+  "drop": false
+ },
+ "SOFINA iP マイクロ泡セラム洗顔料": {
+  "ko": "소피나 iP 마이크로 거품 세럼 세안제",
+  "kind": "product",
+  "what": "거품으로 씻는 세안제",
+  "drop": false
+ },
+ "アンレーベルラボ V フェイスウォッシュN": {
+  "ko": "언라벨 랩 V 페이스 워시 N",
+  "kind": "product",
+  "what": "비타민C가 든 클렌징폼",
+  "drop": false
+ },
+ "ファンケル ピュアスムース泡洗顔料": {
+  "ko": "판클 퓨어 스무스 거품 세안제",
+  "kind": "product",
+  "what": "거품으로 나오는 세안제",
+  "drop": false
+ },
+ "ファンケル ピュアモイスト泡洗顔料": {
+  "ko": "판클 퓨어 모이스트 거품 세안제",
+  "kind": "product",
+  "what": "거품으로 나오는 세안제",
+  "drop": false
+ },
+ "ビオレ おうちdeエステ ディープクレイ洗顔": {
+  "ko": "비오레 집에서 에스테 딥 클레이 세안제",
+  "kind": "product",
+  "what": "진흙이 든 세안제",
+  "drop": false
+ },
+ "メラノCC ディープクリア 酵素洗顔": {
+  "ko": "멜라노CC 딥 클리어 효소 세안제",
+  "kind": "product",
+  "what": "효소가 든 세안제",
+  "drop": false
+ },
+ "ポーラ B.A ウォッシュ": {
+  "ko": "폴라 B.A 워시",
+  "kind": "product",
+  "what": "얼굴 씻는 세안제",
+  "drop": false
+ },
+ "ミノン アミノモイスト ジェントルウォッシュ ホイップ": {
+  "ko": "미논 아미노 모이스트 젠틀 워시 휩",
+  "kind": "product",
+  "what": "거품으로 나오는 세안제",
+  "drop": false
+ },
+ "肌ラボ 極潤 ヒアルロン泡洗顔": {
+  "ko": "하다라보 고쿠쥰 히알루론 거품 세안제",
+  "kind": "product",
+  "what": "거품으로 나오는 세안제",
+  "drop": false
+ },
+ "Curel 潤浸保湿 泡ジェル洗顔料": {
+  "ko": "큐렐 촉촉 보습 거품 젤 세안제",
+  "kind": "product",
+  "what": "거품이 나는 젤 세안제",
+  "drop": false
+ },
+ "スイサイ（suisai） ビューティクリア パウダーウォッシュ": {
+  "ko": "스이사이 뷰티클리어 파우더 워시",
+  "kind": "product",
+  "what": "하나씩 뜯어 쓰는 가루 세안제",
+  "drop": false
+ },
+ "ファンケル ディープクリア洗顔パウダー": {
+  "ko": "판클 딥 클리어 세안 파우더",
+  "kind": "product",
+  "what": "하나씩 뜯어 쓰는 가루 세안제",
+  "drop": false
+ },
+ "乾燥さん 薬用保湿力泡クレンジング": {
+  "ko": "간소상 약용 보습 거품 클렌징",
+  "kind": "product",
+  "what": "거품으로 화장을 지우는 클렌징",
+  "drop": false
+ },
+ "カウブランド無添加 うるおい洗顔": {
+  "ko": "카우브랜드 무첨가 촉촉 세안제",
+  "kind": "product",
+  "what": null,
+  "drop": false
+ },
+ "カウブランド 無添加 泡の洗顔料": {
+  "ko": "카우브랜드 무첨가 거품 세안제",
+  "kind": "product",
+  "what": "거품으로 나오는 세안제",
+  "drop": false
+ },
+ "エスト クラリファイイング ジェルウォッシュ MED": {
+  "ko": "에스트 클래리파잉 젤 워시 MED",
+  "kind": "product",
+  "what": "젤로 된 세안제",
+  "drop": false
+ },
+ "オルビス POA-TULU ブラックパウダーウォッシュ": {
+  "ko": "오르비스 포아츠루 블랙 파우더 워시",
+  "kind": "product",
+  "what": "검은 가루 세안제",
+  "drop": false
+ },
+ "KANEBO コンフォート ストレッチィ ウォッシュ": {
+  "ko": "가네보 컴포트 스트레치 워시",
+  "kind": "product",
+  "what": "얼굴 씻는 세안제",
+  "drop": false
+ },
+ "KANEBO スクラビング マッド ウォッシュ": {
+  "ko": "가네보 스크러빙 머드 워시",
+  "kind": "product",
+  "what": "진흙이 든 세안제",
+  "drop": false
+ },
+ "花王 ビオレ ザフェイス 泡洗顔料 スムースクリア": {
+  "ko": "비오레 더 페이스 거품 세안제 스무스 클리어",
+  "kind": "product",
+  "what": "거품으로 나오는 세안제",
+  "drop": false
+ },
+ "DUO公式オンラインショップ": {
+  "ko": "듀오 공식 온라인 숍",
+  "kind": "brand",
+  "what": null,
+  "drop": true,
+  "why": "제품이 아니라 온라인 매장이나 사이트 이름"
+ },
+ "PERFECT ONE FOCUS 公式サイト": {
+  "ko": "퍼펙트원 포커스 공식 사이트",
+  "kind": "brand",
+  "what": null,
+  "drop": true,
+  "why": "제품이 아니라 온라인 매장이나 사이트 이름"
+ },
+ "カネボウ スイサイ ブランドサイト": {
+  "ko": "스이사이 브랜드 사이트",
+  "kind": "brand",
+  "what": null,
+  "drop": true,
+  "why": "제품이 아니라 온라인 매장이나 사이트 이름"
+ },
+ "魔女工場公式Qoo10店": {
+  "ko": "마녀공장 공식 큐텐 매장",
+  "kind": "brand",
+  "what": null,
+  "drop": true,
+  "why": "제품이 아니라 온라인 매장이나 사이트 이름"
+ },
+ "Qoo10": {
+  "ko": "큐텐",
+  "kind": "brand",
+  "what": null,
+  "drop": true,
+  "why": "제품이 아니라 온라인 매장이나 사이트 이름"
+ },
+ "Torriden バランスフル CICA トナーパッド": {
+  "ko": "토리든 밸런스풀 시카 토너 패드",
+  "kind": "product",
+  "what": "얼굴을 닦아내는 토너 패드",
+  "drop": false,
+  "kr": true
+ },
+ "VT COSMETICS シカマイルドトナーパッド": {
+  "ko": "VT 시카 마일드 토너 패드",
+  "kind": "product",
+  "what": "얼굴을 닦아내는 토너 패드",
+  "drop": false,
+  "kr": true
+ },
+ "エリクシール シュペリエル ザ セラム aa": {
+  "ko": "엘릭시르 슈페리얼 더 세럼 aa",
+  "kind": "product",
+  "what": "얼굴에 바르는 세럼",
+  "drop": false
+ },
+ "SOFINA iP ハリ弾力注入美容液": {
+  "ko": "소피나 iP 탄력 주입 세럼",
+  "kind": "product",
+  "what": "얼굴에 바르는 세럼",
+  "drop": false
+ },
+ "肌ラボ 極潤 乳液": {
+  "ko": "하다라보 고쿠쥰 밀크",
+  "kind": "product",
+  "what": "얼굴에 바르는 로션",
+  "drop": false
+ },
+ "キュレル 潤浸保湿 モイストリペア アイクリーム": {
+  "ko": "큐렐 모이스트 리페어 아이크림",
+  "kind": "product",
+  "what": "눈가에 바르는 크림",
+  "drop": false
+ },
+ "クオリティファースト ザ・ダーマ モイスト": {
+  "ko": "퀄리티퍼스트 더 더마 모이스트",
+  "kind": "product",
+  "what": "얼굴에 붙이는 시트 마스크팩",
+  "drop": false
+ },
+ "innisfree ヴォルカニック ポア クリームクレイマスク": {
+  "ko": "이니스프리 볼캐닉 포어 크림 클레이 마스크",
+  "kind": "product",
+  "what": "바르고 씻어내는 클레이 팩",
+  "drop": false,
+  "kr": true
+ },
+ "ビオレUV アクアリッチ ウォータリーエッセンス": {
+  "ko": "비오레 UV 아쿠아리치 워터리 에센스",
+  "kind": "product",
+  "what": "에센스 타입 선크림",
+  "drop": false
+ },
+ "キュレル 潤浸保湿 UVエッセンス": {
+  "ko": "큐렐 UV 에센스",
+  "kind": "product",
+  "what": "얼굴에 바르는 에센스 타입 선크림",
+  "drop": false
+ },
+ "NARS ラディアントクリーミーコンシーラー": {
+  "ko": "나스 래디언트 크리미 컨실러",
+  "kind": "product",
+  "what": "잡티를 가리는 액상 컨실러",
+  "drop": false
+ },
+ "ディオール ディオール フォーエヴァー フルイド スキン グロウ": {
+  "ko": "디올 포에버 스킨 글로우",
+  "kind": "product",
+  "what": "액상 파운데이션",
+  "drop": false
+ },
+ "ニベア ディープモイスチャーリップ": {
+  "ko": "니베아 딥 모이스처 립",
+  "kind": "product",
+  "what": "입술에 바르는 립밤",
+  "drop": false
+ },
+ "キャンメイク": {
+  "ko": "캔메이크",
+  "kind": "brand",
+  "what": "일본 색조 화장품 브랜드",
+  "drop": false
+ },
+ "サロンドプロ 泡のヘアカラー・エクストラリッチ": {
+  "ko": "살롱드프로 거품 헤어컬러 엑스트라 리치",
+  "kind": "product",
+  "what": "거품 타입 새치 염색약",
+  "drop": false
+ },
+ "MILBON Aujua QUENCH": {
+  "ko": "밀본 오쥬아 퀜치",
+  "kind": "brand",
+  "what": "미용실용 샴푸와 트리트먼트 라인",
+  "drop": false
+ },
+ "ケアセラ 泡の高保湿ボディウォッシュ": {
+  "ko": "케어세라 거품 고보습 바디워시",
+  "kind": "product",
+  "what": "거품으로 나오는 바디워시",
+  "drop": false
+ },
+ "サボン": {
+  "ko": "사봉",
+  "kind": "brand",
+  "what": "바디 스크럽으로 알려진 브랜드",
+  "drop": false
+ },
+ "NONIO マウスウォッシュ ノンアルコール": {
+  "ko": "노니오 마우스워시 논알코올",
+  "kind": "product",
+  "what": "알코올이 없는 가글",
+  "drop": false
+ },
+ "Ora2 me ステインクリアペースト": {
+  "ko": "오라투 미 스테인 클리어 페이스트",
+  "kind": "product",
+  "what": "치아 착색 관리용 치약",
+  "drop": false
+ },
+ "ディオール ソヴァージュ": {
+  "ko": "디올 소바쥬",
+  "kind": "product",
+  "what": "남성용 향수",
+  "drop": false
+ },
+ "Maison Margiela（メゾン マルジェラ） レプリカ オードトワレ レイジーサンデー モーニング": {
+  "ko": "메종 마르지엘라 레플리카 레이지 선데이 모닝",
+  "kind": "product",
+  "what": "오 드 뚜왈렛 향수",
+  "drop": false
+ },
+ "ノースカラーズ": {
+  "ko": "노스컬러즈",
+  "kind": "brand",
+  "what": "홋카이도의 감자칩과 과자 브랜드",
+  "drop": false
+ },
+ "カルビー ポテトチップス うすしお味": {
+  "ko": "가루비 포테토칩스 우스시오맛",
+  "kind": "product",
+  "what": "연한 소금맛 감자칩",
+  "drop": false
+ },
+ "ロイズ": {
+  "ko": "로이즈",
+  "kind": "brand",
+  "what": "초콜릿으로 알려진 홋카이도 브랜드",
+  "drop": false
+ },
+ "カバヤ食品 タフグミ": {
+  "ko": "카바야 터프 구미",
+  "kind": "product",
+  "what": "씹는 느낌이 단단한 구미 젤리",
+  "drop": false
+ },
+ "銀座千疋屋": {
+  "ko": "긴자 센비키야",
+  "kind": "brand",
+  "what": "과일과 과일 디저트 브랜드",
+  "drop": false
+ },
+ "低温製法米のおいしいごはん": {
+  "ko": "아이리스푸드 저온제법미 맛있는 밥",
+  "kind": "product",
+  "what": "데워 먹는 즉석밥",
+  "drop": false
+ },
+ "アイリスフーズ": {
+  "ko": "아이리스푸드",
+  "kind": "brand",
+  "what": "즉석밥과 떡을 만드는 식품 브랜드",
+  "drop": false
+ },
+ "宇治抹茶パフェアイスバー": {
+  "ko": "이토큐에몬 우지 말차 파르페 아이스바",
+  "kind": "product",
+  "what": "교토 찻집의 말차 아이스바",
+  "drop": false
+ },
+ "栗りん「栗きんとん〈琥珀〉」": {
+  "ko": "쿠린 구리킨톤 코하쿠",
+  "kind": "product",
+  "what": "밤을 으깨 뭉친 화과자",
+  "drop": false
+ },
+ "ジャワカレー": {
+  "ko": "하우스 자바 카레",
+  "kind": "product",
+  "what": "카레를 끓일 때 넣는 카레 루",
+  "drop": false
+ },
+ "ハウス こくまろカレー": {
+  "ko": "하우스 코쿠마로 카레",
+  "kind": "product",
+  "what": "카레를 끓일 때 넣는 카레 루",
+  "drop": false
+ },
+ "ごろグラ 贅沢果実": {
+  "ko": "닛신 고로그라 제이타쿠 카지츠",
+  "kind": "product",
+  "what": "말린 과일이 든 그래놀라",
+  "drop": false
+ },
+ "ごろグラ": {
+  "ko": "닛신 고로그라",
+  "kind": "brand",
+  "what": "큼직한 건더기가 든 그래놀라 브랜드",
+  "drop": false
+ },
+ "ファミリーマート": {
+  "ko": "패밀리마트",
+  "kind": "brand",
+  "what": "일본 편의점",
+  "drop": true,
+  "why": "제품이 아니라 편의점 이름"
+ },
+ "ファミマ・ザ・メロンパン": {
+  "ko": "패밀리마트 더 멜론빵",
+  "kind": "product",
+  "what": "편의점 멜론빵",
+  "drop": false
+ },
+ "アーモンド効果": {
+  "ko": "글리코 아몬드 효과",
+  "kind": "product",
+  "what": "마시는 아몬드 음료",
+  "drop": false
+ },
+ "アルプロ": {
+  "ko": "알프로",
+  "kind": "brand",
+  "what": "귀리, 아몬드, 콩 음료 브랜드",
+  "drop": false
+ },
+ "スターバックス カフェ モーメント スムース": {
+  "ko": "스타벅스 카페 모먼트 스무스",
+  "kind": "product",
+  "what": "물에 타 마시는 인스턴트커피",
+  "drop": false
+ },
+ "丸山珈琲": {
+  "ko": "마루야마 커피",
+  "kind": "brand",
+  "what": "일본 스페셜티 커피 브랜드",
+  "drop": false
+ },
+ "生活の木": {
+  "ko": "생활의 나무",
+  "kind": "brand",
+  "what": "허브차와 아로마 용품 브랜드",
+  "drop": false
+ },
+ "にごりの旨み 緑茶": {
+  "ko": "패밀리마트 니고리노 우마미 녹차",
+  "kind": "product",
+  "what": "편의점 페트병 녹차",
+  "drop": false
+ },
+ "サントリー天然水 SPARKLING": {
+  "ko": "산토리 천연수 스파클링",
+  "kind": "product",
+  "what": "페트병 탄산수",
+  "drop": false
+ },
+ "伊藤園「1日分の野菜」": {
+  "ko": "이토엔 1일분의 야채",
+  "kind": "product",
+  "what": "여러 채소를 섞은 야채 주스",
+  "drop": false
+ },
+ "モンスターエナジー": {
+  "ko": "몬스터 에너지",
+  "kind": "product",
+  "what": "캔에 든 에너지 음료",
+  "drop": false
+ },
+ "ポカリスエット": {
+  "ko": "포카리스웨트",
+  "kind": "product",
+  "what": "이온 음료",
+  "drop": false
+ },
+ "エビアン": {
+  "ko": "에비앙",
+  "kind": "product",
+  "what": "프랑스 생수",
+  "drop": false
+ },
+ "アイリスオーヤマ「富士山の天然水 (ラベルレス)」": {
+  "ko": "아이리스오야마 후지산 천연수 무라벨",
+  "kind": "product",
+  "what": "라벨이 없는 페트병 생수",
+  "drop": false
+ },
+ "おいしい水": {
+  "ko": "오이시이 미즈",
+  "kind": "product",
+  "what": "일본 생수",
+  "drop": false
+ },
+ "アサヒ ドライゼロ": {
+  "ko": "아사히 드라이 제로",
+  "kind": "product",
+  "what": "무알코올 맥주",
+  "drop": false
+ },
+ "よなよなエール": {
+  "ko": "요나요나 에일",
+  "kind": "product",
+  "what": "일본 크래프트 에일 맥주",
+  "drop": false
+ },
+ "サントリー 角ハイボール缶〈濃いめ〉": {
+  "ko": "산토리 가쿠 하이볼 캔 진한 맛",
+  "kind": "product",
+  "what": "캔에 든 위스키 하이볼",
+  "drop": false
+ },
+ "キリン 本搾り レモン": {
+  "ko": "기린 혼시보리 레몬",
+  "kind": "product",
+  "what": "캔에 든 레몬 츄하이",
+  "drop": false
+ },
+ "八海山": {
+  "ko": "핫카이산",
+  "kind": "brand",
+  "what": "니가타의 사케 브랜드",
+  "drop": false
+ },
+ "獺祭": {
+  "ko": "닷사이",
+  "kind": "brand",
+  "what": "야마구치의 사케 브랜드",
+  "drop": false
+ },
+ "ROKU〈六〉": {
+  "ko": "산토리 로쿠 진",
+  "kind": "product",
+  "what": "일본 크래프트 진",
+  "drop": false
+ },
+ "翠（SUI）": {
+  "ko": "산토리 스이 진",
+  "kind": "product",
+  "what": "소다에 타 마시는 일본 진",
+  "drop": false
+ },
+ "ウタマロクリーナー": {
+  "ko": "우타마로 클리너",
+  "kind": "product",
+  "what": "뿌려서 닦는 집 청소용 세제",
+  "drop": false
+ },
+ "キュキュット ハンドマイルド（カモミールの香り）": {
+  "ko": "카오 큐큣토 핸드 마일드 카모마일향",
+  "kind": "product",
+  "what": "카모마일 향 주방세제",
+  "drop": false
+ },
+ "スコッティ ファイン 洗って使えるペーパータオル": {
+  "ko": "스코티 파인 빨아 쓰는 페이퍼타월",
+  "kind": "product",
+  "what": "물에 빨아 다시 쓰는 키친타월",
+  "drop": false
+ },
+ "エリエール 贅沢保湿": {
+  "ko": "엘리에르 제이타쿠 호시츠",
+  "kind": "product",
+  "what": "보습 성분을 넣은 티슈",
+  "drop": false
+ },
+ "関孫六": {
+  "ko": "세키마고로쿠",
+  "kind": "brand",
+  "what": "일본 식칼 브랜드",
+  "drop": false
+ },
+ "STAUB": {
+  "ko": "스타우브",
+  "kind": "brand",
+  "what": "무쇠 냄비로 알려진 브랜드",
+  "drop": false
+ },
+ "ウェッジウッド": {
+  "ko": "웨지우드",
+  "kind": "brand",
+  "what": "영국 그릇과 찻잔 브랜드",
+  "drop": false
+ },
+ "サーモス": {
+  "ko": "써모스",
+  "kind": "brand",
+  "what": "보온병과 텀블러 브랜드",
+  "drop": false
+ },
+ "エアウィーヴ": {
+  "ko": "에어위브",
+  "kind": "brand",
+  "what": "매트리스와 베개 브랜드",
+  "drop": false
+ },
+ "Simmons": {
+  "ko": "시몬스",
+  "kind": "brand",
+  "what": "침대와 매트리스 브랜드",
+  "drop": false
+ },
+ "YAMAZEN": {
+  "ko": "야마젠",
+  "kind": "brand",
+  "what": "가구와 생활 가전 브랜드",
+  "drop": false
+ },
+ "ドウシシャ ルミナス（Luminous）シリーズ": {
+  "ko": "도시샤 루미너스",
+  "kind": "brand",
+  "what": "조립식 철제 선반 브랜드",
+  "drop": false
+ },
+ "ロリエ": {
+  "ko": "로리에",
+  "kind": "brand",
+  "what": "일본 생리대 브랜드",
+  "drop": false
+ },
+ "エリス": {
+  "ko": "엘리스",
+  "kind": "brand",
+  "what": "일본 생리대 브랜드",
+  "drop": false
+ },
+ "メリーズ": {
+  "ko": "메리즈",
+  "kind": "brand",
+  "what": "일본 기저귀 브랜드",
+  "drop": false
+ },
+ "はじめての肌へのいちばん": {
+  "ko": "팸퍼스 하다에노 이치방 신생아용",
+  "kind": "product",
+  "what": "신생아용 테이프형 기저귀",
+  "drop": false
+ },
+ "mogumo（モグモ）": {
+  "ko": "모구모",
+  "kind": "brand",
+  "what": "데워 먹이는 냉동 유아식 브랜드",
+  "drop": false
+ },
+ "ピジョン": {
+  "ko": "피죤",
+  "kind": "brand",
+  "what": "젖병과 이유식을 만드는 육아 브랜드",
+  "drop": false
+ },
+ "オレンズネロ": {
+  "ko": "펜텔 오렌즈 네로",
+  "kind": "product",
+  "what": "샤프펜슬",
+  "drop": false
+ },
+ "Pilot パイロット シャープペンシル S20": {
+  "ko": "파이롯트 S20 샤프",
+  "kind": "product",
+  "what": "나무 몸통 샤프펜슬",
+  "drop": false
+ },
+ "ほぼ日手帳 weeks": {
+  "ko": "호보니치 테쵸 위크스",
+  "kind": "product",
+  "what": "한 주씩 쓰는 얇은 다이어리",
+  "drop": false
+ },
+ "MARK'S EDiT": {
+  "ko": "마크스 에디트",
+  "kind": "brand",
+  "what": "다이어리와 노트 브랜드",
+  "drop": false
+ },
+ "ファーバーカステル ポリクロモス": {
+  "ko": "파버카스텔 폴리크로모스",
+  "kind": "product",
+  "what": "유성 색연필",
+  "drop": false
+ },
+ "ロイヤル・ターレンス": {
+  "ko": "로얄 탈렌스",
+  "kind": "brand",
+  "what": "네덜란드 물감과 화구 브랜드",
+  "drop": false
+ },
+ "HABA「はじめてのゲーム・果樹園」": {
+  "ko": "하바 나의 첫 번째 과수원",
+  "kind": "product",
+  "what": "과일을 모으는 유아용 보드게임",
+  "drop": false
+ },
+ "エンスカイ": {
+  "ko": "엔스카이",
+  "kind": "brand",
+  "what": "직소 퍼즐과 캐릭터 상품 브랜드",
+  "drop": false
+ },
+ "レゴ デュプロ": {
+  "ko": "레고 듀플로",
+  "kind": "brand",
+  "what": "유아용 큰 블록 장난감",
+  "drop": false
+ },
+ "STマーク": {
+  "ko": "ST 마크",
+  "kind": "brand",
+  "what": "일본 장난감 안전 인증 표시",
+  "drop": true,
+  "why": "제품이 아니라 장난감 안전 인증 표시"
+ },
+ "バンダイスピリッツ": {
+  "ko": "반다이 스피리츠",
+  "kind": "brand",
+  "what": "건담 프라모델과 피규어 브랜드",
+  "drop": false
+ },
+ "ジェリーキャット": {
+  "ko": "젤리캣",
+  "kind": "brand",
+  "what": "영국 봉제 인형 브랜드",
+  "drop": false
+ },
+ "北海道チーズ蒸しケーキ": {
+  "ko": "홋카이도 치즈 찐케이크",
+  "kind": "product",
+  "what": "촉촉하게 찐 치즈 맛 빵",
+  "drop": false
+ },
+ "ピープル": {
+  "ko": "피플",
+  "kind": "brand",
+  "what": "아기 장난감 브랜드",
+  "drop": false
+ }
+}

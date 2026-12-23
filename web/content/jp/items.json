@@ -1,0 +1,182 @@
+{
+ "cleansing": {
+  "shelf": "洗顔料",
+  "read": "센간료"
+ },
+ "toner": {
+  "shelf": "化粧水",
+  "read": "케쇼스이"
+ },
+ "serum": {
+  "shelf": "美容液",
+  "read": "비요에키"
+ },
+ "moisturizer": {
+  "shelf": "クリーム",
+  "read": "쿠리무"
+ },
+ "masks": {
+  "shelf": "フェイスマスク",
+  "read": "훼이스마스쿠"
+ },
+ "suncare": {
+  "shelf": "日焼け止め",
+  "read": "히야케도메"
+ },
+ "base-makeup": {
+  "shelf": "ファンデーション",
+  "read": "환데숀"
+ },
+ "lip": {
+  "shelf": "リップ",
+  "read": "릿푸"
+ },
+ "haircare": {
+  "shelf": "ヘアケア",
+  "read": "헤아케아"
+ },
+ "bodycare": {
+  "shelf": "ボディケア",
+  "read": "보디케아"
+ },
+ "oral": {
+  "shelf": "歯みがき",
+  "read": "하미가키"
+ },
+ "fragrance": {
+  "shelf": "香水",
+  "read": "코스이"
+ },
+ "snacks": {
+  "shelf": "お菓子",
+  "read": "오카시"
+ },
+ "chocolate": {
+  "shelf": "チョコレート",
+  "read": "초코레토"
+ },
+ "icecream": {
+  "shelf": "アイス",
+  "read": "아이스"
+ },
+ "instant": {
+  "shelf": "冷凍食品",
+  "read": "레이토 쇼쿠힌"
+ },
+ "souvenirs": {
+  "shelf": "お土産",
+  "read": "오미야게"
+ },
+ "condiments": {
+  "shelf": "調味料",
+  "read": "초미료"
+ },
+ "cereal": {
+  "shelf": "シリアル",
+  "read": "시리아루"
+ },
+ "bread": {
+  "shelf": "パン",
+  "read": "팡"
+ },
+ "dairy": {
+  "shelf": "牛乳",
+  "read": "규뉴"
+ },
+ "coffee": {
+  "shelf": "コーヒー",
+  "read": "코히"
+ },
+ "tea": {
+  "shelf": "お茶",
+  "read": "오차"
+ },
+ "softdrinks": {
+  "shelf": "炭酸飲料",
+  "read": "탄산인료"
+ },
+ "energy": {
+  "shelf": "エナジードリンク",
+  "read": "에나지도링쿠"
+ },
+ "water": {
+  "shelf": "水",
+  "read": "미즈"
+ },
+ "beer": {
+  "shelf": "ビール",
+  "read": "비루"
+ },
+ "chuhai": {
+  "shelf": "チューハイ",
+  "read": "츄하이"
+ },
+ "sake": {
+  "shelf": "日本酒",
+  "read": "니혼슈"
+ },
+ "whisky": {
+  "shelf": "ウイスキー",
+  "read": "우이스키"
+ },
+ "cleaning": {
+  "shelf": "洗剤",
+  "read": "센자이"
+ },
+ "paper": {
+  "shelf": "ティッシュ",
+  "read": "팃슈"
+ },
+ "cookware": {
+  "shelf": "調理器具",
+  "read": "초리키구"
+ },
+ "tableware": {
+  "shelf": "食器",
+  "read": "숏키"
+ },
+ "towels": {
+  "shelf": "寝具",
+  "read": "신구"
+ },
+ "storage": {
+  "shelf": "保存容器",
+  "read": "호존요키"
+ },
+ "feminine": {
+  "shelf": "生理用品",
+  "read": "세이리요힌"
+ },
+ "diapers": {
+  "shelf": "おむつ",
+  "read": "오무츠"
+ },
+ "babyfood": {
+  "shelf": "離乳食",
+  "read": "리뉴쇼쿠"
+ },
+ "pens": {
+  "shelf": "ペン",
+  "read": "펜"
+ },
+ "notebooks": {
+  "shelf": "ノート",
+  "read": "노토"
+ },
+ "art": {
+  "shelf": "画材",
+  "read": "가자이"
+ },
+ "boardgames": {
+  "shelf": "ボードゲーム",
+  "read": "보도게무"
+ },
+ "toys": {
+  "shelf": "おもちゃ",
+  "read": "오모차"
+ },
+ "figures": {
+  "shelf": "フィギュア",
+  "read": "휘규아"
+ }
+}

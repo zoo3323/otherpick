@@ -1,0 +1,90 @@
+---
+import Base from '../../layouts/Base.astro';
+import Station from '../../components/Station.astro';
+import Lines from '../../components/Lines.astro';
+import Tile from '../../components/Tile.astro';
+import Route from '../../components/Route.astro';
+import From from '../../components/From.astro';
+import Icon from '../../components/Icon.astro';
+import OtherRow from '../../components/OtherRow.astro';
+import { books, otherBook, compared, mixedOf } from '../../lib/site.js';
+import { itemSeo } from '../../lib/seo.js';
+import { t } from '../../lib/copy.js';
+import { day } from '../../lib/genrank.js';
+const span = ({ from, to }) => t(from === to ? 'item.week' : 'item.weekSpan', { from: day(from, false), to: day(to, false) });
+export function getStaticPaths() {
+  return Object.values(books).flatMap((b) => b.items.map((i) => ({ params: { country: b.id, slug: i.slug } })));
+}
+const book = books[Astro.params.country];
+const { bySlug, chapters, lang, tongue } = book;
+const item = bySlug[Astro.params.slug];
+const away = otherBook(book), other = away.bySlug[item.slug];
+const [top, ...rest] = item.products;
+const ranked = rest.filter((p) => p.rank), extra = rest.filter((p) => !p.rank);
+const counted = item.products.some((p) => p.ais);
+const chapter = chapters.find((c) => c.id === item.chapter);
+const at = chapter.items.indexOf(item.slug);
+const neighbors = [1, 2, 3].map((n) => chapter.items[(at + n) % chapter.items.length]);
+const sources = [...new Map(item.products.flatMap((p) => p.sources || []).map((s) => [s.url, s])).values()].slice(0, 4);
+---
+<Base seo={itemSeo(item, book)} book={book} line={item.color} tint={item.tint} bodyClass="item">
+  <main id="main" class="spread" data-seen={item.slug} data-seen-country={book.id}>
+    <Station item={item} p={top} book={book} next={ranked[0]} />
+    <div class="page-right">
+      {item.koTop && (
+        <section aria-labelledby="diff-h">
+          <h2 id="diff-h">{item.versus}</h2>
+          <Route item={item} book={book} other={{ book: away, item: other }} />
+          {mixedOf(item.slug) && <p class="mixed">{mixedOf(item.slug)}</p>}
+          <From links={[{ href: item.koFrom, text: t('from.rank', { tongue: '한국어' }), week: book.edition.koWeek }, { href: item.from, text: t('from.rank', { tongue }), week: book.edition.week }, ...(other ? [{ href: other.from, text: t('from.rank', { tongue: away.tongue }), week: away.edition.week }] : [])]} />
+          <p class="more-link"><a href={`/diff/#${item.slug}`}>{t('diff.all', { total: compared.length })}</a></p>
+        </section>
+      )}
+      {item.koWeeks.length > 1 && (
+        <section aria-labelledby="week-h">
+          <h2 id="week-h">{t(item.koRuns.length > 1 ? 'item.weeks' : 'item.weeks.same', { n: item.koWeeks.length })}</h2>
+          <ol class="weeks">{[...item.koRuns].reverse().map((r) => <li><b>{r.name}</b><span>{span(r)}</span></li>)}</ol>
+          <From links={[{ href: item.koFrom, text: t('from.rank', { tongue: '한국어' }), week: item.koWeeks.at(-1).week }]} />
+        </section>
+      )}
+      {ranked.length > 0 && (
+        <section aria-labelledby="more-h">
+          <h2 id="more-h">{t('item.more')}</h2>
+          <ul class="others">{ranked.map((p) => <OtherRow item={item} p={p} top={top} />)}</ul>
+        </section>
+      )}
+      {extra.length > 0 && (
+        <section aria-labelledby="extra-h">
+          <h2 id="extra-h">{t('item.extra')}</h2>
+          <ul class="others">{extra.map((p) => <OtherRow item={item} p={p} top={top} />)}</ul>
+        </section>
+      )}
+      {counted && <p class="basis">{t('item.basis')}</p>}
+      {!item.hasAnswers && <p class="basis">{t('item.noAnswers')}</p>}
+      {item.byAi.length > 0 && (
+        <section aria-labelledby="ai-h">
+          <h2 id="ai-h">{t('item.byAi')}</h2>
+          <ul class="by-ai">{item.byAi.map((a) => <li><span>{a.ai}</span>{a.p ? <><b>{a.p.ko || a.p.local}</b><small>{t('item.byAi.n', { of: a.of, n: a.n })}</small></> : <small>{t('item.byAi.none')}</small>}</li>)}</ul>
+          <From links={item.questions.map((q, n) => ({ href: q.from, text: t('from.q', { n: n + 1 }), week: book.edition.week }))} />
+        </section>
+      )}
+      {item.questions.length > 0 && (
+        <section aria-labelledby="ask-h">
+          <h2 id="ask-h">{t('item.questions')}</h2>
+          <ul class="sources">{item.questions.map((q) => <li><a href={q.href}><span>{q.ko}</span><small lang={lang}>{q.local}</small><Icon name="next" size={20} /></a></li>)}</ul>
+        </section>
+      )}
+      {sources.length > 0 && (
+        <section aria-labelledby="src-h">
+          <h2 id="src-h">{t('item.sources')}</h2>
+          <ul class="sources">{sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener nofollow"><span lang={lang}>{s.title || s.domain}</span><small>{s.domain}</small><Icon name="out" size={20} /></a></li>)}</ul>
+        </section>
+      )}
+      <section class="near" aria-labelledby="near-h">
+        <h2 id="near-h">{t('item.near', { chapter: chapter.name })}</h2>
+        <ul class="tiles">{neighbors.map((s) => <li><Tile item={bySlug[s]} /></li>)}</ul>
+        <Lines chapters={chapters} base={book.home} current={chapter.id} />
+      </section>
+    </div>
+  </main>
+</Base>

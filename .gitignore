@@ -1,0 +1,16 @@
+.env
+.env.*
+node_modules/
+/data/
+dist/
+.astro/
+.impeccable/review/
+.DS_Store
+# 혼자 보는 작업 메모와 지난 판
+CONTRACT.md
+PRODUCT.md
+DESIGN.md
+.impeccable/
+/analysis/
+/평가/
+/이전판/
