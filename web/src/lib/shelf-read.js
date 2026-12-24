@@ -1,4 +1,4 @@
-// 진열대 사진 조각에서 제품 이름을 읽는다. 추천 목록은 모델에 주지 않는다.
+// 진열대 사진 조각에서 제품 이름을 읽는다. 아래 영어 문장은 functions/api/shelf.js 가 사진과 함께 Gemma 4(Cloudflare Workers AI)에 보내는 질문이다. 추천 목록은 모델에 주지 않는다.
 // 목록을 주면 사진에 없는 제품을 있다고 답하는 일이 있어서, 먼저 보이는 대로 읽게 하고 나중에 맞춘다.
 export const MODEL = '@cf/google/gemma-4-26b-a4b-it';
 const SHOP = { jp: 'a Japanese', us: 'an American' };

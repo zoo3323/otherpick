@@ -3,7 +3,7 @@
 // 사용: node scripts/refresh.mjs [--force] [--max 950]
 import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
-import { api, lastWeek, PAUSE, readJson, ROOT, sleep } from './api.mjs';
+import { genrank, lastWeek, PAUSE, readJson, ROOT, sleep } from '../web/src/lib/genrank-api.js';
 process.chdir(ROOT);
 fs.mkdirSync('data/raw', { recursive: true });
 const FILES = { ko: 'categories.json', ja: 'categories_ja.json', en: 'categories_en.json' };
@@ -14,12 +14,12 @@ const runsFile = 'data/raw/runs.json';
 const runs = fs.existsSync(runsFile) ? readJson(runsFile) : {};
 const changed = [];
 for (const [lang, name] of Object.entries(FILES)) {
-  const r = await api(`/runs?language=${lang}&weeks=${lang === 'ko' ? 4 : 26}`);
+  const r = await genrank.runs(lang, lang === 'ko' ? 4 : 26);
   if (!r) process.exit(4);
   await sleep(PAUSE);
   const before = lastWeek(runs[lang]), now = lastWeek(r.runs), file = `data/raw/${name}`;
   if (!force && now === before && fs.existsSync(file)) { console.log(`${lang}: ${now} 주 그대로`); continue; }
-  const index = await api(`/categories?language=${lang}`);
+  const index = await genrank.categories(lang);
   if (!index) process.exit(4);
   if (!index.categories?.length) throw new Error(`${lang}: 품목 순위가 비어 있어 저장하지 않음`);
   save(file, index); runs[lang] = r.runs; save(runsFile, runs); changed.push(lang);

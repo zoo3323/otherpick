@@ -5,7 +5,7 @@
 // 이어받기가 된다: 이미 받은 질문은 건너뛰고, 하루 한도를 넘지 않게 멈춘다. 키는 .env에서만 읽고 절대 출력하지 않는다.
 // 사용: node scripts/collect.mjs [--lang ja,en] [--max 950] [--reserve 50] [--only <질문 slug>]
 import fs from 'node:fs';
-import { api, lastWeek, PAUSE, quota, readJson, ROOT, sleep } from './api.mjs';
+import { genrank, lastWeek, PAUSE, quota, readJson, ROOT, sleep } from '../web/src/lib/genrank-api.js';
 process.chdir(ROOT);
 
 const opt = (name, fallback) => { const i = process.argv.indexOf('--' + name); return i > 0 ? process.argv[i + 1] : fallback; };
@@ -27,7 +27,7 @@ async function siteQuestions(lang) {
   if (!kept || (week && kept.week !== week)) kept = { week, keys: {} };
   for (const key of keys) {
     if (kept.keys[key]) continue;
-    const r = await api(`/categories/${key}/questions?language=${lang}&limit=200`);
+    const r = await genrank.questions(key, lang);
     if (!r) return null;
     budget -= 1;
     kept.keys[key] = r.questions.filter((q) => q.status === 'active' && !q.region_id).map((q) => q.slug);
@@ -62,7 +62,7 @@ collect: for (const { lang, slugs } of jobs) {
     const room = Math.min(budget, quota.left == null ? 1 : quota.left - (ONLY ? 0 : RESERVE));
     if (room <= 0) { console.log(`멈춤: 남은 하루 한도 ${quota.left}, 예비분 ${RESERVE}`); break collect; }
     const batch = slugs.splice(0, Math.min(BATCH, room));
-    const r = await api(`/questions/results?language=${lang}&slugs=${encodeURIComponent(batch.join(','))}`);
+    const r = await genrank.results(batch, lang);
     if (!r) break collect;
     if (r.results.length) fs.writeFileSync(`${dirOf(lang)}/a_${Date.now()}.json`, JSON.stringify(r.results));
     got[lang] = (got[lang] ?? 0) + r.results.length; budget -= batch.length; missing.push(...(r.missing ?? []));
@@ -72,14 +72,14 @@ collect: for (const { lang, slugs } of jobs) {
 }
 
 /** 하나씩 받아 파일에 쌓는다. 한도가 모자라면 다음에 이어받는다. */
-async function each(file, week, keys, path) {
+async function each(file, week, keys, get) {
   let kept = fs.existsSync(file) ? readJson(file) : null;
   if (!kept || kept.week !== week) kept = { week, items: {} };
   let n = 0;
   for (const key of keys.filter((k) => !(k in kept.items))) {
     if (budget <= 0 || (quota.left != null && quota.left <= RESERVE)) { console.log(`멈춤: ${file} 나머지는 다음에 받는다`); break; }
     let r;
-    try { r = await api(path(key)); } catch (e) { if (!/^4/.test(e.message)) throw e; r = {}; } // 그 주에 없는 질문
+    try { r = await get(key); } catch (e) { if (!/^4/.test(e.message)) throw e; r = {}; } // 그 주에 없는 질문
     if (!r) break;
     kept.items[key] = r; budget -= 1; n += 1;
     fs.writeFileSync(file, JSON.stringify(kept)); await sleep(PAUSE);
@@ -89,11 +89,11 @@ async function each(file, week, keys, path) {
 if (LANGS.includes('ko') && !ONLY) {
   fs.mkdirSync(dirOf('ko'), { recursive: true });
   const same = lastWeek(runs.ja);
-  if (same && same === lastWeek(runs.en)) await each(SAME, same, twins(), (slug) => `/questions/${slug}/results?language=ko&week=${same}`);
+  if (same && same === lastWeek(runs.en)) await each(SAME, same, twins(), (slug) => genrank.resultsAt(slug, 'ko', same));
   // 같은 한국어 질문을 가장 최근 주에 다시 물은 답. 같은 말로 다시 물어도 답이 얼마나 바뀌는지 재는 잣대다.
   const latest = lastWeek(runs.ko);
-  if (same && latest > same) await each(AGAIN, latest, twins(), (slug) => `/questions/${slug}/results?language=ko&week=${latest}`);
+  if (same && latest > same) await each(AGAIN, latest, twins(), (slug) => genrank.resultsAt(slug, 'ko', latest));
   const locals = readJson('web/content/jp/items.json');
-  await each(HISTORY, lastWeek(runs.ko), config.filter((i) => locals[i.slug]).map((i) => i.key), (key) => `/categories/${key}/history?language=ko&weeks=8`);
+  await each(HISTORY, lastWeek(runs.ko), config.filter((i) => locals[i.slug]).map((i) => i.key), (key) => genrank.history(key, 'ko', 8));
 }
 console.log(JSON.stringify({ 이번에받음: got, 못받음: missing, 사이트용남음: jobs.reduce((n, j) => n + j.slugs.length, 0), 하루남음: quota.left, 달남음: quota.month }));

@@ -1,6 +1,8 @@
-// GenRank API 호출. 키는 환경변수 GENRANK_API_KEY 나 .env 에서만 읽고 절대 출력하지 않는다.
+// GenRank.com API 호출. 이 작품이 쓰는 경로는 아래 genrank 에 모두 있다.
+// scripts/refresh.mjs 와 scripts/collect.mjs 가 이 파일로 응답을 받아 data/raw 에 저장하고, web/scripts/build-data.mjs 가 화면용 데이터로 만든다.
+// 데이터를 받을 때만 쓴다. 화면 코드에서는 부르지 않는다. 키는 환경변수 GENRANK_API_KEY 나 .env 에서만 읽고 절대 출력하지 않는다.
 import fs from 'node:fs';
-export const ROOT = decodeURIComponent(new URL('..', import.meta.url).pathname);
+export const ROOT = decodeURIComponent(new URL('../../..', import.meta.url).pathname);
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 export const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 export const PAUSE = Number(process.env.GENRANK_PAUSE ?? 2100); // 분당 30번 한도
@@ -31,5 +33,14 @@ export async function api(path, tries = 4) {
     await sleep(Math.max(PAUSE, Number(r.headers.get('retry-after') || 0) * 1000));
   }
 }
+/** 이 작품이 쓰는 GenRank.com API 경로 여섯 개 */
+export const genrank = {
+  runs: (lang, weeks) => api(`/runs?language=${lang}&weeks=${weeks}`), // 새 측정이 끝났는지
+  categories: (lang) => api(`/categories?language=${lang}`), // 품목별 1~3위
+  history: (key, lang, weeks) => api(`/categories/${key}/history?language=${lang}&weeks=${weeks}`), // 주마다 바뀐 순위
+  questions: (key, lang) => api(`/categories/${key}/questions?language=${lang}&limit=200`), // 품목에 딸린 질문
+  results: (slugs, lang) => api(`/questions/results?language=${lang}&slugs=${encodeURIComponent(slugs.join(','))}`), // 질문별 AI 답 원문
+  resultsAt: (slug, lang, week) => api(`/questions/${slug}/results?language=${lang}&week=${week}`), // 그 주에 물은 답
+};
 /** GET /runs 응답에서 측정이 끝난 마지막 주. */
 export const lastWeek = (runs = []) => runs.filter((r) => r.status === 'completed' && (r.scope ?? 'national') === 'national').map((r) => r.week_start).sort().at(-1) ?? null;

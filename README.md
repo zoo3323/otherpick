@@ -26,6 +26,53 @@
 - 일본어는 직원이 멀리서도 읽기 쉬운 BIZ UDPGothic, 영어는 도로 표지판에서 나온 Overpass로 적습니다.
 - 화면 크기 아홉 가지(360x640, 390x664, 390x844, 768x1024, 1024x768, 1366x650, 1440x790, 1440x900, 1920x1080)에서 글자가 잘리거나 겹치지 않는지 확인했습니다. 크롬에서 크기만 바꿔 잰 것이고 실제 휴대폰에서 잰 것은 아닙니다.
 
+## 쓴 GenRank.com API
+
+기본 주소는 `https://www.genrank.com/api/v2`입니다. 화면의 순위, 추천한 AI 수, AI 픽 숫자, 언어별 답은 모두 이 API의 응답으로 만듭니다. 부르는 코드는 [`web/src/lib/genrank-api.js`](web/src/lib/genrank-api.js) 한 파일에 있습니다.
+
+```js
+r = await fetch('https://www.genrank.com/api/v2' + path, { headers: { Authorization: 'Bearer ' + KEY }, signal: AbortSignal.timeout(60000) });
+
+export const genrank = {
+  runs: (lang, weeks) => api(`/runs?language=${lang}&weeks=${weeks}`), // 새 측정이 끝났는지
+  categories: (lang) => api(`/categories?language=${lang}`), // 품목별 1~3위
+  history: (key, lang, weeks) => api(`/categories/${key}/history?language=${lang}&weeks=${weeks}`), // 주마다 바뀐 순위
+  questions: (key, lang) => api(`/categories/${key}/questions?language=${lang}&limit=200`), // 품목에 딸린 질문
+  results: (slugs, lang) => api(`/questions/results?language=${lang}&slugs=${encodeURIComponent(slugs.join(','))}`), // 질문별 AI 답 원문
+  resultsAt: (slug, lang, week) => api(`/questions/${slug}/results?language=${lang}&week=${week}`), // 그 주에 물은 답
+};
+```
+
+데이터가 화면까지 오는 길:
+
+1. [`scripts/refresh.mjs`](scripts/refresh.mjs)가 `genrank.runs()`로 새 측정 주가 있는지 봅니다. 저장해 둔 주와 같으면 받지 않고, 새 주면 `genrank.categories()`로 순위를 다시 받습니다.
+2. [`scripts/collect.mjs`](scripts/collect.mjs)가 질문과 AI 답을 받아 `data/raw/`에 저장합니다. 받은 것은 다시 부르지 않습니다.
+3. [`web/scripts/build-data.mjs`](web/scripts/build-data.mjs)와 [`web/scripts/build-shelf.mjs`](web/scripts/build-shelf.mjs)가 저장한 응답으로 `web/src/data/`와 진열대 추천 목록을 만듭니다.
+4. 사이트는 이 데이터로 만든 정적 화면입니다. 사용자 브라우저는 API를 부르지 않고 키도 받지 않습니다.
+
+| 경로 | 쓰는 곳 | 코드 |
+|---|---|---|
+| `GET /runs?language=ko\|ja\|en` | 새 측정이 끝났는지 확인, 화면의 측정 주 | `scripts/refresh.mjs` |
+| `GET /categories?language=ko\|ja\|en` | 품목별 1~3위와 한국어 1위 | `scripts/refresh.mjs` |
+| `GET /categories/{key}/history?language=ko&weeks=8` | 현지어와 같은 주의 한국어 1~3위, 주마다 바뀐 한국어 1위 | `scripts/collect.mjs` |
+| `GET /categories/{key}/questions?language=ja\|en` | 품목에 딸린 질문 목록 | `scripts/collect.mjs` |
+| `GET /questions/results?language=ko\|ja\|en&slugs=...` | 질문별 AI 답, 추천한 AI, AI가 참고한 글, 같은 질문의 언어별 답 | `scripts/collect.mjs` |
+| `GET /questions/{slug}/results?language=ko&week=...` | 현지어와 같은 주에 물은 한국어 답, 가장 최근 주에 다시 물은 한국어 답 | `scripts/collect.mjs` |
+
+화면 값이 응답의 어디에서 왔는지:
+
+| 화면 | `web/src/data/` | API 응답 |
+|---|---|---|
+| 순위 | `products[].rank` | `/categories`의 `leaders` 순서 |
+| 현지어 이름 | `products[].local` | `leaders[].name` |
+| AI 6개 중 4개 추천 | `products[].ais`, `aisTotal` | `/questions/results`의 `responses[]`를 `model_id`로 겹치지 않게 센 수 |
+| AI 픽 숫자 | `web/shelf-data/`(저장소에 없음) | `/questions/results`의 `responses[].entities[]`에 나온 횟수. 품목에서 가장 많은 제품이 100 |
+| 맨 먼저 추천한 것 | `same.json`의 `cells[]` | `responses[].entities[]` 가운데 `rank`가 가장 앞선 것 |
+| AI가 참고한 글 | `products[].sources` | 답 본문과 출처 목록의 링크 |
+| 주마다 바뀐 1위 | `items[].koWeeks` | `/history`의 `points[]`에서 `rank`가 1인 것 |
+
+받은 원본 응답은 `data/raw/`에 저장해 두고 다시 씁니다. GenRank 이용 조건에 따라 원본은 저장소에 올리지 않고, 화면에 쓰는 품목의 상위 제품만 `web/src/data/`에 남깁니다.
+
 ## 진열대 재기
 
 `/shelf/`(일본)와 `/us/shelf/`(미국)에서 카메라로 진열대를 비추거나 찍어 둔 사진을 고릅니다.
@@ -84,34 +131,21 @@ cd web && npm run prep && npm run build
 
 `npm run prep`은 데이터, 글꼴, 공유 그림을 다시 만듭니다. `.github/workflows/refresh.yml`은 저장소 Secrets에 `GENRANK_API_KEY`가 있으면 화~토 새벽에 같은 일을 합니다. `CLOUDFLARE_API_TOKEN`과 `CLOUDFLARE_ACCOUNT_ID`까지 있으면 배포도 이어서 합니다.
 
-## 쓴 GenRank.com API
-
-기본 주소는 `https://www.genrank.com/api/v2`입니다. 데이터를 받을 때만 부르고, 사용자 브라우저는 API를 부르지 않습니다.
-
-| 경로 | 쓰는 곳 | 코드 |
-|---|---|---|
-| `GET /runs?language=ko\|ja\|en` | 새 측정이 끝났는지 확인, 화면의 측정 주 | `scripts/refresh.mjs` |
-| `GET /categories?language=ko\|ja\|en` | 품목별 1~3위와 한국어 1위 | `scripts/refresh.mjs` |
-| `GET /categories/{key}/history?language=ko&weeks=8` | 현지어와 같은 주의 한국어 1~3위, 주마다 바뀐 한국어 1위 | `scripts/collect.mjs` |
-| `GET /categories/{key}/questions?language=ja\|en` | 품목에 딸린 질문 목록 | `scripts/collect.mjs` |
-| `GET /questions/results?language=ko\|ja\|en&slugs=...` | 질문별 AI 답, 추천한 AI, AI가 참고한 글, 같은 질문의 언어별 답 | `scripts/collect.mjs` |
-| `GET /questions/{slug}/results?language=ko&week=...` | 현지어와 같은 주에 물은 한국어 답, 가장 최근 주에 다시 물은 한국어 답 | `scripts/collect.mjs` |
-
-화면 값이 응답의 어디에서 왔는지:
-
-| 화면 | `web/src/data/` | API 응답 |
-|---|---|---|
-| 순위 | `products[].rank` | `/categories`의 `leaders` 순서 |
-| 현지어 이름 | `products[].local` | `leaders[].name` |
-| AI 6개 중 4개 추천 | `products[].ais`, `aisTotal` | `/questions/results`의 `responses[]`를 `model_id`로 겹치지 않게 센 수 |
-| AI 픽 숫자 | `web/shelf-data/`(저장소에 없음) | `/questions/results`의 `responses[].entities[]`에 나온 횟수. 품목에서 가장 많은 제품이 100 |
-| 맨 먼저 추천한 것 | `same.json`의 `cells[]` | `responses[].entities[]` 가운데 `rank`가 가장 앞선 것 |
-| AI가 참고한 글 | `products[].sources` | 답 본문과 출처 목록의 링크 |
-| 주마다 바뀐 1위 | `items[].koWeeks` | `/history`의 `points[]`에서 `rank`가 1인 것 |
-
-받은 원본 응답은 `data/raw/`에 저장해 두고 다시 씁니다. GenRank 이용 조건에 따라 원본은 저장소에 올리지 않고, 화면에 쓰는 품목의 상위 제품만 `web/src/data/`에 남깁니다.
-
 ## 오류가 나면
+
+화면에 나오는 안내입니다. 문구는 `web/content/copy-ui.json`에 있습니다.
+
+| 언제 | 화면 문구 | 코드 |
+|---|---|---|
+| 사진을 읽는 동안 | 제품 이름 읽는 중. n칸 중 n칸, 보통 10~20초 | `web/src/scripts/scan.js` |
+| 읽은 제품이 추천 목록에 없음 | AI가 추천한 제품 없음 | `web/src/scripts/scan.js` |
+| 사진에서 이름을 하나도 못 읽음 | 제품 이름을 읽지 못함 | `web/src/scripts/scan.js` |
+| 사진 읽기 서버 오류 | 사진 읽기 오류. 잠시 뒤에 다시 시도할 수 있습니다. | `web/functions/api/shelf.js`, `scan.js` |
+| 하루 한도를 다 씀 | 오늘 읽을 수 있는 사진을 다 씀. 내일 오전 9시에 다시 열립니다. | `web/functions/api/shelf.js`, `scan.js` |
+| 인터넷이 끊김 | 인터넷 끊김. 열어 본 화면은 계속 볼 수 있습니다. | `web/src/scripts/app.js`, `web/public/sw.js` |
+| 인터넷이 느림 | 인터넷이 느려 전에 저장한 화면을 표시합니다. | `web/src/scripts/app.js`, `web/public/sw.js` |
+| GenRank.com API에서 새 순위를 못 받음 | 새 순위를 받지 못해 전에 받은 순위를 표시합니다. | `web/src/scripts/app.js`, `.github/workflows/refresh.yml` |
+| 검색 결과가 없음 | 없는 이름입니다. 선크림 같은 품목 이름이나 아래 그림으로 찾을 수 있습니다. | `web/src/scripts/home.js` |
 
 - API가 느리거나 실패하면 네 번까지 다시 부르고, 하루 한도를 다 쓰면 멈춘 자리부터 다음에 이어받습니다. 빈 순위가 오면 저장하지 않고 지금 데이터를 그대로 둡니다. 자동 갱신이 실패하면 화면 맨 위에 전에 받은 순위라고 알립니다.
 - 규칙에 맞지 않는 데이터(순위가 겹치거나 제품이 없는 품목)가 있으면 `build-data`가 멈추고 사이트를 바꾸지 않습니다.
@@ -119,7 +153,7 @@ cd web && npm run prep && npm run build
 
 ## 폴더
 
-- `scripts/` GenRank API에서 받기
+- `web/src/lib/genrank-api.js` GenRank.com API를 부르는 코드. `scripts/`가 이것으로 데이터를 받습니다
 - `web/scripts/` 화면용 데이터, 글꼴, 공유 그림 만들기
 - `web/functions/` 진열대 사진에서 이름을 읽는 서버 함수. `web/schema.sql`은 하루 사용량을 세는 표
 - `web/content/` 화면 문구, 번역, 진열대 글자, 주의할 점
@@ -134,7 +168,7 @@ cd web && npm run prep && npm run build
 - 화면 문구 다듬기: Gemini, Claude
 - 진열대에서 이름 읽기: Gemma 4 (Cloudflare Workers AI)
 - 품목 사진과 사람이 나오는 매장 장면: 이미지 생성 모델. 실제 제품이나 매장이 아닙니다.
-- 고칠 점 찾기: GPT, Claude, Gemini에게 대회 심사 기준으로 채점하게 하고 지적받은 곳을 고쳤습니다.
+- 고칠 점 찾기: GPT, Claude, Gemini. 대회 기준에 비춰 부족한 곳을 물어보고 고쳤습니다.
 
 시연 영상은 이 사이트를 누르며 녹화해 Claude로 편집했습니다. 진열대는 예시 사진이고 결과는 미리 읽어 둔 것입니다. 목소리는 Gemini TTS입니다.
 
