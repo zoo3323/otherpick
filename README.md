@@ -20,6 +20,7 @@
 
 왼쪽부터 첫 화면, 진열대를 잰 화면, 결과, 직원에게 보여주는 화면, 언어별 답입니다.
 
+- 모양은 철도 노선도와 역 안내판에서 가져왔습니다. 바탕은 흰색과 옅은 회색이고, 노란색(`#FFD21F`)은 가장 중요한 버튼 하나와 숫자가 가장 높은 제품에만 씁니다. 화면 아이콘으로 이모지를 쓰지 않습니다.
 - 매장에서 한 손으로 보도록 어느 화면도 아래로 스크롤하지 않습니다. 내용이 많으면 탭과 쪽 넘기기로 나눕니다.
 - 재는 화면에서는 주변이 흑백이 되고, 노란 이름표는 숫자가 가장 높은 제품입니다.
 - 품목 묶음 다섯 개마다 노선 색이 하나씩 있고, 품목 화면은 그 색 하나로 이어집니다.
@@ -72,6 +73,25 @@ export const genrank = {
 | 주마다 바뀐 1위 | `items[].koWeeks` | `/history`의 `points[]`에서 `rank`가 1인 것 |
 
 받은 원본 응답은 `data/raw/`에 저장해 두고 다시 씁니다. GenRank 이용 조건에 따라 원본은 저장소에 올리지 않고, 화면에 쓰는 품목의 상위 제품만 `web/src/data/`에 남깁니다.
+
+## 주소와 출처 링크
+
+883쪽을 미리 만든 HTML로 올립니다. 로그인이 없고 [`robots.txt`](https://otherpick.pages.dev/robots.txt)는 `Allow: /`이며 `noindex`를 쓴 화면이 없습니다. 쪽마다 제목이 다르고 설명과 공유 그림(`og:image`)이 있습니다.
+
+| 주소 | 제목 | 공유 그림 |
+|---|---|---|
+| [`/jp/beer/`](https://otherpick.pages.dev/jp/beer/) 품목 | 일본 맥주 추천, 일본어로 물은 결과 | `/og/jp-beer.png` |
+| [`/jp/beer/0n3p9oy/`](https://otherpick.pages.dev/jp/beer/0n3p9oy/) 제품 | 아사히 드라이 제로 일본어 이름 | `/og/p/jp-beer-0n3p9oy.png` |
+| [`/jp/q/baby-boardgames-best-toddler-boardgames-ja/`](https://otherpick.pages.dev/jp/q/baby-boardgames-best-toddler-boardgames-ja/) 질문 | 일본어로 "3~4살 아이 첫 보드게임으로 뭐가 좋아?" | `/og/q/jp-baby-boardgames-best-toddler-boardgames-ja.png` |
+
+883쪽 가운데 881쪽에 그 데이터가 나온 GenRank.com 페이지로 가는 링크가 있습니다. 나머지 두 쪽은 `/list/`(담은 것)와 `/my/`(쓰던 제품)로, 제품을 고른 뒤에 결과가 나옵니다. 맥주 화면을 예로 들면 이렇게 이어집니다.
+
+| 화면에 보이는 것 | GenRank.com 페이지 |
+|---|---|
+| 일본어로 물은 순위 | [ja-jp/c/products-food-beer](https://www.genrank.com/ja-jp/c/products-food-beer) |
+| 한국어로 물은 순위 | [ko-kr/c/products-food-beer](https://www.genrank.com/ko-kr/c/products-food-beer) |
+| 제품 | [ja-jp/e/アサヒ-ドライゼロ](https://www.genrank.com/ja-jp/e/%E3%82%A2%E3%82%B5%E3%83%92-%E3%83%89%E3%83%A9%E3%82%A4%E3%82%BC%E3%83%AD) |
+| 추천이 나온 질문 | [ja-jp/q/non-alcoholic-beers-ja](https://www.genrank.com/ja-jp/q/non-alcoholic-beers-ja) |
 
 ## 진열대 재기
 
