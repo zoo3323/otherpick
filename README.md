@@ -3,7 +3,7 @@
 진열대를 비추면 AI가 추천한 제품에 이름과 숫자가 뜹니다. 일본이나 미국 매장에서 장을 보는 한국인을 위해, 그 나라 말로 AI에게 물었을 때 추천받은 제품을 진열대에서 찾아 제품마다 이름과 AI 픽 숫자를 띄웁니다. 없으면 직원에게 보여줄 현지어 이름을 화면 가득 띄웁니다. 처음 이름은 "같은 물건 다른 추천"이었습니다.
 
 - 바로 써 보기: https://otherpick.pages.dev
-- 시연 영상(53초): https://www.youtube.com/watch?v=3SGObpmO8Uk
+- 시연 영상(47초): https://www.youtube.com/watch?v=4xGp5hkQusc
 - 일본 45개, 미국 41개 품목 (2026년 12월판)
 - 출처: [GenRank.com](https://www.genrank.com). 순위 옆마다 그 데이터가 나온 GenRank 페이지와 측정 주를 적었습니다.
 - GenRank.com 개발·영상 공모전 2027 개발 트랙 참가작, 참가번호 0403
