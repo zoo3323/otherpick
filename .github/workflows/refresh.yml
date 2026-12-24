@@ -53,5 +53,6 @@ jobs:
           git add web/public/status.json
           git diff --cached --quiet || (git commit -m '새 순위를 받지 못함' && git push)
       - if: always() && env.CLOUDFLARE_API_TOKEN != ''
-        run: npm ci && npm run build && npx -y wrangler@4 pages deploy dist --project-name otherpick --branch main
+        # 이름을 맞추는 표는 저장소에 없다. 그래서 여기서는 진열대 재기까지 갖춘 판을 만들 수 없고, 배포는 내 컴퓨터에서 한다.
+        run: test -f shelf-data/jp.json || exit 0; npm ci && npm run build && npx -y wrangler@4 pages deploy dist --project-name otherpick --branch main
         working-directory: web

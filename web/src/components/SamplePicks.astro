@@ -1,0 +1,11 @@
+---
+// 예시 진열대 사진을 고르는 작은 그림 줄. 첫 화면, 측정기, 결과 화면이 함께 쓴다. attr: 단추에 붙일 이름
+import { getImage } from 'astro:assets';
+import { samplesOf, fileOf } from '../lib/samples.js';
+import { t } from '../lib/copy.js';
+const { country, attr = 'data-sample', on = -1, class: cls = '', ...rest } = Astro.props;
+const list = await Promise.all(samplesOf(country).map(async (s) => ({ name: s.name, src: (await getImage({ src: fileOf(s.file), width: 240, height: 180, fit: 'cover', quality: 76 })).src })));
+---
+<div class:list={['picks', cls]} role="group" aria-label={t('scan.samples')} {...rest}>
+  {list.map((s, n) => <button type="button" {...{ [attr]: n }} aria-label={t('scan.pick', { name: s.name })} aria-pressed={n === on ? 'true' : 'false'} title={s.name}><img src={s.src} alt="" width="240" height="180" loading="lazy" decoding="async" /></button>)}
+</div>

@@ -1,0 +1,6 @@
+---
+// 어느 AI의 답인지 알아보게 하는 서비스 표시. 이름을 함께 적으므로 읽어 주지 않는다. 모르는 AI는 그리지 않는다.
+import { iconOf } from '../lib/ai-names.js';
+const { ai, size = 24 } = Astro.props, icon = iconOf(ai);
+---
+{icon && <img class="ai-icon" src={`/ai/${icon}.svg`} alt="" width={size} height={size} loading="lazy" decoding="async" />}

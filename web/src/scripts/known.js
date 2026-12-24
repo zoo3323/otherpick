@@ -25,6 +25,5 @@ export function knownCard(k, lead, country) {
     Object.assign(q('[data-show]').dataset, shown);
   } else for (const s of ['.known-ko', '.known-local', '[data-show]']) q(s).remove();
   Object.assign(q('a.second'), { href: lead.href, textContent: t('known.more', { item: lead.name }) });
-  q('.from').textContent = t('known.from', { week: lead.week });
   return box;
 }

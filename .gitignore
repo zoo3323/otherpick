@@ -10,8 +10,14 @@ dist/
 CONTRACT.md
 PRODUCT.md
 DESIGN.md
+PROJECT_SHELF.md
 .impeccable/
 /analysis/
 /평가/
 /이전판/
 /영상/
+# 추천 목록 전체는 싣지 않는다. npm run data 가 만든다.
+/web/shelf-data/
+/web/content/*/shelf-names.json
+/web/.wrangler/
+.dev.vars

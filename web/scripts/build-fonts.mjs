@@ -13,7 +13,7 @@ async function texts(dir) {
   }
   return out;
 }
-const all = (await texts('src')) + (await Promise.all(['items.config', 'names.ko', 'copy', 'copy-ui', ...['jp', 'us'].flatMap((c) => ['items', 'shelves', 'notes'].map((f) => `${c}/${f}`))].map((f) => readFile(join(root, `content/${f}.json`), 'utf8')))).join('');
+const all = (await texts('src')) + (await Promise.all(['items.config', 'names.ko', 'copy', 'copy-ui', ...['jp', 'us'].flatMap((c) => ['items', 'shelves', 'notes'].map((f) => `${c}/${f}`)), 'jp/shelf-names', 'us/shelf-names', 'shelf-samples'].map((f) => readFile(join(root, `content/${f}.json`), 'utf8').catch((e) => { if (f.endsWith('shelf-names')) return ''; throw e; })))).join('');
 let ascii = ''; for (let i = 32; i < 127; i++) ascii += String.fromCharCode(i);
 const chars = [...new Set(all + ascii)].filter((c) => c >= ' ');
 // 영어 이름은 Overpass 로, 일본어 이름은 BIZ UDPGothic 으로 쓴다. é, ’ 처럼 상품 이름에 나오는 글자도 넣는다.

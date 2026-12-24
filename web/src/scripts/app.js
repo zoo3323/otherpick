@@ -2,6 +2,8 @@ import { addAfter, read, has, toggle, remember, note } from './list.js';
 import { nameNodes } from './names.js';
 import { COUNTRIES } from '../lib/countries.js';
 import { t } from '../lib/copy-ui.js';
+import { openFor } from './tabs.js';
+import { reveal } from './pager.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -38,6 +40,16 @@ document.addEventListener('click', (e) => {
   const b = e.target.closest('[data-share]');
   if (b) send(b, { title: b.dataset.title, text: b.dataset.title, url: new URL(b.dataset.share, location.origin).href });
 });
+
+/* 근거를 담은 창 */
+const openNote = (box) => { if (box.open) return; box.showModal(); $('h2', box)?.focus({ preventScroll: true }); };
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-note]'); if (b) return openNote(document.getElementById(b.dataset.note));
+  const box = e.target.closest('.note-box'); if (box && (e.target === box || e.target.closest('[data-note-close]'))) box.close(); // 창 바깥을 눌러도 닫힌다
+});
+/* 주소 끝이 가리키는 것이 다른 탭이나 창, 다른 쪽에 있으면 거기를 연다 */
+const follow = () => { const el = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (!el) return; openFor(el); const box = el.closest('.note-box'); if (box) openNote(box); reveal(el); };
+addEventListener('hashchange', follow); follow();
 
 const seen = $('[data-seen]');
 if (seen) remember({ slug: seen.dataset.seen, country: seen.dataset.seenCountry });

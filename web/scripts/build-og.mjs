@@ -10,6 +10,8 @@ import { Blob as HbBlob, Buffer as HbBuffer, Face, Font, shape } from 'harfbuzzj
 import { topProduct } from '../src/lib/seo.js';
 import { COUNTRIES } from '../src/lib/countries.js';
 import { t } from '../src/lib/copy.js';
+import { mergeReads } from '../src/lib/shelf-merge.js';
+import { arrange, link } from '../src/lib/labels.js';
 import { nounOf, productId } from '../src/lib/product.js';
 
 const at = (p) => fileURLToPath(new URL(`../${p}`, import.meta.url));
@@ -138,31 +140,6 @@ async function itemCard(item, chapter, country, fonts) {
 }
 
 /** 첫 화면의 노선도를 그대로 옮긴다: 질문 하나가 세 언어에서 서로 다른 1위로 갈라진다. */
-async function homeCard(books, fonts, here = 'jp') {
-  const slug = 'toner', [jp, us] = ['jp', 'us'].map((id) => books[id].items.find((i) => i.slug === slug));
-  const chapter = books.jp.chapters.find((c) => c.items.includes(slug));
-  const koNames = JSON.parse(await readFile(at('content/names.ko.json'), 'utf8'));
-  const X = 560;
-  let body = `<path fill="${chapter.tint}" d="M${X} 0h${W - X}v${H}h-${W - X}z"/>`;
-  const title = options(fonts.black, t('site.name'), X - LEFT - 40, [108, 100, 92, 84, 76, 68], 2)[0];
-  title.lines.forEach((line, i) => { body += drawText(fonts.black, line, { x: LEFT - 5, y: 170 + i * title.size * 1.14, size: title.size, fill: INK }); });
-  const lead = options(fonts.bold, t('home.lead', { country: COUNTRIES[here].name, tongue: COUNTRIES[here].tongue }), X - LEFT - 40, [36, 33, 30], 2)[0];
-  lead.lines.forEach((line, i) => { body += drawText(fonts.bold, line, { x: LEFT, y: 170 + title.lines.length * title.size * 1.14 + i * 46, size: lead.size, fill: INK }); });
-  body += drawText(fonts.semibold, t('og.data'), { x: LEFT, y: H - 60, size: 28, fill: INK });
-  const px = X + 48, ask = t('route.ask', { item: jp.name }), rows = [
-    [t('route.in', { tongue: '한국어' }), koNames[jp.koTop] ?? jp.koTop, RAIL], [t('route.in', { tongue: '일본어' }), topProduct(jp).ko, here === 'jp' ? chapter.color : RAIL], [t('route.in', { tongue: '영어' }), topProduct(us).ko, here === 'us' ? chapter.color : RAIL],
-  ];
-  const stops = rows.map(([, , c], i) => { const x = px + 24 + (2 - i) * 17, y = 262 + i * 122; return [`<path d="M${x} 130V${y - 34}q0 34 34 34H${px + 118}" fill="none" stroke="${c}" stroke-width="13"/><circle cx="${px + 118}" cy="${y}" r="17" fill="#fff" stroke="${c}" stroke-width="10"/>`, c]; });
-  body += stops.filter(([, c]) => c === RAIL).map(([p]) => p).join('') + stops.filter(([, c]) => c !== RAIL).map(([p]) => p).join('');
-  body += `<rect x="${px}" y="68" width="${widthOf(fonts.black, ask, 40) + 56}" height="82" rx="18" fill="${INK}"/>` + drawText(fonts.black, ask, { x: px + 28, y: 123, size: 40, fill: '#FFFFFF' });
-  rows.forEach(([label, name], i) => {
-    const y = 262 + i * 122, fit = options(fonts.black, name, W - px - 160 - 30, [38, 35, 32, 29, 27, 25], 1)[0] ?? options(fonts.black, name, W - px - 190, [27, 24], 2)[0];
-    body += drawText(fonts.semibold, label, { x: px + 160, y: y - 14, size: 25, fill: INK });
-    fit.lines.forEach((line, n) => { body += drawText(fonts.black, line, { x: px + 160, y: y + 27 + n * 36, size: fit.size, fill: INK }); });
-  });
-  await savePng(sharp(svg('#FFFFFF', body)), at(`public/og/home${here === 'jp' ? '' : `-${here}`}.png`));
-}
-
 /** 제품 공유 그림. 링크만 받아도 그림을 직원에게 보여줄 수 있게 현지어 이름을 가장 크게 쓴다. */
 async function productCard(p, item, chapter, country, fonts) {
   const face = country.lang === 'ja' ? fonts.ja : fonts.en, max = W - LEFT * 2;
@@ -264,6 +241,51 @@ async function myCard(jp, fonts) {
   await savePng(sharp(svg('#FFFFFF', body)), at('public/og/my.png'));
 }
 
+/** 진열대 찍기. 매장 장면(AI로 만든 사진) 옆에 무엇을 하는지 적는다. */
+/** 측정기 화면을 그대로 옮긴 그림: 실제 진열대 사진에서 추천받은 제품마다 이름과 AI 픽 숫자가 붙는다. */
+async function scopeCard(fonts, country, title, sub, out) {
+  const samples = await readContent('shelf-samples');
+  const { s, hits } = samples[country].map((x) => ({ s: x, hits: mergeReads(x.reads, {}).hits.filter((y) => y.box && y.power) })).sort((p, q) => q.hits.length - p.hits.length)[0];
+  const file = at(`src/assets/samples/${s.file}.jpg`), { width: PW, height: PH } = await sharp(file).metadata(), LEFT_EDGE = 520;
+  // 글자 오른쪽에 제품이 가장 많이 들어오는 자리를 고른다. 가장 높은 제품은 꼭 넣는다.
+  const mid = (h) => [(h.box.x + h.box.w / 2) * PW, (h.box.y + h.box.h / 2) * PH];
+  let best = null;
+  for (const zoom of [1, 1.12, 1.25]) {
+    const k = Math.max(W / PW, H / PH) * zoom;
+    for (let left = -Math.round(300 / k / 20) * 20; left <= PW - W / k + 1; left += 20) for (let top = 0; top <= PH - H / k + 1; top += 20) {
+      const inside = hits.filter((h) => { const [x, y] = mid(h).map((v, i) => (v - [left, top][i]) * k); return x > LEFT_EDGE + 40 && x < W - 40 && y > 50 && y < H - 44; });
+      if (inside.includes(hits[0]) && (!best || inside.length > best.inside.length)) best = { inside, left: Math.round(left), top: Math.round(top), k };
+    }
+  }
+  const { inside, left, top, k } = best, gap = Math.max(0, Math.round(-left * k)), from = Math.max(0, left); // 사진이 모자란 왼쪽은 글자 자리라 어둡게 채운다
+  const photo = await sharp(await sharp(file).extract({ left: from, top, width: Math.min(PW - from, Math.round((W - gap) / k)), height: Math.min(PH - top, Math.round(H / k)) }).resize(W - gap, H).toBuffer()).extend({ left: gap, background: INK }).toBuffer();
+  const dim = await sharp(photo).grayscale().linear(0.4, 0).toColourspace('srgb').png().toBuffer(), lit = [], first = hits[0].power;
+  const spots = inside.map((h) => { const [x, y] = mid(h); return { x: (x - left) * k, y: (y - top) * k, w: h.box.w * PW * k + 12, h: h.box.h * PH * k + 12 }; });
+  const names = inside.map((h, n) => { const size = n ? 21 : 30, name = h.ko ?? h.local; return { name, size, nw: widthOf(fonts.black, name, size), num: String(h.power) }; });
+  const sizes = names.map((q, n) => (n ? { w: q.nw + widthOf(fonts.black, q.num, 27) + 34, h: 40 } : { w: Math.max(q.nw, widthOf(fonts.black, t('scope.power'), 24) + 12 + widthOf(fonts.black, q.num, 72)) + 36, h: 124 }));
+  const put = arrange(spots, sizes, { left: LEFT_EDGE, top: 14, right: W - 14, bottom: H - 14 });
+  let body = '';
+  for (const [n, q] of spots.entries()) {
+    const x = Math.round(Math.max(0, q.x - q.w / 2)), y = Math.round(Math.max(0, q.y - q.h / 2)), w = Math.round(Math.min(q.w, W - x)), h = Math.round(Math.min(q.h, H - y)), l = Math.min(20, w * 0.32), color = inside[n].power === first ? '#FFD21F' : '#FFFFFF';
+    lit.push({ input: await sharp(photo).extract({ left: x, top: y, width: w, height: h }).toBuffer(), left: x, top: y });
+    const tie = link(put[n], q), d = [[x, y, 1, 1], [x + w, y, -1, 1], [x + w, y + h, -1, -1], [x, y + h, 1, -1]].map(([a, b, i, j]) => `M${a} ${b + j * l}V${b}H${a + i * l}`).join('') + (tie ? `M${tie[0]} ${tie[1]}L${tie[2]} ${tie[3]}` : '');
+    body += `<path d="${d}" fill="none" stroke="${INK}" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${color}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>`;
+  }
+  put.forEach((p, n) => {
+    const q = names[n], yellow = inside[n].power === first;
+    body += `<rect x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" rx="${n ? 10 : 14}" fill="${yellow ? '#FFD21F' : '#FFFFFF'}" stroke="${INK}" stroke-width="4"/>`;
+    if (n) { body += drawText(fonts.black, q.name, { x: p.x + 12, y: p.y + 27, size: q.size, fill: INK }) + drawText(fonts.black, q.num, { x: p.x + p.w - 12 - widthOf(fonts.black, q.num, 27), y: p.y + 30, size: 27, fill: INK }); return; }
+    const nw = widthOf(fonts.black, q.num, 72), lw = widthOf(fonts.black, t('scope.power'), 24), x = p.x + (p.w - nw - lw - 12) / 2;
+    body += drawText(fonts.black, q.name, { x: p.x + (p.w - q.nw) / 2, y: p.y + 40, size: q.size, fill: INK }) + drawText(fonts.black, t('scope.power'), { x, y: p.y + 106, size: 24, fill: INK }) + drawText(fonts.black, q.num, { x: x + lw + 12, y: p.y + 106, size: 72, fill: INK });
+  });
+  const head = options(fonts.black, title.replace(/\u00a0/g, ' '), 470, [92, 84, 76, 68, 62, 56, 50], 2)[0], say = options(fonts.bold, sub, 440, [33, 30, 28], 4)[0];
+  let yy = 150; for (const line of head.lines) { body += drawText(fonts.black, line, { x: 56, y: yy, size: head.size, fill: '#FFFFFF' }); yy += head.size * 1.18; }
+  yy += 6; for (const line of say.lines) { body += drawText(fonts.bold, line, { x: 58, y: yy, size: say.size, fill: '#FFFFFF' }); yy += say.size * 1.42; }
+  body += drawText(fonts.bold, t('og.data'), { x: 58, y: H - 74, size: 21, fill: '#FFFFFF' }) + drawText(fonts.bold, `사진: ${s.by}, ${s.license.replace(/ \(.*/, '')}`, { x: 58, y: H - 42, size: 21, fill: '#FFFFFF' });
+  const over = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><defs><linearGradient id="g"><stop offset="0" stop-color="${INK}" stop-opacity=".96"/><stop offset=".4" stop-color="${INK}" stop-opacity=".9"/><stop offset=".52" stop-color="${INK}" stop-opacity="0"/></linearGradient></defs><rect width="${W}" height="${H}" fill="url(#g)"/>${body}</svg>`);
+  await sharp(dim).composite([...lit, { input: over, left: 0, top: 0 }]).png({ palette: true, quality: 90, effort: 9 }).toFile(at(out));
+}
+
 async function icons(source, mark) {
   // 안드로이드가 둥글게 잘라도 노선이 남도록 maskable만 그림을 줄인다.
   const masked = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="${INK}" d="M0 0h512v512H0z"/><g transform="translate(256 256) scale(.72) translate(-256 -240)">${mark}</g></svg>`;
@@ -290,12 +312,14 @@ const words = Object.fromEntries(await Promise.all(Object.keys(COUNTRIES).map(as
 await icons(favicon, mark);
 console.log('아이콘 4개를 만들었어요.');
 
-const keepProducts = new Set(), keepQuestions = new Set(), keep = new Set(['home.png', 'home-us.png', 'diff.png', 'ai.png', 'my.png', 'about.png']), books = {};
+const keepProducts = new Set(), keepQuestions = new Set(), keep = new Set(['home.png', 'home-us.png', 'diff.png', 'ai.png', 'my.png', 'about.png', 'shelf.png']), books = {};
 for (const id of Object.keys(COUNTRIES)) books[id] = JSON.parse(await readFile(at(`src/data/${id}.json`), 'utf8'));
-for (const id of Object.keys(COUNTRIES)) await homeCard(books, fonts, id);
+await scopeCard(fonts, 'jp', t('site.name'), t('home.lead'), 'public/og/home.png');
+await scopeCard(fonts, 'us', t('site.name'), t('home.lead'), 'public/og/home-us.png');
 await diffCard(books, fonts);
 await aboutCard(fonts, books.jp.chapters[0].color);
 await myCard(books.jp, fonts);
+await scopeCard(fonts, 'jp', t('scan.title'), t('og.shelf.sub'), 'public/og/shelf.png');
 await aiCard(fonts, ['#C9245F', '#007A56', '#1A5FCB']);
 for (const [id, { items, chapters }] of Object.entries(books)) {
   const chapterOf = new Map(chapters.map((c) => [c.id, c]));
@@ -312,4 +336,4 @@ for (const [id, { items, chapters }] of Object.entries(books)) {
 for (const file of await readdir(at('public/og'))) if (file.endsWith('.png') && !keep.has(file)) await rm(at(`public/og/${file}`));
 for (const file of await readdir(at('public/og/p'))) if (!keepProducts.has(file)) await rm(at(`public/og/p/${file}`));
 for (const file of await readdir(at('public/og/q'))) if (!keepQuestions.has(file)) await rm(at(`public/og/q/${file}`));
-console.log(`첫 화면 2장, 비교 3장, 설명, 품목 ${keep.size - 6}장, 제품 ${keepProducts.size}장, 질문 ${keepQuestions.size}장의 공유 그림을 만들었어요.`);
+console.log(`첫 화면 2장, 비교 3장, 설명, 진열대, 품목 ${keep.size - 7}장, 제품 ${keepProducts.size}장, 질문 ${keepQuestions.size}장의 공유 그림을 만들었어요.`);

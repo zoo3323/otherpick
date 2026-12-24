@@ -18,5 +18,7 @@ for (const file of files) {
   if (!image?.startsWith(site) || !files.includes(new URL(image).pathname.slice(1))) stop(`${file} 의 공유 그림이 없어요: ${image}`);
   pages++;
 }
+// 진열대 찾기에 쓰는 추천 목록 전체가 밖으로 나가지 않는지 본다. 서버 함수만 읽어야 한다.
+if (files.some((f) => /shelf-data/.test(f))) stop('추천 목록 전체(shelf-data)가 dist/ 에 들어 있어요.');
 if (!(await readFile(new URL('robots.txt', dist), 'utf8')).includes('Allow: /')) stop('robots.txt 가 검색을 막고 있어요.');
 console.log(`${pages}쪽 확인했어요. dist/ 를 올려도 돼요.`);

@@ -1,0 +1,19 @@
+# Cloudflare Pages 설정. 사진 읽기(functions/api/shelf.js)가 쓰는 AI 를 여기서 잇는다. 키는 필요 없다.
+name = "otherpick"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+[ai]
+binding = "AI"
+
+# 하루 사용량을 세는 작은 표. 처음 한 번: npx wrangler d1 create otherpick-used, npx wrangler d1 execute otherpick-used --remote --file schema.sql
+[[d1_databases]]
+binding = "DB"
+database_name = "otherpick-used"
+database_id = "a21948b8-e5c6-42ef-a803-7579b67f6e28"
+
+# 실시간 사진 읽기 스위치. "1" 일 때만 AI 를 부른다. 하루 무료 사용량을 넘기 전에 우리 표가 먼저 멈춘다. 끄려면 "0".
+# GATE 는 AI Gateway 이름이다. 하루 $0.08 상한을 걸고 기록을 꺼 두었다(2026-12-23). 비어 있으면 AI_ON 이 "1" 이어도 부르지 않는다.
+[vars]
+AI_ON = "1"
+GATE = "otherpick"

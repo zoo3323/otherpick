@@ -1,0 +1,33 @@
+---
+// 첫 화면의 측정기 시연. 실제 매장 사진 위에서 미리 읽어 둔 결과가 돌아간다. 아래 작은 그림으로 다른 진열대를 고른다. 움직임은 scripts/mini-scope.js.
+import { getImage } from 'astro:assets';
+import SamplePicks from './SamplePicks.astro';
+import { mergeReads } from '../lib/shelf-merge.js';
+import { fileOf, samplesOf } from '../lib/samples.js';
+import { day } from '../lib/genrank.js';
+import { t } from '../lib/copy.js';
+const { book, href } = Astro.props;
+const chapterOf = Object.fromEntries(book.items.map((i) => [i.slug, i.chapter]));
+const list = await Promise.all(samplesOf(book.id).map(async (s) => {
+  const m = mergeReads(s.reads, { chapterOf }), hits = (m.hits.length ? m.hits : m.brands).filter((h) => h.box), raw = fileOf(s.file), r = (v) => Math.round(v * 1e3) / 1e3;
+  // 숫자가 나온 GenRank.com 품목 화면
+  const srcs = [...new Set(hits.slice(0, 9).map((h) => h.item))].map((slug) => ({ name: book.bySlug[slug].name, href: book.bySlug[slug].from }));
+  return { srcs, page: s.page, credit: t('home.scope.real', { place: s.place, by: s.by, license: s.license }), src: (await getImage({ src: raw, width: Math.min(2400, raw.width), quality: 78 })).src, hits: hits.slice(0, 9).map(({ item, local, ko, power, box }) => ({ item, local, ko, power, box })), reads: s.reads.filter((x) => x.box).map((x) => ({ box: { x: r(x.box.x), y: r(x.box.y), w: r(x.box.w), h: r(x.box.h) } })) };
+}));
+// 처음에는 추천 제품이 가장 많이 잡힌 사진
+const on = list.reduce((best, s, n) => (s.hits.length > list[best].hits.length ? n : best), 0), first = list[on], top = first.hits[0];
+const at = `${((top.box.x + top.box.w / 2) * 100).toFixed(1)}% ${((top.box.y + top.box.h / 2) * 100).toFixed(1)}%`;
+---
+<div class="mini-scope" data-mini-scope>
+  <a class="stage" href={`${href}#sample-${on + 1}`} data-found="yes" data-mini-stage data-mini-go tabindex="-1" aria-hidden="true">
+    <img src={first.src} alt="" style={`object-position:${at}`} fetchpriority="high" />
+    <canvas data-base></canvas><canvas data-hud></canvas><div class="tags" data-tags></div>
+  </a>
+  <p class="credit">
+    <span>{t('from.source')} <span data-mini-srcs>{first.srcs.map((s, n) => <>{n > 0 && ', '}<a href={s.href} target="_blank" rel="noopener">{s.name}</a></>)}</span>, {t('from.week', { week: day(book.edition.week, false) })}</span>
+    <a href={first.page} rel="noopener" data-mini-credit>{first.credit}</a>
+  </p>
+</div>
+<SamplePicks country={book.id} attr="data-mini" on={on} />
+<script is:inline type="application/json" id="mini-scope" set:html={JSON.stringify({ on, list, label: t('scope.power') }).replace(/</g, '\\u003c')} />
+<script>import '../scripts/mini-scope.js';</script>

@@ -1,0 +1,8 @@
+---
+// 좁은 화면에서 한 화면을 몇 면으로 나누는 탭. 넓은 화면에서는 감추고 모두 보여준다. 움직임은 scripts/tabs.js.
+// views: [{ id, name }]
+const { views, label } = Astro.props;
+---
+<div class="views" role="tablist" aria-label={label}>
+  {views.map((v, n) => <button type="button" role="tab" id={`tab-${v.id}`} data-tab={v.id} aria-controls={v.id} aria-selected={n === 0 ? 'true' : 'false'} tabindex={n === 0 ? undefined : -1}>{v.name}</button>)}
+</div>

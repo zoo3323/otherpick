@@ -173,7 +173,7 @@ export function buildSitemap(books, site) {
   const dateOf = ({ edition }) => (/^\d{4}-\d{2}-\d{2}$/.test(edition?.week ?? '') ? edition.week : null);
   const entry = (path, date) =>
     `  <url><loc>${escapeXml(new URL(path, site).href)}</loc>${date ? `<lastmod>${date}</lastmod>` : ''}</url>`;
-  const rows = [...books.flatMap((b) => [entry(b.home, dateOf(b)), ...b.items.map((it) => entry(`/${b.id}/${it.slug}/`, dateOf(b))), ...extrasOf(b).map((path) => entry(path, dateOf(b)))]), ...(books.length > 1 ? ['/diff/', '/ai/', '/my/'].map((path) => entry(path, dateOf(books[0]))) : []), entry('/about/', null)];
+  const rows = [...books.flatMap((b) => [entry(b.home, dateOf(b)), ...b.items.map((it) => entry(`/${b.id}/${it.slug}/`, dateOf(b))), ...extrasOf(b).map((path) => entry(path, dateOf(b)))]), ...(books.length > 1 ? ['/shelf/', '/us/shelf/', '/diff/', '/ai/', '/my/'].map((path) => entry(path, dateOf(books[0]))) : []), entry('/about/', null)];
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows.join('\n')}\n</urlset>\n`;
 }
 

@@ -1,10 +1,10 @@
 ---
+// 진열대 한 칸. 제품이 단 위에 놓이고, 단 앞면에 품목 이름이 적혀 있다.
 import { Image } from 'astro:assets';
 import { imageOf } from '../lib/site.js';
 const { item, eager = false } = Astro.props;
 ---
-<a class="tile" href={item.href} data-tile={item.slug} style={`--line:${item.color};--tint:${item.tint}`}>
-  <span class="tile-img"><Image src={imageOf[item.slug]} alt="" width={360} height={360} quality={78} loading={eager ? 'eager' : 'lazy'} data-item-img={item.slug} /></span>
+<a class="tile" href={item.href} data-tile={item.slug} style={`--line:${item.color};--tint:${item.tint};--len:${[...item.name].reduce((n, c) => n + (c === '·' || c === ' ' ? 0.35 : 0.9), 0).toFixed(2)}`}>
+  <span class="tile-img"><Image src={imageOf[item.slug]} alt="" width={320} height={320} quality={80} loading={eager ? 'eager' : 'lazy'} data-item-img={item.slug} /></span>
   <span class="tile-ko">{item.name}</span>
-  <span class="tile-local" lang={item.lang}>{item.shelf.text}</span>
 </a>

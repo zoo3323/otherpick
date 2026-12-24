@@ -1,0 +1,11 @@
+---
+// 품목 하나의 1위를 세 언어로 나란히. 지금 보는 나라의 언어만 색을 채운다. 첫 화면과 품목 화면이 함께 쓴다.
+// rows: [{ id, tongue, name, local, lang, place, href, here }]
+const { rows } = Astro.props;
+---
+<ol class="three">
+  {rows.map((r) => {
+    const Tag = r.href ? 'a' : 'div';
+    return <li class={r.here ? 'here' : undefined} data-row={r.id}><Tag class="stop-in" href={r.href}><span class="three-t">{r.tongue}</span><strong data-name>{r.name || <span lang={r.lang}>{r.local}</span>}</strong><small data-place>{r.place}</small></Tag></li>;
+  })}
+</ol>

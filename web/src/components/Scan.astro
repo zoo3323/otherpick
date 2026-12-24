@@ -1,0 +1,72 @@
+---
+// 진열대 찍기. 찍기 전, 읽는 중, 결과가 한 화면에서 이어진다. 움직임은 scripts/scan.js 에 있다.
+import { Image, getImage } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import TopBar from './TopBar.astro';
+import Icon from './Icon.astro';
+import Scope from './Scope.astro';
+import { pageSeo } from '../lib/seo.js';
+import { showData } from '../lib/show.js';
+import { t } from '../lib/copy.js';
+import { fileOf, samplesOf } from '../lib/samples.js';
+import SamplePicks from './SamplePicks.astro';
+import Where from './Where.astro';
+import Views from './Views.astro';
+import { mergeReads } from '../lib/shelf-merge.js';
+import { day, genrank } from '../lib/genrank.js';
+const { book } = Astro.props;
+const path = book.id === 'jp' ? '/shelf/' : '/us/shelf/';
+const words = { country: book.name, tongue: book.tongue };
+const mine = await Promise.all(samplesOf(book.id).map(async (s) => ({ ...s, src: (await getImage({ src: fileOf(s.file), width: Math.min(1600, fileOf(s.file).width), quality: 82 })).src })));
+// 예시 사진마다 미리 읽은 결과. 첫 HTML 에도 제품과 GenRank.com 링크가 들어간다
+const chapterOf = Object.fromEntries(book.items.map((i) => [i.slug, i.chapter])), week = day(book.edition.week, false);
+const found = mine.map((s) => { const { hits, brands } = mergeReads(s.reads, { item: null, chapterOf }); return { name: s.name, brand: !hits.length, list: hits.length ? hits : brands }; });
+// 결과 화면이 쓰는 품목 정보: 이 진열대에 없는 1~3위와 한국어 1위
+const items = Object.fromEntries(book.items.map((i) => [i.slug, { name: i.name, chapter: i.chapter, color: i.color, href: i.href, from: i.from, koTop: i.koTop, noun: i.products[0].noun, top: i.products.filter((p) => p.rank).map((p) => showData(i, p)), pages: Object.fromEntries(i.products.map((p) => [p.local, p.href])) }]));
+const safe = (v) => JSON.stringify(v).replace(/</g, '\\u003c');
+---
+<Base seo={pageSeo({ title: t('scan.seo', words), description: t('scan.seo.desc', words), path, image: '/og/shelf.png' })} book={book} bodyClass="scan-page">
+  <TopBar back={book.home} label={t('bar.items', words)}><Where current={book.id} to={(b) => (b.id === 'jp' ? '/shelf/' : '/us/shelf/')} /></TopBar>
+  <main id="main" class="scan" data-scan data-state="start" data-country={book.id}>
+    <section class="scan-start" data-scan-start>
+      <div class="scan-say">
+        <h1>{t('scan.title')}</h1>
+        <p class="lead">{t('scan.tip')}</p>
+        <div class="scan-go">
+          <button type="button" class="primary" data-scope-open><Icon name="camera" />{t('scan.shoot')}</button>
+          <label class="second"><Icon name="photo" />{t('scan.album')}<input type="file" accept="image/*" data-scan-file /></label>
+        </div>
+        <p class="cam-sorry" data-cam-sorry role="alert" hidden></p>
+        <p class="scan-tip">{t('scan.privacy')} <span>{t('from.source')} <a href={genrank(book.lang, 'c', 'products')} target="_blank" rel="noopener">{t('scan.from', words)}</a>, {t('from.week', { week })}</span></p>
+      </div>
+      {mine.length > 0 && (
+        <div class="scan-samples">
+          <h2>{t('scan.samples')}</h2>
+          <ul style={`--n:${mine.length}`}>{mine.map((s, n) => <li><button type="button" data-sample={n}><Image src={fileOf(s.file)} alt="" width={1000} quality={76} loading="eager" /><b>{s.name}<small>{t(found[n].brand ? 'scan.sample.brands' : 'scan.sample.found', { n: found[n].list.length })}</small></b></button></li>)}</ul>
+        </div>
+      )}
+    </section>
+    <section class="scan-result" data-scan-result hidden>
+      <div class="scan-photo"><div class="scan-shot"><div class="scan-view" data-scan-view></div><p class="scan-credit" data-scan-credit hidden></p></div><SamplePicks country={book.id} data-scan-picks hidden /></div>
+      <div class="scan-head"><h2 data-scan-title tabindex="-1" aria-live="polite"></h2><p data-scan-sub></p><div class="scan-bar" data-scan-bar aria-hidden="true"></div></div>
+      <Views views={[{ id: 'v-hits', name: t('view.found') }, { id: 'v-rest', name: t('view.rest') }]} label={t('view.label')} />
+      <div class="view on scan-list" id="v-hits" data-panel="v-hits"><ul class="hits" data-scan-out data-pages></ul></div>
+      <div class="view scan-low" id="v-rest" data-panel="v-rest"><div class="lows" data-scan-low data-pages></div></div>
+      <div class="scan-again">
+        <button type="button" class="second dark" data-scope-open><Icon name="camera" />{t('scan.again')}</button>
+        <button type="button" class="second" data-scan-back>{t('scan.back')}</button>
+      </div>
+    </section>
+    <template id="hit-bag"><Icon name="bag" size={20} /></template>
+    <Scope country={book.id} />
+    <noscript>
+      <section class="scan-plain">
+        <p>{t('scan.noscript')}</p>
+        {found.map((f) => <><h3>{t(f.brand ? 'scan.plain.brands' : 'scan.plain', { name: f.name })}</h3><ul>{f.list.map((h) => { const i = book.bySlug[h.item]; return <li><span lang={book.lang}>{h.local}</span> {h.ko && <a href={i.products.find((p) => p.local === h.local)?.href ?? i.href}>{h.ko}</a>} {h.power && `${t('scope.power')} ${h.power},`} <a href={i.from}>{t('from.source')} {h.rank ? t('known.rank', { item: i.name, rank: h.rank }) : i.name}</a></li>; })}</ul></>)}
+        <p>{t('from.week', { week })}. {t('scan.power.note')}</p>
+      </section>
+    </noscript>
+  </main>
+  <script is:inline type="application/json" id="scan-data" set:html={safe({ items, week, tongue: book.tongue, lang: book.lang, samples: mine })} />
+  <script>import '../scripts/scan.js';</script>
+</Base>

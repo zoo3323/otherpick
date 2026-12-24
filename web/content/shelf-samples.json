@@ -1,0 +1,7902 @@
+{
+ "jp": [
+  {
+   "file": "wide",
+   "name": "술과 음료",
+   "by": "General Eccentric",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E3%81%8A%E9%85%92%E3%82%B3%E3%83%BC%E3%83%8A%E3%83%BC_(16165122637).jpg",
+   "place": "일본 매장",
+   "size": [
+    3600,
+    2400
+   ],
+   "reads": [
+    {
+     "text": "サントリー 金麦 麦 缶",
+     "box": {
+      "x": 0.0755,
+      "y": 0.1524,
+      "w": 0.0265,
+      "h": 0.0608,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "STRONG ZERO 檸檬 缶",
+     "box": {
+      "x": 0.1556,
+      "y": 0.1543,
+      "w": 0.0256,
+      "h": 0.0578,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Nouveau 葡萄 缶",
+     "box": {
+      "x": 0.0473,
+      "y": 0.2424,
+      "w": 0.0308,
+      "h": 0.095,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "STRONG ZERO 氷結 缶",
+     "box": {
+      "x": 0.155,
+      "y": 0.2436,
+      "w": 0.0268,
+      "h": 0.0939,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Asahi DRY",
+     "box": {
+      "x": 0.4364,
+      "y": 0.1623,
+      "w": 0.0294,
+      "h": 0.0532,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "SAPPORO BEER",
+     "box": {
+      "x": 0.3153,
+      "y": 0.2565,
+      "w": 0.0265,
+      "h": 0.0718,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Asahi SILVER",
+     "box": {
+      "x": 0.3669,
+      "y": 0.2565,
+      "w": 0.0265,
+      "h": 0.0707,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Asahi GOLDEN BEER",
+     "box": {
+      "x": 0.417,
+      "y": 0.2576,
+      "w": 0.0242,
+      "h": 0.0695,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "YEBISU",
+     "box": {
+      "x": 0.3079,
+      "y": 0.1573,
+      "w": 0.0274,
+      "h": 0.0627,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "beer",
+       "local": "ヱビスビール",
+       "ko": "에비스 맥주",
+       "kind": "product",
+       "n": 5,
+       "of": 24,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": null,
+       "power": 56,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "PREMIUM MALTS",
+     "box": {
+      "x": 0.411,
+      "y": 0.1623,
+      "w": 0.0254,
+      "h": 0.0532,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "beer",
+       "local": "サントリー プレミアムモルツ",
+       "ko": "산토리 프리미엄 몰츠 맥주",
+       "kind": "product",
+       "n": 4,
+       "of": 24,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 44,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "サッポロビール 本搾り 檸檬",
+     "box": {
+      "x": 0.2537,
+      "y": 0.1562,
+      "w": 0.0265,
+      "h": 0.0627,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "chuhai",
+       "local": "キリン 本搾り™チューハイ",
+       "ko": "기린 혼시보리 츄하이",
+       "kind": "line",
+       "n": 2,
+       "of": 22,
+       "ai": 1,
+       "ofAi": 6,
+       "rank": null,
+       "power": 18,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "サッポロ 生ビール クラシック",
+     "box": {
+      "x": 0.5188,
+      "y": 0.2702,
+      "w": 0.0271,
+      "h": 0.0543,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "サッポロ 生ビール",
+     "box": {
+      "x": 0.5758,
+      "y": 0.255,
+      "w": 0.0308,
+      "h": 0.0844,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "KIRIN BEER Lager Beer",
+     "box": {
+      "x": 0.7332,
+      "y": 0.2516,
+      "w": 0.0237,
+      "h": 0.087,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "YEBISU",
+     "box": {
+      "x": 0.5753,
+      "y": 0.1349,
+      "w": 0.0291,
+      "h": 0.0882,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "beer",
+       "local": "ヱビスビール",
+       "ko": "에비스 맥주",
+       "kind": "product",
+       "n": 5,
+       "of": 24,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": null,
+       "power": 56,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Asahi Super Dry",
+     "box": {
+      "x": 0.6314,
+      "y": 0.2497,
+      "w": 0.0285,
+      "h": 0.0874,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "beer",
+       "local": "アサヒ スーパードライ",
+       "ko": "아사히 슈퍼 드라이",
+       "kind": "product",
+       "n": 8,
+       "of": 24,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": 2,
+       "power": 89,
+       "page": "アサヒ-スーパードライ"
+      }
+     ]
+    },
+    {
+     "text": "KIRIN Lager Beer",
+     "box": {
+      "x": 0.7275,
+      "y": 0.1341,
+      "w": 0.0274,
+      "h": 0.0714,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "SUNTORY Aroma Black",
+     "box": {
+      "x": 0.9102,
+      "y": 0.1562,
+      "w": 0.0251,
+      "h": 0.0623,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "SUNTORY BOSS Coffee",
+     "box": {
+      "x": 0.9345,
+      "y": 0.1569,
+      "w": 0.0276,
+      "h": 0.0619,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "サントリー 新ジャンル 金麦",
+     "box": {
+      "x": 0.1035,
+      "y": 0.31,
+      "w": 0.0251,
+      "h": 0.0277,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "サントリー 新ジャンル ストロングゼロ レモン",
+     "box": {
+      "x": 0.0479,
+      "y": 0.3788,
+      "w": 0.0276,
+      "h": 0.0623,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "サントリー 新ジャンル ストロングゼロ グレープフルーツ",
+     "box": {
+      "x": 0.075,
+      "y": 0.3788,
+      "w": 0.0271,
+      "h": 0.0623,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "サントリー 新ジャンル ストロングゼロ ぶどう",
+     "box": {
+      "x": 0.102,
+      "y": 0.3788,
+      "w": 0.0265,
+      "h": 0.0623,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "サントリー 新ジャンル ストロングゼロ ドライ",
+     "box": {
+      "x": 0.1285,
+      "y": 0.3788,
+      "w": 0.0248,
+      "h": 0.0623,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "サントリー 新ジャンル ストロングゼロ ピーチ",
+     "box": {
+      "x": 0.1528,
+      "y": 0.3788,
+      "w": 0.0254,
+      "h": 0.0623,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "サントリー 新ジャンル ストロングゼロ グレープ",
+     "box": {
+      "x": 0.1776,
+      "y": 0.3788,
+      "w": 0.0251,
+      "h": 0.0623,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "サントリー 新ジャンル ストロングゼロ 氷結",
+     "box": {
+      "x": 0.2026,
+      "y": 0.3788,
+      "w": 0.0262,
+      "h": 0.0623,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "サントリー 新ジャンル ストロングゼロ 檸檬",
+     "box": {
+      "x": 0.0479,
+      "y": 0.465,
+      "w": 0.0276,
+      "h": 0.0901,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "サントリー 新ジャンル ヱビス",
+     "box": {
+      "x": 0.0487,
+      "y": 0.31,
+      "w": 0.0296,
+      "h": 0.0277,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "beer",
+       "local": "ヱビスビール",
+       "ko": "에비스 맥주",
+       "kind": "product",
+       "n": 5,
+       "of": 24,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": null,
+       "power": 56,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "サントリー 氷結 ストロング 檸檬",
+     "box": {
+      "x": 0.2383,
+      "y": 0.3799,
+      "w": 0.0157,
+      "h": 0.0559,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "サントリー 氷結 ストロング グレープフルーツ",
+     "box": {
+      "x": 0.2546,
+      "y": 0.3799,
+      "w": 0.0254,
+      "h": 0.0559,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "サントリー 氷結 ストロング さくら",
+     "box": {
+      "x": 0.2805,
+      "y": 0.3799,
+      "w": 0.0251,
+      "h": 0.0559,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Asahi Clear Asahi 糖質0",
+     "box": {
+      "x": 0.5756,
+      "y": 0.3807,
+      "w": 0.0285,
+      "h": 0.0844,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Suntory おいしいZERO",
+     "box": {
+      "x": 0.703,
+      "y": 0.3807,
+      "w": 0.0256,
+      "h": 0.0844,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Asahi Super Dry 糖質0",
+     "box": {
+      "x": 0.514,
+      "y": 0.3807,
+      "w": 0.0271,
+      "h": 0.0635,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "beer",
+       "local": "アサヒ スーパードライ",
+       "ko": "아사히 슈퍼 드라이",
+       "kind": "product",
+       "n": 8,
+       "of": 24,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": 2,
+       "power": 89,
+       "page": "アサヒ-スーパードライ"
+      }
+     ]
+    },
+    {
+     "text": "Suntory Super Dry 糖質0",
+     "box": {
+      "x": 0.7286,
+      "y": 0.3807,
+      "w": 0.0256,
+      "h": 0.0844,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "beer",
+       "local": "アサヒ スーパードライ",
+       "ko": "아사히 슈퍼 드라이",
+       "kind": "product",
+       "n": 8,
+       "of": 24,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": 2,
+       "power": 89,
+       "page": "アサヒ-スーパードライ"
+      }
+     ]
+    },
+    {
+     "text": "BLACK Coffee",
+     "box": {
+      "x": 0.8484,
+      "y": 0.3533,
+      "w": 0.0208,
+      "h": 0.0528,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Georgia Coffee",
+     "box": {
+      "x": 0.9097,
+      "y": 0.3571,
+      "w": 0.0194,
+      "h": 0.049,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "WONDY Coffee",
+     "box": {
+      "x": 0.949,
+      "y": 0.3545,
+      "w": 0.0191,
+      "h": 0.0517,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS Coffee",
+     "box": {
+      "x": 0.8769,
+      "y": 0.4381,
+      "w": 0.0248,
+      "h": 0.1011,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Pocari Sweat",
+     "box": {
+      "x": 0.9074,
+      "y": 0.5711,
+      "w": 0.0416,
+      "h": 0.095,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "ポカリスエット",
+       "ko": "포카리스웨트",
+       "kind": "product",
+       "n": 4,
+       "of": 18,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 67,
+       "page": "ポカリスエット"
+      }
+     ]
+    },
+    {
+     "text": "Coca-Cola",
+     "box": {
+      "x": 0.872,
+      "y": 0.5695,
+      "w": 0.0399,
+      "h": 0.1205,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "コカ・コーラ",
+       "ko": "코카콜라",
+       "kind": "product",
+       "n": 3,
+       "of": 16,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 33,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "SKY BLUE 1.5L",
+     "box": {
+      "x": 0.0442,
+      "y": 0.62,
+      "w": 0.0251,
+      "h": 0.0904,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "PINK 1.5L",
+     "box": {
+      "x": 0.0673,
+      "y": 0.62,
+      "w": 0.0234,
+      "h": 0.0935,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "SMIRNOFF ICE",
+     "box": {
+      "x": 0.0901,
+      "y": 0.62,
+      "w": 0.0225,
+      "h": 0.0885,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BACARDI",
+     "box": {
+      "x": 0.1815,
+      "y": 0.62,
+      "w": 0.0231,
+      "h": 0.0935,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Suntory Highball",
+     "box": {
+      "x": 0.2061,
+      "y": 0.6439,
+      "w": 0.0234,
+      "h": 0.076,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "山崎 純米吟醸",
+     "box": {
+      "x": 0.0331,
+      "y": 0.7769,
+      "w": 0.0556,
+      "h": 0.1463,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "山崎 saison noir",
+     "box": {
+      "x": 0.0715,
+      "y": 0.7712,
+      "w": 0.0362,
+      "h": 0.1702,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "山崎 saison one",
+     "box": {
+      "x": 0.11,
+      "y": 0.7693,
+      "w": 0.0291,
+      "h": 0.1588,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Fragra",
+     "box": {
+      "x": 0.1439,
+      "y": 0.7648,
+      "w": 0.0302,
+      "h": 0.1786,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "NIZON",
+     "box": {
+      "x": 0.1798,
+      "y": 0.7648,
+      "w": 0.0276,
+      "h": 0.1786,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Asahi DRY",
+     "box": {
+      "x": 0.2668,
+      "y": 0.7731,
+      "w": 0.0182,
+      "h": 0.1702,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Suntory Highball",
+     "box": {
+      "x": 0.2603,
+      "y": 0.6257,
+      "w": 0.0251,
+      "h": 0.0935,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "SHIGA Beer",
+     "box": {
+      "x": 0.4941,
+      "y": 0.6751,
+      "w": 0.0211,
+      "h": 0.0828,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "KIRIN 濃とし生",
+     "box": {
+      "x": 0.6337,
+      "y": 0.7598,
+      "w": 0.0285,
+      "h": 0.1026,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "KIRIN 麒麟 淡麗",
+     "box": {
+      "x": 0.6879,
+      "y": 0.7503,
+      "w": 0.0299,
+      "h": 0.114,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "KIRIN 淡麗",
+     "box": {
+      "x": 0.5254,
+      "y": 0.8879,
+      "w": 0.0285,
+      "h": 0.076,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "KIRIN のどごし生",
+     "box": {
+      "x": 0.6337,
+      "y": 0.8605,
+      "w": 0.0285,
+      "h": 0.1007,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "SUNTORY ALL-FREE",
+     "box": {
+      "x": 0.5844,
+      "y": 0.6325,
+      "w": 0.0285,
+      "h": 0.0684,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "beer",
+       "local": "サントリー オールフリー",
+       "ko": "산토리 올프리 무알코올 맥주",
+       "kind": "product",
+       "n": 5,
+       "of": 24,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": null,
+       "power": 56,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Rela ぶどう",
+     "box": {
+      "x": 0.7823,
+      "y": 0.6375,
+      "w": 0.0271,
+      "h": 0.0749,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Rela ライム",
+     "box": {
+      "x": 0.8099,
+      "y": 0.6337,
+      "w": 0.0271,
+      "h": 0.0806,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "サントリー 金麦",
+     "box": {
+      "x": 0.715,
+      "y": 0.7496,
+      "w": 0.0294,
+      "h": 0.1129,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "KIRIN BEER 麦芽100%",
+     "box": {
+      "x": 0.7387,
+      "y": 0.7496,
+      "w": 0.0299,
+      "h": 0.111,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Coca-Cola",
+     "box": {
+      "x": 0.8749,
+      "y": 0.628,
+      "w": 0.0399,
+      "h": 0.0874,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "コカ・コーラ",
+       "ko": "코카콜라",
+       "kind": "product",
+       "n": 3,
+       "of": 16,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 33,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "ポカリスエット",
+     "box": {
+      "x": 0.9119,
+      "y": 0.62,
+      "w": 0.0405,
+      "h": 0.0429,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "ポカリスエット",
+       "ko": "포카리스웨트",
+       "kind": "product",
+       "n": 4,
+       "of": 18,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 67,
+       "page": "ポカリスエット"
+      }
+     ]
+    },
+    {
+     "text": "Asahi Super Dry",
+     "box": {
+      "x": 0.7962,
+      "y": 0.7496,
+      "w": 0.0342,
+      "h": 0.1079,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "beer",
+       "local": "アサヒ スーパードライ",
+       "ko": "아사히 슈퍼 드라이",
+       "kind": "product",
+       "n": 8,
+       "of": 24,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": 2,
+       "power": 89,
+       "page": "アサヒ-スーパードライ"
+      }
+     ]
+    },
+    {
+     "text": "AQUARIUS",
+     "box": {
+      "x": 0.9501,
+      "y": 0.62,
+      "w": 0.0399,
+      "h": 0.041,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "アクエリアス",
+       "ko": "아쿠아리우스",
+       "kind": "product",
+       "n": 5,
+       "of": 18,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": 3,
+       "power": 83,
+       "page": "アクエリアス"
+      }
+     ]
+    },
+    {
+     "text": "KIRIN'S ICHIBAN SHIBORI KIRIN BEER",
+     "box": {
+      "x": 0.4955,
+      "y": 0.8043,
+      "w": 0.0285,
+      "h": 0.0836,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "beer",
+       "local": "キリン 一番搾り",
+       "ko": "기린 이치방 시보리",
+       "kind": "product",
+       "n": 9,
+       "of": 24,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 1,
+       "power": 100,
+       "page": "キリン-一番搾り"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "energy",
+   "name": "에너지 음료",
+   "by": "Martin Falbisoner",
+   "license": "CC BY-SA 4.0 (자름)",
+   "page": "https://commons.wikimedia.org/wiki/File:Convenience_Store_Shelf,_Tokyo_2014.jpg",
+   "size": [
+    2914,
+    1050
+   ],
+   "reads": [
+    {
+     "text": "Aspar アスパラ",
+     "box": {
+      "x": 0.0247,
+      "y": 0.057,
+      "w": 0.0619,
+      "h": 0.4706,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "ダイコク 勝栗",
+     "box": {
+      "x": 0.0874,
+      "y": 0.0399,
+      "w": 0.0589,
+      "h": 0.3223,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "TI OVITA",
+     "box": {
+      "x": 0.2013,
+      "y": 0.0656,
+      "w": 0.0513,
+      "h": 0.2966,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "チオビタドリンク",
+       "ko": "치오비타 드링크",
+       "kind": "product",
+       "n": 4,
+       "of": 18,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 67,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "TI OVITA 2000",
+     "box": {
+      "x": 0.3229,
+      "y": 0.0599,
+      "w": 0.057,
+      "h": 0.3024,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "near",
+       "item": "energy",
+       "local": "チオビタドリンク",
+       "ko": "치오비타 드링크",
+       "kind": "product",
+       "n": 4,
+       "of": 18,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 67,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "ダイコクの力 勝 MAX",
+     "box": {
+      "x": 0.5044,
+      "y": 0.1911,
+      "w": 0.0547,
+      "h": 0.2168,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "TI OVITA 2000",
+     "box": {
+      "x": 0.3209,
+      "y": 0.1911,
+      "w": 0.0646,
+      "h": 0.2111,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "near",
+       "item": "energy",
+       "local": "チオビタドリンク",
+       "ko": "치오비타 드링크",
+       "kind": "product",
+       "n": 4,
+       "of": 18,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 67,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "TIOVITA 2000",
+     "box": {
+      "x": 0.3209,
+      "y": 0.1911,
+      "w": 0.0646,
+      "h": 0.2111,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "near",
+       "item": "energy",
+       "local": "チオビタドリンク",
+       "ko": "치오비타 드링크",
+       "kind": "product",
+       "n": 4,
+       "of": 18,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 67,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "リポビタン D",
+     "box": {
+      "x": 0.616,
+      "y": 0.1911,
+      "w": 0.0608,
+      "h": 0.2111,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "リポビタンD",
+       "ko": "리포비탄 D",
+       "kind": "product",
+       "n": 5,
+       "of": 18,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": 1,
+       "power": 83,
+       "page": "リポビタンd"
+      }
+     ]
+    },
+    {
+     "text": "リポビタン ファイン fine",
+     "box": {
+      "x": 0.7394,
+      "y": 0.0479,
+      "w": 0.0585,
+      "h": 0.3543,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "指定医薬部外品 リポビタン ファイン fine",
+     "box": {
+      "x": 0.7975,
+      "y": 0.0479,
+      "w": 0.0585,
+      "h": 0.3543,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "リポビタン フィール feel",
+     "box": {
+      "x": 0.856,
+      "y": 0.0479,
+      "w": 0.057,
+      "h": 0.3497,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "エスカミン ゼリー zero",
+     "box": {
+      "x": 0.9624,
+      "y": 0.0479,
+      "w": 0.0376,
+      "h": 0.3497,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "リポビタンD スーパー 2000mg",
+     "box": {
+      "x": 0.6201,
+      "y": 0.0479,
+      "w": 0.0574,
+      "h": 0.3702,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "near",
+       "item": "energy",
+       "local": "リポビタンD",
+       "ko": "리포비탄 D",
+       "kind": "product",
+       "n": 5,
+       "of": 18,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": 1,
+       "power": 83,
+       "page": "リポビタンd"
+      }
+     ]
+    },
+    {
+     "text": "アリナミン R-Off",
+     "box": {
+      "x": 0.9103,
+      "y": 0.0884,
+      "w": 0.0528,
+      "h": 0.3092,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "near",
+       "item": "energy",
+       "local": "アリナミンナイトリカバー",
+       "ko": "아리나민 나이트 리커버 드링크",
+       "kind": "product",
+       "n": 2,
+       "of": 18,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 33,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "指定医薬部外品 リポビタンD スーパー 2000mg",
+     "box": {
+      "x": 0.6756,
+      "y": 0.0479,
+      "w": 0.0646,
+      "h": 0.3588,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "near",
+       "item": "energy",
+       "local": "リポビタンD",
+       "ko": "리포비탄 D",
+       "kind": "product",
+       "n": 5,
+       "of": 18,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": 1,
+       "power": 83,
+       "page": "リポビタンd"
+      }
+     ]
+    },
+    {
+     "text": "C100 Vitamin Lemon",
+     "box": {
+      "x": 0.0741,
+      "y": 0.6794,
+      "w": 0.0764,
+      "h": 0.2767,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "POKKA キレート",
+     "box": {
+      "x": 0.1485,
+      "y": 0.6794,
+      "w": 0.0551,
+      "h": 0.2767,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "飲むエステ プラセンタ",
+     "box": {
+      "x": 0.1987,
+      "y": 0.6794,
+      "w": 0.0448,
+      "h": 0.2767,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "アルフェミニ 鉄 Ca",
+     "box": {
+      "x": 0.2435,
+      "y": 0.6754,
+      "w": 0.0456,
+      "h": 0.2693,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "アルフェネオ Ca",
+     "box": {
+      "x": 0.2944,
+      "y": 0.6708,
+      "w": 0.046,
+      "h": 0.2738,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "CHOCO BB Fresh",
+     "box": {
+      "x": 0.3411,
+      "y": 0.6754,
+      "w": 0.0387,
+      "h": 0.2693,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Chocola BB Fresh",
+     "box": {
+      "x": 0.3418,
+      "y": 0.6663,
+      "w": 0.0494,
+      "h": 0.2738,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Chocola BB つらい疲れ",
+     "box": {
+      "x": 0.3927,
+      "y": 0.6663,
+      "w": 0.0509,
+      "h": 0.267,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Chocola BB Large",
+     "box": {
+      "x": 0.4443,
+      "y": 0.668,
+      "w": 0.0456,
+      "h": 0.2624,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Chocola BB Light",
+     "box": {
+      "x": 0.4911,
+      "y": 0.6509,
+      "w": 0.0577,
+      "h": 0.271,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Chocola BB HYPER",
+     "box": {
+      "x": 0.5488,
+      "y": 0.5967,
+      "w": 0.0463,
+      "h": 0.3178,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Chocola BB ビタミンC",
+     "box": {
+      "x": 0.5951,
+      "y": 0.6822,
+      "w": 0.0486,
+      "h": 0.2339,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Chocola BB カフェイン",
+     "box": {
+      "x": 0.6449,
+      "y": 0.6765,
+      "w": 0.0444,
+      "h": 0.2407,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Chocola BB",
+     "box": {
+      "x": 0.6414,
+      "y": 0.6828,
+      "w": 0.046,
+      "h": 0.2236,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "PAIR",
+     "box": {
+      "x": 0.6904,
+      "y": 0.6657,
+      "w": 0.0441,
+      "h": 0.2407,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "メガシャキ",
+     "box": {
+      "x": 0.9179,
+      "y": 0.6452,
+      "w": 0.0596,
+      "h": 0.2413,
+      "cut": false
+     },
+     "match": []
+    }
+   ],
+   "place": "도쿄 편의점"
+  },
+  {
+   "file": "coffee",
+   "name": "캔커피",
+   "by": "General Eccentric",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E3%83%93%E3%83%90%E3%83%AC%E3%83%83%E3%82%B8_(16325044186).jpg",
+   "place": "일본 편의점",
+   "size": [
+    2250,
+    3000
+   ],
+   "reads": [
+    {
+     "text": "GEORGIA BLACK 185G",
+     "box": {
+      "x": 0.0656,
+      "y": 0,
+      "w": 0.114,
+      "h": 0.1045,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "GEORGIA EUROPEAN プレミアム 185G",
+     "box": {
+      "x": 0.2309,
+      "y": 0,
+      "w": 0.0969,
+      "h": 0.1045,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "GEORGIA 185G",
+     "box": {
+      "x": 0.422,
+      "y": 0.0171,
+      "w": 0.0912,
+      "h": 0.0912,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS BLACK 185G",
+     "box": {
+      "x": 0,
+      "y": 0.228,
+      "w": 0.1226,
+      "h": 0.1273,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS Café au lait 185G",
+     "box": {
+      "x": 0.1197,
+      "y": 0.2299,
+      "w": 0.0713,
+      "h": 0.1254,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS ボス レインボーマン 185G",
+     "box": {
+      "x": 0.2766,
+      "y": 0.2375,
+      "w": 0.0912,
+      "h": 0.1178,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS BOSS IS THE BOSS 185G",
+     "box": {
+      "x": 0.4562,
+      "y": 0.2375,
+      "w": 0.0912,
+      "h": 0.1178,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "GEORGIA エメラルドマウンテンブレンド 185G",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 0.0941,
+      "h": 0.1045,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "coffee",
+       "local": "ジョージア エメラルドマウンテンブレンド",
+       "ko": "조지아 에메랄드 마운틴 블렌드",
+       "kind": "product",
+       "n": 2,
+       "of": 23,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 40,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "GEORGIA CAFE AU LAIT",
+     "box": {
+      "x": 0.7919,
+      "y": 0,
+      "w": 0.1026,
+      "h": 0.1387,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS 贅沢微糖",
+     "box": {
+      "x": 0.4554,
+      "y": 0.2394,
+      "w": 0.0912,
+      "h": 0.1216,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS THE ESPRESSO 微糖",
+     "box": {
+      "x": 0.6379,
+      "y": 0.2413,
+      "w": 0.0912,
+      "h": 0.1216,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS THE ESPRESSO オリジナル",
+     "box": {
+      "x": 0.8061,
+      "y": 0.2432,
+      "w": 0.0969,
+      "h": 0.1197,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "GEORGIA エメラルドマウンテンブレンド 185G",
+     "box": {
+      "x": 0.5045,
+      "y": 0,
+      "w": 0.122,
+      "h": 0.1197,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "coffee",
+       "local": "ジョージア エメラルドマウンテンブレンド",
+       "ko": "조지아 에메랄드 마운틴 블렌드",
+       "kind": "product",
+       "n": 2,
+       "of": 23,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 40,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "GEORGIA EMERALD MOUNTAIN Blend",
+     "box": {
+      "x": 0.6157,
+      "y": 0,
+      "w": 0.0895,
+      "h": 0.1387,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "coffee",
+       "local": "ジョージア エメラルドマウンテンブレンド",
+       "ko": "조지아 에메랄드 마운틴 블렌드",
+       "kind": "product",
+       "n": 2,
+       "of": 23,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 40,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "GEORGIA レモンプレッソ",
+     "box": {
+      "x": 0,
+      "y": 0.4487,
+      "w": 0.0941,
+      "h": 0.1254,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "GEORGIA カフェラテ",
+     "box": {
+      "x": 0.0867,
+      "y": 0.4517,
+      "w": 0.1044,
+      "h": 0.111,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "GEORGIA ブラック",
+     "box": {
+      "x": 0.1796,
+      "y": 0.44,
+      "w": 0.0855,
+      "h": 0.1227,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "WONDA 金の微糖",
+     "box": {
+      "x": 0.2612,
+      "y": 0.4536,
+      "w": 0.0867,
+      "h": 0.1319,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "coffee",
+       "local": "ワンダ 金の微糖",
+       "ko": "완다 금의 미당 캔커피",
+       "kind": "product",
+       "n": 2,
+       "of": 23,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 40,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "ボス 微糖",
+     "box": {
+      "x": 0.4492,
+      "y": 0.3605,
+      "w": 0.0747,
+      "h": 0.0312,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "ボス 微糖 コク",
+     "box": {
+      "x": 0.5182,
+      "y": 0.3484,
+      "w": 0.0701,
+      "h": 0.0293,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "ボス ザ・エスプレッソ オリジナル",
+     "box": {
+      "x": 0.8546,
+      "y": 0.3484,
+      "w": 0.0684,
+      "h": 0.0293,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "ボス ザ・エスプレッソ エスプレッソ",
+     "box": {
+      "x": 0.9287,
+      "y": 0.3484,
+      "w": 0.0513,
+      "h": 0.0293,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "SUNTORY BOSS GREEN 微糖",
+     "box": {
+      "x": 0.7805,
+      "y": 0.4487,
+      "w": 0.0912,
+      "h": 0.1292,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "PREMIUM BOSS",
+     "box": {
+      "x": 0.5951,
+      "y": 0.4449,
+      "w": 0.0912,
+      "h": 0.1254,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS 微糖",
+     "box": {
+      "x": 0.5125,
+      "y": 0.4582,
+      "w": 0.0912,
+      "h": 0.1197,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "GEORGIA",
+     "box": {
+      "x": 0.4611,
+      "y": 0.6254,
+      "w": 0.0912,
+      "h": 0.0646,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS Silky BLACK",
+     "box": {
+      "x": 0.0376,
+      "y": 0.6363,
+      "w": 0.1169,
+      "h": 0.1786,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "WONDA BODY ROAST 微糖",
+     "box": {
+      "x": 0.1528,
+      "y": 0.6333,
+      "w": 0.1055,
+      "h": 0.1832,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "GEORGIA European 香るブラック",
+     "box": {
+      "x": 0.361,
+      "y": 0.62,
+      "w": 0.0998,
+      "h": 0.1767,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "GEORGIA 香るブラック",
+     "box": {
+      "x": 0.451,
+      "y": 0.62,
+      "w": 0.0998,
+      "h": 0.1767,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "キリン 午後の紅茶 ストレートティー",
+     "box": {
+      "x": 0,
+      "y": 0.8396,
+      "w": 0.0929,
+      "h": 0.1604,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "キリン 午後の紅茶 Lemon Tea",
+     "box": {
+      "x": 0.1517,
+      "y": 0.8408,
+      "w": 0.0964,
+      "h": 0.1592,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "キリン 午後の紅茶 MilkTea",
+     "box": {
+      "x": 0.3279,
+      "y": 0.8377,
+      "w": 0.089,
+      "h": 0.1623,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "キリン 午後の紅茶",
+     "box": {
+      "x": 0.5046,
+      "y": 0.8377,
+      "w": 0.0656,
+      "h": 0.1623,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "GEORGIA COFFEE AROMA BLACK",
+     "box": {
+      "x": 0.4571,
+      "y": 0.6337,
+      "w": 0.0958,
+      "h": 0.1615,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "GEORGIA Silky",
+     "box": {
+      "x": 0.7537,
+      "y": 0.666,
+      "w": 0.0998,
+      "h": 0.1444,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "GEORGIA THE ESPRESSO",
+     "box": {
+      "x": 0.8483,
+      "y": 0.6667,
+      "w": 0.1044,
+      "h": 0.1455,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "KIWAMI 後 の 紅茶 MILK TEA",
+     "box": {
+      "x": 0.4298,
+      "y": 0.8419,
+      "w": 0.0701,
+      "h": 0.1581,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "KIWAMI 後 の 紅茶",
+     "box": {
+      "x": 0.5045,
+      "y": 0.8419,
+      "w": 0.0912,
+      "h": 0.1581,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "ROAST 紅茶比 Light",
+     "box": {
+      "x": 0.6037,
+      "y": 0.8408,
+      "w": 0.0952,
+      "h": 0.1592,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Welch's こだわりのピーチ",
+     "box": {
+      "x": 0.7069,
+      "y": 0.8419,
+      "w": 0.0981,
+      "h": 0.1581,
+      "cut": true
+     },
+     "match": []
+    }
+   ]
+  },
+  {
+   "file": "icecream",
+   "name": "아이스크림",
+   "by": "Kanesue",
+   "license": "퍼블릭 도메인",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%A4agen-Dazs_japan.JPG",
+   "size": [
+    1800,
+    2054
+   ],
+   "reads": [
+    {
+     "text": "Häagen-Dazs Cookies & Cream",
+     "box": {
+      "x": 0.016,
+      "y": 0.0371,
+      "w": 0.0741,
+      "h": 0.0627,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Häagen-Dazs Rum Raisin",
+     "box": {
+      "x": 0.0456,
+      "y": 0.1984,
+      "w": 0.0712,
+      "h": 0.0582,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Haagen-Dazs Crispy Sandwich Caramel",
+     "box": {
+      "x": 0.5468,
+      "y": 0.0958,
+      "w": 0.0604,
+      "h": 0.0912,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Haagen-Dazs Crispy Sandwich Vanilla",
+     "box": {
+      "x": 0.6033,
+      "y": 0.0969,
+      "w": 0.0638,
+      "h": 0.0901,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Haagen-Dazs Crispy Sandwich Strawberry",
+     "box": {
+      "x": 0.6683,
+      "y": 0.0981,
+      "w": 0.0667,
+      "h": 0.0889,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Haagen-Dazs Crispy Sandwich Chocolate",
+     "box": {
+      "x": 0.7367,
+      "y": 0.0981,
+      "w": 0.0656,
+      "h": 0.0889,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Haagen-Dazs Crispy Sandwich Raisin",
+     "box": {
+      "x": 0.8011,
+      "y": 0.0981,
+      "w": 0.0638,
+      "h": 0.0889,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Haagen-Dazs Crispy Sandwich Coffee",
+     "box": {
+      "x": 0.8592,
+      "y": 0.0981,
+      "w": 0.0524,
+      "h": 0.0889,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Haagen-Dazs Crispy Sandwich Cookies & Cream",
+     "box": {
+      "x": 0.9094,
+      "y": 0.0981,
+      "w": 0.057,
+      "h": 0.0889,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Haagen-Dazs Strawberry",
+     "box": {
+      "x": 0.6996,
+      "y": 0.3067,
+      "w": 0.0724,
+      "h": 0.0365,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Haagen-Dazs Mini Cookie",
+     "box": {
+      "x": 0.8718,
+      "y": 0.3067,
+      "w": 0.0644,
+      "h": 0.0365,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Haagen-Dazs Chocolate",
+     "box": {
+      "x": 0.5172,
+      "y": 0.4732,
+      "w": 0.0713,
+      "h": 0.0371,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Haagen-Dazs Chocolate Classic",
+     "box": {
+      "x": 0.8051,
+      "y": 0.4732,
+      "w": 0.0712,
+      "h": 0.0371,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Häagen-Dazs Strawberry",
+     "box": {
+      "x": 0.1129,
+      "y": 0.4299,
+      "w": 0.0684,
+      "h": 0.0314,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Häagen-Dazs Green Tea",
+     "box": {
+      "x": 0.0405,
+      "y": 0.5103,
+      "w": 0.0684,
+      "h": 0.0542,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Häagen-Dazs Multi Pack",
+     "box": {
+      "x": 0,
+      "y": 0.6967,
+      "w": 0.1203,
+      "h": 0.0496,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "icecream",
+       "local": "ハーゲンダッツ",
+       "ko": "하겐다즈",
+       "kind": "brand",
+       "n": 2,
+       "of": 16,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "ミニグリンティ 198",
+     "box": {
+      "x": 0.5241,
+      "y": 0.4744,
+      "w": 0.1197,
+      "h": 0.0331,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "ショコラクラシック 198",
+     "box": {
+      "x": 0.7977,
+      "y": 0.4647,
+      "w": 0.1311,
+      "h": 0.0353,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "アスキミルク 198",
+     "box": {
+      "x": 0.5241,
+      "y": 0.6271,
+      "w": 0.1197,
+      "h": 0.0314,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "アフォガード 198",
+     "box": {
+      "x": 0.866,
+      "y": 0.614,
+      "w": 0.1197,
+      "h": 0.0314,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "ミルキーキャラメル 198",
+     "box": {
+      "x": 0.5241,
+      "y": 0.7748,
+      "w": 0.1197,
+      "h": 0.0433,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "ミニミルクレープ 198",
+     "box": {
+      "x": 0.6865,
+      "y": 0.7691,
+      "w": 0.1169,
+      "h": 0.0456,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "ミニチョコレープ 198",
+     "box": {
+      "x": 0.849,
+      "y": 0.7691,
+      "w": 0.1197,
+      "h": 0.0428,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "ドルチェディアス 288",
+     "box": {
+      "x": 0.5241,
+      "y": 0.9572,
+      "w": 0.1197,
+      "h": 0.0399,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "ドルチェミルクグリーンティー 288",
+     "box": {
+      "x": 0.7407,
+      "y": 0.9458,
+      "w": 0.1311,
+      "h": 0.0456,
+      "cut": false
+     },
+     "match": []
+    }
+   ],
+   "place": "일본 슈퍼"
+  },
+  {
+   "file": "drinks",
+   "name": "편의점 음료",
+   "by": "paranoidnotandroid",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beverages_in_Japan_2009_(3271616276).jpg",
+   "place": "일본 편의점",
+   "size": [
+    2600,
+    1950
+   ],
+   "reads": [
+    {
+     "text": "machanchan",
+     "box": {
+      "x": 0.0468,
+      "y": 0,
+      "w": 0.0371,
+      "h": 0.146,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Suntory Tennensui",
+     "box": {
+      "x": 0.1009,
+      "y": 0,
+      "w": 0.0394,
+      "h": 0.1475,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Pepsi NEX Zero",
+     "box": {
+      "x": 0.0029,
+      "y": 0.1658,
+      "w": 0.0297,
+      "h": 0.1551,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Ginger Ale",
+     "box": {
+      "x": 0.1802,
+      "y": 0.1825,
+      "w": 0.0376,
+      "h": 0.1688,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Ginger Beer Zero",
+     "box": {
+      "x": 0.2407,
+      "y": 0.1871,
+      "w": 0.0445,
+      "h": 0.1612,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Fanta Lemon",
+     "box": {
+      "x": 0.2825,
+      "y": 0,
+      "w": 0.0516,
+      "h": 0.0981,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Fanta World",
+     "box": {
+      "x": 0.3176,
+      "y": 0.0308,
+      "w": 0.0356,
+      "h": 0.1167,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Fanta Melon",
+     "box": {
+      "x": 0.3481,
+      "y": 0.0281,
+      "w": 0.0371,
+      "h": 0.1232,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Emerald Mountain Blue",
+     "box": {
+      "x": 0.4288,
+      "y": 0,
+      "w": 0.0351,
+      "h": 0.0593,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Fanta Orange",
+     "box": {
+      "x": 0.4003,
+      "y": 0.1141,
+      "w": 0.0371,
+      "h": 0.0836,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Fanta Apple",
+     "box": {
+      "x": 0.433,
+      "y": 0.1141,
+      "w": 0.0422,
+      "h": 0.0943,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Fanta Green",
+     "box": {
+      "x": 0.4772,
+      "y": 0.1011,
+      "w": 0.0376,
+      "h": 0.1053,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Alpiss Soda Ginger",
+     "box": {
+      "x": 0.2434,
+      "y": 0.1874,
+      "w": 0.0485,
+      "h": 0.1635,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Fanta Soda Green Apple",
+     "box": {
+      "x": 0.3127,
+      "y": 0.2,
+      "w": 0.0411,
+      "h": 0.1749,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Fanta Soda Melon Original",
+     "box": {
+      "x": 0.3489,
+      "y": 0.2027,
+      "w": 0.0405,
+      "h": 0.1776,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS Coffee Gold",
+     "box": {
+      "x": 0.3997,
+      "y": 0.2528,
+      "w": 0.0362,
+      "h": 0.1049,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS Coffee Red",
+     "box": {
+      "x": 0.4829,
+      "y": 0.2452,
+      "w": 0.0351,
+      "h": 0.1038,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "SUNTORY BOSS Mountain Blend",
+     "box": {
+      "x": 0.6847,
+      "y": 0,
+      "w": 0.0328,
+      "h": 0.0627,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "SUNTORY BOSS Emerald Mountain Blend",
+     "box": {
+      "x": 0.7132,
+      "y": 0,
+      "w": 0.0485,
+      "h": 0.0665,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "SUNTORY BOSS Cafe au Lait",
+     "box": {
+      "x": 0.5692,
+      "y": 0,
+      "w": 0.0399,
+      "h": 0.0589,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "SUNTORY BOSS Black",
+     "box": {
+      "x": 0.6491,
+      "y": 0,
+      "w": 0.0371,
+      "h": 0.0589,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "SUNTORY BOSS Clear Rich",
+     "box": {
+      "x": 0.4766,
+      "y": 0.1027,
+      "w": 0.0385,
+      "h": 0.1046,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "SUNTORY BOSS Coffee",
+     "box": {
+      "x": 0.6234,
+      "y": 0.1084,
+      "w": 0.0399,
+      "h": 0.1141,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "SUNTORY BOSS Fire",
+     "box": {
+      "x": 0.7033,
+      "y": 0.1103,
+      "w": 0.0428,
+      "h": 0.1179,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "near",
+       "item": "coffee",
+       "local": "キリン ファイア ワンデイ ラテ微糖",
+       "ko": "기린 파이어 원데이 라떼 저당",
+       "kind": "product",
+       "n": 3,
+       "of": 23,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 60,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "UCC EMERALD MOUNTAIN BLEND BLACK",
+     "box": {
+      "x": 0.7645,
+      "y": 0,
+      "w": 0.0462,
+      "h": 0.0662,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "UCC DRINK IT BLACK",
+     "box": {
+      "x": 0.7867,
+      "y": 0.1141,
+      "w": 0.0456,
+      "h": 0.0943,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS COFFEE RAINBOW",
+     "box": {
+      "x": 0.7148,
+      "y": 0.2844,
+      "w": 0.0422,
+      "h": 0.0958,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS BLACK",
+     "box": {
+      "x": 0.797,
+      "y": 0.292,
+      "w": 0.0468,
+      "h": 0.0882,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "UCC FIRE 挽きたて微精",
+     "box": {
+      "x": 0.7148,
+      "y": 0.111,
+      "w": 0.0308,
+      "h": 0.1163,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "near",
+       "item": "coffee",
+       "local": "キリン ファイア ワンデイ ラテ微糖",
+       "ko": "기린 파이어 원데이 라떼 저당",
+       "kind": "product",
+       "n": 3,
+       "of": 23,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 60,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Vitamin Water",
+     "box": {
+      "x": 0.1141,
+      "y": 0.5399,
+      "w": 0.0442,
+      "h": 0.119,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "AQUARIUS",
+     "box": {
+      "x": 0.1771,
+      "y": 0.5563,
+      "w": 0.0468,
+      "h": 0.1338,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "アクエリアス",
+       "ko": "아쿠아리우스",
+       "kind": "product",
+       "n": 5,
+       "of": 18,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": 3,
+       "power": 83,
+       "page": "アクエリアス"
+      }
+     ]
+    },
+    {
+     "text": "お〜いお茶 緑茶",
+     "box": {
+      "x": 0.0918,
+      "y": 0.3658,
+      "w": 0.0416,
+      "h": 0.154,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "tea",
+       "local": "お〜いお茶 緑茶",
+       "ko": "이토엔 오이오차 녹차",
+       "kind": "product",
+       "n": 2,
+       "of": 23,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 25,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Suntory Melonsoda Original",
+     "box": {
+      "x": 0.3546,
+      "y": 0.3099,
+      "w": 0.0359,
+      "h": 0.0734,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Suntory Oi Ocha",
+     "box": {
+      "x": 0.2383,
+      "y": 0.3859,
+      "w": 0.0288,
+      "h": 0.1692,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Suntory Melonsoda",
+     "box": {
+      "x": 0.2483,
+      "y": 0.3099,
+      "w": 0.0428,
+      "h": 0.0449,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Suntory Coffee",
+     "box": {
+      "x": 0.4165,
+      "y": 0.3928,
+      "w": 0.0348,
+      "h": 0.0863,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS COFFEE BREAK",
+     "box": {
+      "x": 0.5664,
+      "y": 0.3099,
+      "w": 0.0428,
+      "h": 0.065,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS COFFEE CAFE AU LAIT",
+     "box": {
+      "x": 0.6713,
+      "y": 0.3099,
+      "w": 0.0422,
+      "h": 0.0874,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS COFFEE UNLIMITED",
+     "box": {
+      "x": 0.7135,
+      "y": 0.3099,
+      "w": 0.0439,
+      "h": 0.0954,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS DOUBLESHOT",
+     "box": {
+      "x": 0.4797,
+      "y": 0.4042,
+      "w": 0.0371,
+      "h": 0.0913,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS COFFEE PANTHER",
+     "box": {
+      "x": 0.6936,
+      "y": 0.4205,
+      "w": 0.0411,
+      "h": 0.1156,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Roots ROMA BLACK",
+     "box": {
+      "x": 0.4891,
+      "y": 0.5323,
+      "w": 0.0436,
+      "h": 0.1217,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Roots DELI",
+     "box": {
+      "x": 0.6593,
+      "y": 0.5673,
+      "w": 0.0485,
+      "h": 0.1228,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS COFFEE RAINBOW",
+     "box": {
+      "x": 0.7163,
+      "y": 0.3099,
+      "w": 0.0399,
+      "h": 0.0897,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS COFFEE",
+     "box": {
+      "x": 0.7533,
+      "y": 0.3099,
+      "w": 0.0428,
+      "h": 0.0954,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS BLACK",
+     "box": {
+      "x": 0.7961,
+      "y": 0.3099,
+      "w": 0.0442,
+      "h": 0.097,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BOSS BLACK BOSS",
+     "box": {
+      "x": 0.8375,
+      "y": 0.3099,
+      "w": 0.0399,
+      "h": 0.1103,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Roots Pan Pan",
+     "box": {
+      "x": 0.7334,
+      "y": 0.4221,
+      "w": 0.0399,
+      "h": 0.1198,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Roots Green Tea",
+     "box": {
+      "x": 0.8118,
+      "y": 0.4373,
+      "w": 0.0442,
+      "h": 0.0932,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Roots DELI",
+     "box": {
+      "x": 0.7148,
+      "y": 0.5779,
+      "w": 0.0442,
+      "h": 0.1122,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Roots R-",
+     "box": {
+      "x": 0.7562,
+      "y": 0.5893,
+      "w": 0.0499,
+      "h": 0.1008,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Roots",
+     "box": {
+      "x": 0.8047,
+      "y": 0.5989,
+      "w": 0.0513,
+      "h": 0.0913,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "烏茶",
+     "box": {
+      "x": 0.1075,
+      "y": 0.7145,
+      "w": 0.0533,
+      "h": 0.1783,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "緑茶",
+     "box": {
+      "x": 0.197,
+      "y": 0.7437,
+      "w": 0.055,
+      "h": 0.1931,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "AQUARIUS",
+     "box": {
+      "x": 0.1757,
+      "y": 0.6198,
+      "w": 0.0356,
+      "h": 0.0928,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "アクエリアス",
+       "ko": "아쿠아리우스",
+       "kind": "product",
+       "n": 5,
+       "of": 18,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": 3,
+       "power": 83,
+       "page": "アクエリアス"
+      }
+     ]
+    },
+    {
+     "text": "らだにうるおう アルカリ天然水",
+     "box": {
+      "x": 0.2756,
+      "y": 0.6198,
+      "w": 0.0411,
+      "h": 0.116,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "からだにうるおう アルカリ天然水",
+     "box": {
+      "x": 0.3452,
+      "y": 0.6255,
+      "w": 0.0579,
+      "h": 0.1559,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "BODY SHOT",
+     "box": {
+      "x": 0.4194,
+      "y": 0.6578,
+      "w": 0.0399,
+      "h": 0.1312,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "緑茶",
+     "box": {
+      "x": 0.2383,
+      "y": 0.7681,
+      "w": 0.0585,
+      "h": 0.1274,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BLEND COFFEE",
+     "box": {
+      "x": 0.4022,
+      "y": 0.8726,
+      "w": 0.0456,
+      "h": 0.1274,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "AQUARIUS",
+     "box": {
+      "x": 0.2383,
+      "y": 0.6198,
+      "w": 0.0413,
+      "h": 0.119,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "アクエリアス",
+       "ko": "아쿠아리우스",
+       "kind": "product",
+       "n": 5,
+       "of": 18,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": 3,
+       "power": 83,
+       "page": "アクエリアス"
+      }
+     ]
+    },
+    {
+     "text": "POCARI SWEAT",
+     "box": {
+      "x": 0.3395,
+      "y": 0.8061,
+      "w": 0.0656,
+      "h": 0.135,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "ポカリスエット",
+       "ko": "포카리스웨트",
+       "kind": "product",
+       "n": 4,
+       "of": 18,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 67,
+       "page": "ポカリスエット"
+      }
+     ]
+    },
+    {
+     "text": "UCC DRINK IT BLACK",
+     "box": {
+      "x": 0.6197,
+      "y": 0.7331,
+      "w": 0.0442,
+      "h": 0.1266,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "UCC SILKY BLACK",
+     "box": {
+      "x": 0.5752,
+      "y": 0.7247,
+      "w": 0.0433,
+      "h": 0.1205,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "UCC BLACK",
+     "box": {
+      "x": 0.5344,
+      "y": 0.7129,
+      "w": 0.0402,
+      "h": 0.1201,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "BODYSHOT",
+     "box": {
+      "x": 0.4948,
+      "y": 0.6783,
+      "w": 0.0382,
+      "h": 0.1418,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "AROMA BLACK",
+     "box": {
+      "x": 0.5319,
+      "y": 0.6198,
+      "w": 0.0428,
+      "h": 0.0441,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "DOOTS",
+     "box": {
+      "x": 0.6602,
+      "y": 0.6198,
+      "w": 0.0482,
+      "h": 0.0776,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Roots DELI Cafe",
+     "box": {
+      "x": 0.7148,
+      "y": 0.6198,
+      "w": 0.0471,
+      "h": 0.0932,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "MCC DRINK IF BACK",
+     "box": {
+      "x": 0.7148,
+      "y": 0.7502,
+      "w": 0.0356,
+      "h": 0.1369,
+      "cut": true
+     },
+     "match": []
+    }
+   ]
+  },
+  {
+   "file": "beans",
+   "name": "원두커피",
+   "by": "Sharon Hahn Darlin",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seijo_Ishii_2024_(53970398520).jpg",
+   "place": "일본 슈퍼",
+   "size": [
+    1950,
+    2600
+   ],
+   "reads": [
+    {
+     "text": "LAVAZZA QUALITÀ ORO",
+     "box": {
+      "x": 0.1522,
+      "y": 0.0889,
+      "w": 0.0764,
+      "h": 0.084,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "LAVAZZA espresso ITALIANO",
+     "box": {
+      "x": 0.2355,
+      "y": 0.0992,
+      "w": 0.0935,
+      "h": 0.0737,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "LAVAZZA CAFFÈ DECAFFEINATO",
+     "box": {
+      "x": 0.337,
+      "y": 0.0992,
+      "w": 0.0684,
+      "h": 0.0737,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "CARRARO ESPRESSO CASA",
+     "box": {
+      "x": 0.4122,
+      "y": 0.0859,
+      "w": 0.0878,
+      "h": 0.087,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "有機栽培 カフェインレスコーヒー",
+     "box": {
+      "x": 0.191,
+      "y": 0.2451,
+      "w": 0.0673,
+      "h": 0.1216,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Timor",
+     "box": {
+      "x": 0.2583,
+      "y": 0.249,
+      "w": 0.0935,
+      "h": 0.1178,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "2nd WAVE BLEND",
+     "box": {
+      "x": 0.4419,
+      "y": 0.2185,
+      "w": 0.1083,
+      "h": 0.1482,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "KEY COFFEE トラジャブレンド",
+     "box": {
+      "x": 0.0496,
+      "y": 0.0969,
+      "w": 0.0969,
+      "h": 0.076,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "coffee",
+       "local": "キーコーヒー",
+       "ko": "키커피",
+       "kind": "brand",
+       "n": 3,
+       "of": 23,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": null,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "CARRARO ESPRESSO CASA",
+     "box": {
+      "x": 0.4298,
+      "y": 0.0715,
+      "w": 0.0587,
+      "h": 0.1053,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "CARRARO PURO ARABICA",
+     "box": {
+      "x": 0.5684,
+      "y": 0.0734,
+      "w": 0.0878,
+      "h": 0.1034,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Carraro 1927 CAFFÈ DA AGRICOLTURA BIOLOGICA",
+     "box": {
+      "x": 0.6562,
+      "y": 0.0734,
+      "w": 0.0958,
+      "h": 0.1034,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "2nd WAVE BLEND",
+     "box": {
+      "x": 0.443,
+      "y": 0.2178,
+      "w": 0.114,
+      "h": 0.111,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "3rd WAVE",
+     "box": {
+      "x": 0.557,
+      "y": 0.2178,
+      "w": 0.114,
+      "h": 0.111,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "ROAST",
+     "box": {
+      "x": 0.671,
+      "y": 0.2178,
+      "w": 0.1083,
+      "h": 0.111,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "RICH BLEND All Arabica Coffee",
+     "box": {
+      "x": 0.7793,
+      "y": 0.2178,
+      "w": 0.114,
+      "h": 0.111,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "ucc GOLD SPECIAL PREMIUM",
+     "box": {
+      "x": 0.8934,
+      "y": 0.2178,
+      "w": 0.0952,
+      "h": 0.111,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "小川珈琲店 ブレンド (Blend)",
+     "box": {
+      "x": 0.752,
+      "y": 0.0696,
+      "w": 0.0958,
+      "h": 0.1072,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "coffee",
+       "local": "小川珈琲店",
+       "ko": "오가와 커피점 커피",
+       "kind": "line",
+       "n": 2,
+       "of": 23,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 40,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "小川珈琲店 フェアトレード モカブレンド (Fair Trade Mocha Blend)",
+     "box": {
+      "x": 0.8478,
+      "y": 0.0696,
+      "w": 0.0855,
+      "h": 0.1072,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "coffee",
+       "local": "小川珈琲店",
+       "ko": "오가와 커피점 커피",
+       "kind": "line",
+       "n": 2,
+       "of": 23,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 40,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "小川珈琲店 オリジナルブレンド (Original Blend)",
+     "box": {
+      "x": 0.9333,
+      "y": 0.0696,
+      "w": 0.0667,
+      "h": 0.1072,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "coffee",
+       "local": "小川珈琲店",
+       "ko": "오가와 커피점 커피",
+       "kind": "line",
+       "n": 2,
+       "of": 23,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 40,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "UCC マイルド・ドリップ・コーヒー 200g",
+     "box": {
+      "x": 0,
+      "y": 0.388,
+      "w": 0.1112,
+      "h": 0.1228,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "UCC コーヒー (ドリップバッグ) 200g",
+     "box": {
+      "x": 0.1072,
+      "y": 0.3101,
+      "w": 0.0781,
+      "h": 0.0715,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "FAIRTRADE 有機カフェインレス 200g",
+     "box": {
+      "x": 0.2634,
+      "y": 0.3101,
+      "w": 0.0787,
+      "h": 0.0715,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "ブレンド・ファースト 200g",
+     "box": {
+      "x": 0.3421,
+      "y": 0.3101,
+      "w": 0.0998,
+      "h": 0.0715,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "ブレンド・セカンド 200g",
+     "box": {
+      "x": 0.4419,
+      "y": 0.3101,
+      "w": 0.0998,
+      "h": 0.0715,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "UCC COFFEE プレミアム・マイルド 200g",
+     "box": {
+      "x": 0.114,
+      "y": 0.3899,
+      "w": 0.0713,
+      "h": 0.0969,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Mexico ORGANIC CAFFEINELESS COFFEE",
+     "box": {
+      "x": 0.3649,
+      "y": 0.3899,
+      "w": 0.077,
+      "h": 0.0969,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "UCC COFFEE ミルク・ロースト 200g",
+     "box": {
+      "x": 0.4476,
+      "y": 0.3899,
+      "w": 0.1026,
+      "h": 0.0969,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "UCC BREW COFFEE 200g",
+     "box": {
+      "x": 0,
+      "y": 0.5362,
+      "w": 0.0998,
+      "h": 0.1406,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "コロンビア グスト・ブレンド 200g",
+     "box": {
+      "x": 0.1055,
+      "y": 0.5362,
+      "w": 0.0798,
+      "h": 0.1159,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "ブラジル・イエマ 200g",
+     "box": {
+      "x": 0.2634,
+      "y": 0.5362,
+      "w": 0.0758,
+      "h": 0.1159,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "焙煎豆オリジナル ブレンドコーヒー 300g",
+     "box": {
+      "x": 0.5057,
+      "y": 0.3485,
+      "w": 0.0525,
+      "h": 0.0281,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "焙煎豆オリジナル リッチロースト 170g",
+     "box": {
+      "x": 0.752,
+      "y": 0.3485,
+      "w": 0.0525,
+      "h": 0.0281,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "MILD ROAST",
+     "box": {
+      "x": 0.4384,
+      "y": 0.4146,
+      "w": 0.0969,
+      "h": 0.0532,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "COLOMBIA サンデマルタ",
+     "box": {
+      "x": 0.5695,
+      "y": 0.4146,
+      "w": 0.0741,
+      "h": 0.0532,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "SPECIALTY COFFEE エチオピア",
+     "box": {
+      "x": 0.6608,
+      "y": 0.4146,
+      "w": 0.0741,
+      "h": 0.0532,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "REGULAR COFFEE",
+     "box": {
+      "x": 0.7463,
+      "y": 0.4298,
+      "w": 0.0912,
+      "h": 0.057,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "焙煎豆オリジナル マイルドロースト 170g",
+     "box": {
+      "x": 0.4726,
+      "y": 0.4754,
+      "w": 0.057,
+      "h": 0.0456,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "焙煎豆オリジナル コロンビア サンデマルタ 350g",
+     "box": {
+      "x": 0.5695,
+      "y": 0.4754,
+      "w": 0.0741,
+      "h": 0.0456,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "焙煎豆オリジナル エチオピア 170g",
+     "box": {
+      "x": 0.6608,
+      "y": 0.4754,
+      "w": 0.0741,
+      "h": 0.0456,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "焙煎豆オリジナル グアテマラ 170g",
+     "box": {
+      "x": 0.752,
+      "y": 0.4754,
+      "w": 0.0741,
+      "h": 0.0456,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "焙煎豆オリジナル ブラジル 170g",
+     "box": {
+      "x": 0.8375,
+      "y": 0.4754,
+      "w": 0.0684,
+      "h": 0.0456,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "コロンビア クストゥバル エチオピア モカ",
+     "box": {
+      "x": 0.0941,
+      "y": 0.6199,
+      "w": 0.0684,
+      "h": 0.0361,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "ギジャンショ AAブレンド",
+     "box": {
+      "x": 0.1739,
+      "y": 0.6199,
+      "w": 0.0684,
+      "h": 0.0361,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "ブラジル アイランド エスプレッソ",
+     "box": {
+      "x": 0.2537,
+      "y": 0.6199,
+      "w": 0.0684,
+      "h": 0.0361,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "クレマス アンティーク",
+     "box": {
+      "x": 0.3335,
+      "y": 0.6199,
+      "w": 0.0684,
+      "h": 0.0361,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "エチオピア モカ",
+     "box": {
+      "x": 0.4134,
+      "y": 0.6199,
+      "w": 0.0684,
+      "h": 0.0361,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "マンデリンブレンド",
+     "box": {
+      "x": 0.4932,
+      "y": 0.6199,
+      "w": 0.0684,
+      "h": 0.0361,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "エメラルド マンチン",
+     "box": {
+      "x": 0.4476,
+      "y": 0.6579,
+      "w": 0.114,
+      "h": 0.1254,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "城尾石ブレンド",
+     "box": {
+      "x": 0.1568,
+      "y": 0.8233,
+      "w": 0.0741,
+      "h": 0.1216,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "コロンビア スペシャルブレンド",
+     "box": {
+      "x": 0.2423,
+      "y": 0.8233,
+      "w": 0.1197,
+      "h": 0.1216,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "エスプレッソ",
+     "box": {
+      "x": 0.3678,
+      "y": 0.8233,
+      "w": 0.0969,
+      "h": 0.1216,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "リッチイースト ブレンド",
+     "box": {
+      "x": 0.4818,
+      "y": 0.8233,
+      "w": 0.0855,
+      "h": 0.1216,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "エメラルドマウンテンブレンド ALL ARABICA COFFEE",
+     "box": {
+      "x": 0.4361,
+      "y": 0.6621,
+      "w": 0.1106,
+      "h": 0.1243,
+      "cut": true
+     },
+     "match": []
+    }
+   ]
+  }
+ ],
+ "us": [
+  {
+   "file": "us-water",
+   "name": "생수와 음료",
+   "by": "Nielsoncaetanosalmeron",
+   "license": "CC BY 4.0 (자름)",
+   "page": "https://commons.wikimedia.org/wiki/File:Publix_cold_beverages_refrigerator.jpg",
+   "place": "올랜도 슈퍼",
+   "size": [
+    2910,
+    2020
+   ],
+   "reads": [
+    {
+     "text": "water zero sugar strawberry lemonade",
+     "box": {
+      "x": 0.0396,
+      "y": 0.0734,
+      "w": 0.0413,
+      "h": 0.1384,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Vitaminwater lemon lime",
+     "box": {
+      "x": 0.0786,
+      "y": 0.0749,
+      "w": 0.0399,
+      "h": 0.1369,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Starbucks",
+     "box": {
+      "x": 0.2655,
+      "y": 0.0612,
+      "w": 0.0194,
+      "h": 0.1506,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BODYARMOR LYTE PEACH",
+     "box": {
+      "x": 0.047,
+      "y": 0.2627,
+      "w": 0.0379,
+      "h": 0.1175,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BODYARMOR STRAWBERRY BANANA",
+     "box": {
+      "x": 0.0823,
+      "y": 0.2642,
+      "w": 0.0385,
+      "h": 0.116,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BIO LYTE",
+     "box": {
+      "x": 0.1202,
+      "y": 0.2555,
+      "w": 0.0367,
+      "h": 0.1247,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "POWEROADE ZERO",
+     "box": {
+      "x": 0.1544,
+      "y": 0.2555,
+      "w": 0.0439,
+      "h": 0.1247,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "bai",
+     "box": {
+      "x": 0.2407,
+      "y": 0.2597,
+      "w": 0.035,
+      "h": 0.1205,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "propel",
+     "box": {
+      "x": 0.1533,
+      "y": 0.0536,
+      "w": 0.0407,
+      "h": 0.1597,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "water",
+       "local": "Propel",
+       "ko": null,
+       "kind": "product",
+       "n": 2,
+       "of": 24,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 13,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "CANADA DRY GINGER ALE",
+     "box": {
+      "x": 0.2302,
+      "y": 0.0593,
+      "w": 0.039,
+      "h": 0.154,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Canada Dry Ginger Ale",
+       "ko": null,
+       "kind": "product",
+       "n": 3,
+       "of": 54,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 18,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Starry",
+     "box": {
+      "x": 0.2673,
+      "y": 0.0593,
+      "w": 0.0356,
+      "h": 0.1521,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Mountain Dew",
+     "box": {
+      "x": 0.3937,
+      "y": 0.0612,
+      "w": 0.0379,
+      "h": 0.1407,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "bai It's WonderWater",
+     "box": {
+      "x": 0.2388,
+      "y": 0.2589,
+      "w": 0.0356,
+      "h": 0.1213,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Vita Coco Coconut Water",
+     "box": {
+      "x": 0.3732,
+      "y": 0.2806,
+      "w": 0.0265,
+      "h": 0.0996,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Vita Coco Pressed Coconut Water",
+     "box": {
+      "x": 0.3989,
+      "y": 0.2806,
+      "w": 0.0376,
+      "h": 0.0996,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "LifewTR Organic Water",
+     "box": {
+      "x": 0.4724,
+      "y": 0.2589,
+      "w": 0.0313,
+      "h": 0.1213,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Canada Dry Ginger Ale",
+     "box": {
+      "x": 0.2385,
+      "y": 0.0582,
+      "w": 0.0293,
+      "h": 0.1532,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Canada Dry Ginger Ale",
+       "ko": null,
+       "kind": "product",
+       "n": 3,
+       "of": 54,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 18,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "lemon perfect organic orange",
+     "box": {
+      "x": 0.4766,
+      "y": 0.2525,
+      "w": 0.0268,
+      "h": 0.1277,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "lemon perfect orange sugar",
+     "box": {
+      "x": 0.5091,
+      "y": 0.2525,
+      "w": 0.0325,
+      "h": 0.1277,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Red Bull",
+     "box": {
+      "x": 0.7162,
+      "y": 0.108,
+      "w": 0.0162,
+      "h": 0.0939,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "Red Bull",
+       "ko": "레드불",
+       "kind": "line",
+       "n": 16,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 3,
+       "power": 70,
+       "page": "red-bull"
+      }
+     ]
+    },
+    {
+     "text": "CELSIUS",
+     "box": {
+      "x": 0.7276,
+      "y": 0.2448,
+      "w": 0.0299,
+      "h": 0.1099,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "Celsius Functional Essential Energy Drink",
+       "ko": "셀시어스",
+       "kind": "line",
+       "n": 23,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 1,
+       "power": 100,
+       "page": "celsius-functional-essential-energy-drink"
+      }
+     ]
+    },
+    {
+     "text": "PURE LEAF Unsweetened No Sugar",
+     "box": {
+      "x": 0.5846,
+      "y": 0.2437,
+      "w": 0.0319,
+      "h": 0.1365,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "near",
+       "item": "tea",
+       "local": "Pure Leaf Unsweetened Black Tea",
+       "ko": "퓨어 리프 무가당 홍차",
+       "kind": "product",
+       "n": 5,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 50,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "PURE LEAF Lemon",
+     "box": {
+      "x": 0.6199,
+      "y": 0.2407,
+      "w": 0.0316,
+      "h": 0.1395,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "near",
+       "item": "tea",
+       "local": "Pure Leaf Unsweetened Black Tea",
+       "ko": "퓨어 리프 무가당 홍차",
+       "kind": "product",
+       "n": 5,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 50,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Sprite",
+     "box": {
+      "x": 0.6157,
+      "y": 0.0555,
+      "w": 0.0379,
+      "h": 0.1528,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Sprite",
+       "ko": "스프라이트",
+       "kind": "product",
+       "n": 8,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 47,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Coca-Cola Cherry Coca-Cola",
+     "box": {
+      "x": 0.543,
+      "y": 0.0578,
+      "w": 0.035,
+      "h": 0.1506,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "near",
+       "item": "softdrinks",
+       "local": "Coca-Cola",
+       "ko": "코카콜라",
+       "kind": "product",
+       "n": 10,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 3,
+       "power": 59,
+       "page": "coca-cola-soft-drink"
+      }
+     ]
+    },
+    {
+     "text": "Dr Pepper",
+     "box": {
+      "x": 0.4766,
+      "y": 0.0631,
+      "w": 0.0268,
+      "h": 0.1483,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Dr. Pepper",
+       "ko": "닥터페퍼",
+       "kind": "product",
+       "n": 10,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 59,
+       "page": "dr-pepper"
+      }
+     ]
+    },
+    {
+     "text": "Red Bull Blue Edition",
+     "box": {
+      "x": 0.7311,
+      "y": 0.0931,
+      "w": 0.0313,
+      "h": 0.1065,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "Red Bull",
+       "ko": "레드불",
+       "kind": "line",
+       "n": 16,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 3,
+       "power": 70,
+       "page": "red-bull"
+      }
+     ]
+    },
+    {
+     "text": "Red Bull Pink Edition",
+     "box": {
+      "x": 0.8798,
+      "y": 0.0916,
+      "w": 0.0322,
+      "h": 0.108,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "Red Bull",
+       "ko": "레드불",
+       "kind": "line",
+       "n": 16,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 3,
+       "power": 70,
+       "page": "red-bull"
+      }
+     ]
+    },
+    {
+     "text": "Red Bull Yellow Edition",
+     "box": {
+      "x": 0.9416,
+      "y": 0.0905,
+      "w": 0.0313,
+      "h": 0.1076,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "Red Bull",
+       "ko": "레드불",
+       "kind": "line",
+       "n": 16,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 3,
+       "power": 70,
+       "page": "red-bull"
+      }
+     ]
+    },
+    {
+     "text": "Red Bull Red Edition",
+     "box": {
+      "x": 0.8476,
+      "y": 0.2437,
+      "w": 0.0308,
+      "h": 0.1103,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "Red Bull",
+       "ko": "레드불",
+       "kind": "line",
+       "n": 16,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 3,
+       "power": 70,
+       "page": "red-bull"
+      }
+     ]
+    },
+    {
+     "text": "Red Bull Silver Edition",
+     "box": {
+      "x": 0.9388,
+      "y": 0.2437,
+      "w": 0.0313,
+      "h": 0.1103,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "Red Bull",
+       "ko": "레드불",
+       "kind": "line",
+       "n": 16,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 3,
+       "power": 70,
+       "page": "red-bull"
+      }
+     ]
+    },
+    {
+     "text": "Celsius Tropical Vibe",
+     "box": {
+      "x": 0.7567,
+      "y": 0.2437,
+      "w": 0.0311,
+      "h": 0.1103,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "Celsius Functional Essential Energy Drink",
+       "ko": "셀시어스",
+       "kind": "line",
+       "n": 23,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 1,
+       "power": 100,
+       "page": "celsius-functional-essential-energy-drink"
+      }
+     ]
+    },
+    {
+     "text": "BODYARMOR orange",
+     "box": {
+      "x": 0.0473,
+      "y": 0.3099,
+      "w": 0.037,
+      "h": 0.0829,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BODYARMOR berry",
+     "box": {
+      "x": 0.082,
+      "y": 0.3099,
+      "w": 0.0328,
+      "h": 0.0829,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "BIO LYTE blue",
+     "box": {
+      "x": 0.1171,
+      "y": 0.3099,
+      "w": 0.037,
+      "h": 0.0859,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "ZERO SUGAR sports drink",
+     "box": {
+      "x": 0.1541,
+      "y": 0.3099,
+      "w": 0.0382,
+      "h": 0.0589,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "bai Wonder Water",
+     "box": {
+      "x": 0.2436,
+      "y": 0.3099,
+      "w": 0.0313,
+      "h": 0.0589,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Zero Canadian",
+     "box": {
+      "x": 0.2487,
+      "y": 0.4631,
+      "w": 0.0291,
+      "h": 0.1369,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "OLIPO orange",
+     "box": {
+      "x": 0.0584,
+      "y": 0.638,
+      "w": 0.035,
+      "h": 0.0521,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "SPARKLING ICE lemon",
+     "box": {
+      "x": 0.0507,
+      "y": 0.443,
+      "w": 0.0348,
+      "h": 0.1551,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "water",
+       "local": "Sparkling Ice",
+       "ko": null,
+       "kind": "product",
+       "n": 2,
+       "of": 24,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 13,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "SPARKLING ICE black raspberry",
+     "box": {
+      "x": 0.149,
+      "y": 0.4422,
+      "w": 0.0336,
+      "h": 0.1578,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "water",
+       "local": "Sparkling Ice",
+       "ko": null,
+       "kind": "product",
+       "n": 2,
+       "of": 24,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 13,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "SPARKLING ICE strawberry",
+     "box": {
+      "x": 0.2131,
+      "y": 0.443,
+      "w": 0.0342,
+      "h": 0.1578,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "water",
+       "local": "Sparkling Ice",
+       "ko": null,
+       "kind": "product",
+       "n": 2,
+       "of": 24,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 13,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "bai Antioxidant Cocobluishion Beverage",
+     "box": {
+      "x": 0.2428,
+      "y": 0.3099,
+      "w": 0.0328,
+      "h": 0.0627,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Vita Coco Pressed Coconut Water",
+     "box": {
+      "x": 0.371,
+      "y": 0.3099,
+      "w": 0.0271,
+      "h": 0.0855,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Vita Coco Coconut Water",
+     "box": {
+      "x": 0.4322,
+      "y": 0.3099,
+      "w": 0.0385,
+      "h": 0.0855,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Peace Tea",
+     "box": {
+      "x": 0.3752,
+      "y": 0.595,
+      "w": 0.0271,
+      "h": 0.095,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Arizona Lemon Iced Tea",
+     "box": {
+      "x": 0.4721,
+      "y": 0.3099,
+      "w": 0.0328,
+      "h": 0.0855,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "AriZona",
+       "ko": null,
+       "kind": "product",
+       "n": 3,
+       "of": 54,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 18,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Arizona Perfect Iced Tea",
+     "box": {
+      "x": 0.5049,
+      "y": 0.3099,
+      "w": 0.0185,
+      "h": 0.0855,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "AriZona",
+       "ko": null,
+       "kind": "product",
+       "n": 3,
+       "of": 54,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 18,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Arizona Green Tea Ginseng",
+     "box": {
+      "x": 0.3994,
+      "y": 0.4316,
+      "w": 0.0342,
+      "h": 0.1312,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "AriZona",
+       "ko": null,
+       "kind": "product",
+       "n": 3,
+       "of": 54,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 18,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Arizona Sweet Tea",
+     "box": {
+      "x": 0.4351,
+      "y": 0.4316,
+      "w": 0.0356,
+      "h": 0.1312,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "AriZona",
+       "ko": null,
+       "kind": "product",
+       "n": 3,
+       "of": 54,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 18,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Arizona Fine Lemon Iced Tea",
+     "box": {
+      "x": 0.4721,
+      "y": 0.4297,
+      "w": 0.0342,
+      "h": 0.1331,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "AriZona",
+       "ko": null,
+       "kind": "product",
+       "n": 3,
+       "of": 54,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 18,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Arizona Green Tea",
+     "box": {
+      "x": 0.5063,
+      "y": 0.4297,
+      "w": 0.0171,
+      "h": 0.1312,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "AriZona",
+       "ko": null,
+       "kind": "product",
+       "n": 3,
+       "of": 54,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 18,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Yerba Mate Organic",
+     "box": {
+      "x": 0.4766,
+      "y": 0.595,
+      "w": 0.0299,
+      "h": 0.095,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Yerba Mate",
+     "box": {
+      "x": 0.5094,
+      "y": 0.595,
+      "w": 0.0342,
+      "h": 0.095,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Core Power Vanilla",
+     "box": {
+      "x": 0.7231,
+      "y": 0.5589,
+      "w": 0.0342,
+      "h": 0.1312,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Arizona Watermelon Juice",
+     "box": {
+      "x": 0.4766,
+      "y": 0.4297,
+      "w": 0.0299,
+      "h": 0.1331,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "AriZona",
+       "ko": null,
+       "kind": "product",
+       "n": 3,
+       "of": 54,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 18,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Arizona Lemonade",
+     "box": {
+      "x": 0.5094,
+      "y": 0.4297,
+      "w": 0.0342,
+      "h": 0.1331,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "AriZona",
+       "ko": null,
+       "kind": "product",
+       "n": 3,
+       "of": 54,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 18,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Arizona Watermelon",
+     "box": {
+      "x": 0.545,
+      "y": 0.4297,
+      "w": 0.0356,
+      "h": 0.1331,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "AriZona",
+       "ko": null,
+       "kind": "product",
+       "n": 3,
+       "of": 54,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 18,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Arizona Mango",
+     "box": {
+      "x": 0.5806,
+      "y": 0.4335,
+      "w": 0.037,
+      "h": 0.1293,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "AriZona",
+       "ko": null,
+       "kind": "product",
+       "n": 3,
+       "of": 54,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 18,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Arizona Fruit Punch",
+     "box": {
+      "x": 0.6191,
+      "y": 0.4259,
+      "w": 0.0328,
+      "h": 0.1331,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "AriZona",
+       "ko": null,
+       "kind": "product",
+       "n": 3,
+       "of": 54,
+       "ai": 3,
+       "ofAi": 6,
+       "rank": null,
+       "power": 18,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Sparkling Ice Caffeine Zero Sugar",
+     "box": {
+      "x": 0.5835,
+      "y": 0.595,
+      "w": 0.0342,
+      "h": 0.095,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "water",
+       "local": "Sparkling Ice",
+       "ko": null,
+       "kind": "product",
+       "n": 2,
+       "of": 24,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 13,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "PURE LEAF Sweet Tea",
+     "box": {
+      "x": 0.5464,
+      "y": 0.3099,
+      "w": 0.0285,
+      "h": 0.0855,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "tea",
+       "local": "Pure Leaf Sweet Tea",
+       "ko": null,
+       "kind": "product",
+       "n": 2,
+       "of": 54,
+       "ai": 2,
+       "ofAi": 6,
+       "rank": null,
+       "power": 20,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "PURE LEAF No Sugar",
+     "box": {
+      "x": 0.5835,
+      "y": 0.3099,
+      "w": 0.0342,
+      "h": 0.0855,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "near",
+       "item": "tea",
+       "local": "Pure Leaf Unsweetened Black Tea",
+       "ko": "퓨어 리프 무가당 홍차",
+       "kind": "product",
+       "n": 5,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 50,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "PURE LEAF Lemon",
+     "box": {
+      "x": 0.6205,
+      "y": 0.3099,
+      "w": 0.0299,
+      "h": 0.0855,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "near",
+       "item": "tea",
+       "local": "Pure Leaf Unsweetened Black Tea",
+       "ko": "퓨어 리프 무가당 홍차",
+       "kind": "product",
+       "n": 5,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 50,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Core Power Vanilla Protein Shake",
+     "box": {
+      "x": 0.7251,
+      "y": 0.5589,
+      "w": 0.0342,
+      "h": 0.1293,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Red Bull Energy Drink",
+     "box": {
+      "x": 0.7282,
+      "y": 0.3099,
+      "w": 0.0282,
+      "h": 0.0475,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "Red Bull",
+       "ko": "레드불",
+       "kind": "line",
+       "n": 16,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 3,
+       "power": 70,
+       "page": "red-bull"
+      }
+     ]
+    },
+    {
+     "text": "C4 Performance Energy Drink",
+     "box": {
+      "x": 0.7564,
+      "y": 0.5779,
+      "w": 0.0342,
+      "h": 0.1103,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "C4 Performance",
+       "ko": null,
+       "kind": "product",
+       "n": 2,
+       "of": 54,
+       "ai": 1,
+       "ofAi": 6,
+       "rank": null,
+       "power": 9,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Alani Nu Orange Dreams Energy Drink",
+     "box": {
+      "x": 0.7379,
+      "y": 0.4069,
+      "w": 0.0285,
+      "h": 0.1084,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "Alani Nu",
+       "ko": "알라니 누 에너지 음료",
+       "kind": "line",
+       "n": 16,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 70,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Alani Nu Hawaiian Paradise Energy Drink",
+     "box": {
+      "x": 0.7664,
+      "y": 0.4069,
+      "w": 0.0299,
+      "h": 0.1084,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "Alani Nu",
+       "ko": "알라니 누 에너지 음료",
+       "kind": "line",
+       "n": 16,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 70,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Alani Nu Cherry Slush Energy Drink",
+     "box": {
+      "x": 0.7963,
+      "y": 0.4069,
+      "w": 0.0285,
+      "h": 0.1084,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "Alani Nu",
+       "ko": "알라니 누 에너지 음료",
+       "kind": "line",
+       "n": 16,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 70,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "OLIPO Cream Soda",
+     "box": {
+      "x": 0.0946,
+      "y": 0.6266,
+      "w": 0.0356,
+      "h": 0.0886,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "OLIPO Classic Grape",
+     "box": {
+      "x": 0.1319,
+      "y": 0.6266,
+      "w": 0.0328,
+      "h": 0.0886,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "OLIPO Lemon Lime",
+     "box": {
+      "x": 0.1655,
+      "y": 0.6266,
+      "w": 0.0328,
+      "h": 0.0886,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "OLIPO Ginger Ale",
+     "box": {
+      "x": 0.2666,
+      "y": 0.6266,
+      "w": 0.0182,
+      "h": 0.0886,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "poppi Raspberry Lemonade",
+     "box": {
+      "x": 0.0607,
+      "y": 0.7647,
+      "w": 0.0367,
+      "h": 0.0924,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Strawberry Mango",
+     "box": {
+      "x": 0.0957,
+      "y": 0.7658,
+      "w": 0.0356,
+      "h": 0.0912,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Watermelon Lime",
+     "box": {
+      "x": 0.1296,
+      "y": 0.7647,
+      "w": 0.0359,
+      "h": 0.0924,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Cherry Berry",
+     "box": {
+      "x": 0.1644,
+      "y": 0.7647,
+      "w": 0.0356,
+      "h": 0.0924,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Orange Mango",
+     "box": {
+      "x": 0.1994,
+      "y": 0.7647,
+      "w": 0.0353,
+      "h": 0.0924,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Peach Mango",
+     "box": {
+      "x": 0.2342,
+      "y": 0.7647,
+      "w": 0.0356,
+      "h": 0.0924,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Strawberry Lemonade",
+     "box": {
+      "x": 0.2686,
+      "y": 0.7647,
+      "w": 0.0162,
+      "h": 0.0924,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Peace Tea",
+     "box": {
+      "x": 0.4049,
+      "y": 0.6198,
+      "w": 0.0313,
+      "h": 0.0802,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Yerba Mate",
+     "box": {
+      "x": 0.4738,
+      "y": 0.6198,
+      "w": 0.0336,
+      "h": 0.0802,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Zephyrhills",
+     "box": {
+      "x": 0.4937,
+      "y": 0.7392,
+      "w": 0.0296,
+      "h": 0.1814,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Poppi Cola",
+     "box": {
+      "x": 0.2664,
+      "y": 0.8521,
+      "w": 0.0308,
+      "h": 0.0722,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Poppi Strawberry Lemonade",
+     "box": {
+      "x": 0.2972,
+      "y": 0.8521,
+      "w": 0.0137,
+      "h": 0.0722,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Olipop Ginger Ale",
+     "box": {
+      "x": 0.2636,
+      "y": 0.6445,
+      "w": 0.0342,
+      "h": 0.0821,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Olipop",
+       "ko": "올리팝",
+       "kind": "line",
+       "n": 17,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 1,
+       "power": 100,
+       "page": "olipop"
+      }
+     ]
+    },
+    {
+     "text": "Olipop Vintage Cola",
+     "box": {
+      "x": 0.2972,
+      "y": 0.6483,
+      "w": 0.0131,
+      "h": 0.0772,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Olipop",
+       "ko": "올리팝",
+       "kind": "line",
+       "n": 17,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 1,
+       "power": 100,
+       "page": "olipop"
+      }
+     ]
+    },
+    {
+     "text": "Olipop Strawberry Lemonade",
+     "box": {
+      "x": 0.2636,
+      "y": 0.762,
+      "w": 0.0336,
+      "h": 0.0893,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Olipop",
+       "ko": "올리팝",
+       "kind": "line",
+       "n": 17,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 1,
+       "power": 100,
+       "page": "olipop"
+      }
+     ]
+    },
+    {
+     "text": "Olipop Raspberry Rose",
+     "box": {
+      "x": 0.2966,
+      "y": 0.762,
+      "w": 0.0142,
+      "h": 0.0882,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Olipop",
+       "ko": "올리팝",
+       "kind": "line",
+       "n": 17,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 1,
+       "power": 100,
+       "page": "olipop"
+      }
+     ]
+    },
+    {
+     "text": "Evian",
+     "box": {
+      "x": 0.3804,
+      "y": 0.7533,
+      "w": 0.0359,
+      "h": 0.1684,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "water",
+       "local": "Evian",
+       "ko": "에비앙",
+       "kind": "line",
+       "n": 9,
+       "of": 24,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": null,
+       "power": 60,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "LEMON MATE ORGANIC",
+     "box": {
+      "x": 0.4766,
+      "y": 0.6198,
+      "w": 0.0271,
+      "h": 0.0764,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "ICE CAFFEINE ZERO SUGAR",
+     "box": {
+      "x": 0.5835,
+      "y": 0.6198,
+      "w": 0.0285,
+      "h": 0.0764,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Zephyrhills water",
+     "box": {
+      "x": 0.4923,
+      "y": 0.7434,
+      "w": 0.0399,
+      "h": 0.1768,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "CORE POWER VANILLA 26g PROTEIN",
+     "box": {
+      "x": 0.7273,
+      "y": 0.6198,
+      "w": 0.0256,
+      "h": 0.0722,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Starbucks Frappuccino",
+     "box": {
+      "x": 0.7216,
+      "y": 0.7852,
+      "w": 0.0313,
+      "h": 0.1293,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "smartwater",
+     "box": {
+      "x": 0.5322,
+      "y": 0.7339,
+      "w": 0.0356,
+      "h": 0.1863,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "water",
+       "local": "Smartwater",
+       "ko": "스마트워터",
+       "kind": "line",
+       "n": 6,
+       "of": 24,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 40,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Smartwater",
+     "box": {
+      "x": 0.6091,
+      "y": 0.7339,
+      "w": 0.0385,
+      "h": 0.1863,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "water",
+       "local": "Smartwater",
+       "ko": "스마트워터",
+       "kind": "line",
+       "n": 6,
+       "of": 24,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 40,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "essentia water",
+     "box": {
+      "x": 0.5721,
+      "y": 0.7472,
+      "w": 0.0356,
+      "h": 0.173,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "water",
+       "local": "Essentia Water",
+       "ko": "에센시아 워터",
+       "kind": "line",
+       "n": 10,
+       "of": 24,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 2,
+       "power": 67,
+       "page": "essentia-water"
+      }
+     ]
+    },
+    {
+     "text": "CORE POWER VANILLA 26g",
+     "box": {
+      "x": 0.7225,
+      "y": 0.6198,
+      "w": 0.0333,
+      "h": 0.0688,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "MONSTER JAVA",
+     "box": {
+      "x": 0.9245,
+      "y": 0.6198,
+      "w": 0.0333,
+      "h": 0.0688,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Starbucks Frappuccino",
+     "box": {
+      "x": 0.722,
+      "y": 0.7852,
+      "w": 0.0333,
+      "h": 0.13,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Starbucks Double Shot Espresso Energy",
+     "box": {
+      "x": 0.822,
+      "y": 0.8065,
+      "w": 0.033,
+      "h": 0.1087,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "DUNKIN ICED COFFEE original",
+     "box": {
+      "x": 0.8858,
+      "y": 0.7928,
+      "w": 0.0333,
+      "h": 0.1224,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "DUNKIN ICED COFFEE mocha",
+     "box": {
+      "x": 0.9191,
+      "y": 0.7913,
+      "w": 0.0316,
+      "h": 0.1217,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "C4 PERFORMANCE ENERGY",
+     "box": {
+      "x": 0.7559,
+      "y": 0.6198,
+      "w": 0.035,
+      "h": 0.0688,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "energy",
+       "local": "C4 Performance",
+       "ko": null,
+       "kind": "product",
+       "n": 2,
+       "of": 54,
+       "ai": 1,
+       "ofAi": 6,
+       "rank": null,
+       "power": 9,
+       "page": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "us-icecream",
+   "name": "아이스크림",
+   "by": "Nielsoncaetanosalmeron",
+   "license": "CC BY 4.0 (자름)",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_%26_Jerry%27s_ice_cream_at_a_supermarket.jpg",
+   "size": [
+    2600,
+    1358
+   ],
+   "reads": [
+    {
+     "text": "Ben & Jerry's vanilla & fudge brownie for sharing",
+     "box": {
+      "x": 0.0156,
+      "y": 0.2137,
+      "w": 0.1683,
+      "h": 0.2508,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "icecream",
+       "local": "Ben & Jerry’s",
+       "ko": "벤앤제리스",
+       "kind": "line",
+       "n": 9,
+       "of": 48,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 64,
+       "page": "ben-jerry-s"
+      }
+     ]
+    },
+    {
+     "text": "Ben & Jerry's vanilla ice cream with fudge brownies",
+     "box": {
+      "x": 0.326,
+      "y": 0.2878,
+      "w": 0.054,
+      "h": 0.1881,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "icecream",
+       "local": "Ben & Jerry’s",
+       "ko": "벤앤제리스",
+       "kind": "line",
+       "n": 9,
+       "of": 48,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 64,
+       "page": "ben-jerry-s"
+      }
+     ]
+    },
+    {
+     "text": "Ben & Jerry's Scoop a Palooza Vanilla & Fudge Brownie",
+     "box": {
+      "x": 0.3244,
+      "y": 0.2781,
+      "w": 0.1596,
+      "h": 0.2086,
+      "cut": false,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "icecream",
+       "local": "Ben & Jerry’s",
+       "ko": "벤앤제리스",
+       "kind": "line",
+       "n": 9,
+       "of": 48,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 64,
+       "page": "ben-jerry-s"
+      }
+     ]
+    },
+    {
+     "text": "BEN & JERRY'S Scoop a Palooza Vanilla & Fudge Brownie",
+     "box": {
+      "x": 0.6493,
+      "y": 0.2855,
+      "w": 0.1744,
+      "h": 0.228,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "icecream",
+       "local": "Ben & Jerry’s",
+       "ko": "벤앤제리스",
+       "kind": "line",
+       "n": 9,
+       "of": 48,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 64,
+       "page": "ben-jerry-s"
+      }
+     ]
+    },
+    {
+     "text": "BEN & JERRY'S Scoop a Palooza Strawberries & Cream",
+     "box": {
+      "x": 0.8191,
+      "y": 0.3123,
+      "w": 0.1809,
+      "h": 0.2576,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "icecream",
+       "local": "Ben & Jerry’s",
+       "ko": "벤앤제리스",
+       "kind": "line",
+       "n": 9,
+       "of": 48,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 64,
+       "page": "ben-jerry-s"
+      }
+     ]
+    },
+    {
+     "text": "BEN & JERRY'S Scoopia palooza Vanilla & Fudge Brownie",
+     "box": {
+      "x": 0.098,
+      "y": 0.43,
+      "w": 0.1915,
+      "h": 0.3294,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "icecream",
+       "local": "Ben & Jerry’s",
+       "ko": "벤앤제리스",
+       "kind": "line",
+       "n": 9,
+       "of": 48,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 64,
+       "page": "ben-jerry-s"
+      }
+     ]
+    },
+    {
+     "text": "BEN & JERRY'S scoop-a-palooza Vanilla & Fudge Brownie",
+     "box": {
+      "x": 0.31,
+      "y": 0.4557,
+      "w": 0.1539,
+      "h": 0.3306,
+      "cut": true,
+      "sure": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "icecream",
+       "local": "Ben & Jerry’s",
+       "ko": "벤앤제리스",
+       "kind": "line",
+       "n": 9,
+       "of": 48,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 64,
+       "page": "ben-jerry-s"
+      }
+     ]
+    },
+    {
+     "text": "Ben & Jerry's Vanilla & Fudge Brownie",
+     "box": {
+      "x": 0.6523,
+      "y": 0.4984,
+      "w": 0.1972,
+      "h": 0.3465,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "icecream",
+       "local": "Ben & Jerry’s",
+       "ko": "벤앤제리스",
+       "kind": "line",
+       "n": 9,
+       "of": 48,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 64,
+       "page": "ben-jerry-s"
+      }
+     ]
+    },
+    {
+     "text": "Ben & Jerry's Strawberries & Cream",
+     "box": {
+      "x": 0.8214,
+      "y": 0.5292,
+      "w": 0.1786,
+      "h": 0.3534,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "icecream",
+       "local": "Ben & Jerry’s",
+       "ko": "벤앤제리스",
+       "kind": "line",
+       "n": 9,
+       "of": 48,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 64,
+       "page": "ben-jerry-s"
+      }
+     ]
+    }
+   ],
+   "place": "올랜도 슈퍼"
+  },
+  {
+   "file": "us-soda",
+   "name": "탄산음료",
+   "by": "Nielsoncaetanosalmeron",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Soft_drinks_at_a_supermarket.jpg",
+   "place": "올랜도 슈퍼",
+   "size": [
+    2600,
+    1733
+   ],
+   "reads": [
+    {
+     "text": "Poppi Soda Lime Lemon",
+     "box": {
+      "x": 0,
+      "y": 0.0958,
+      "w": 0.0828,
+      "h": 0.1881,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Poppi Soda Orange",
+     "box": {
+      "x": 0.0585,
+      "y": 0.0975,
+      "w": 0.092,
+      "h": 0.1909,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Poppi Soda Orange Cream",
+     "box": {
+      "x": 0.1269,
+      "y": 0.0935,
+      "w": 0.0802,
+      "h": 0.1961,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Poppi Soda Raspberry Rose",
+     "box": {
+      "x": 0.1866,
+      "y": 0.0958,
+      "w": 0.0798,
+      "h": 0.1853,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Poppi Soda Root Beer",
+     "box": {
+      "x": 0.2527,
+      "y": 0.0997,
+      "w": 0.0771,
+      "h": 0.1824,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Poppi Soda Strawberry Lemon",
+     "box": {
+      "x": 0.3181,
+      "y": 0.0997,
+      "w": 0.0619,
+      "h": 0.1824,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "OLIPOP Cherry Cola",
+     "box": {
+      "x": 0.5118,
+      "y": 0.0946,
+      "w": 0.0646,
+      "h": 0.171,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Olipop",
+       "ko": "올리팝",
+       "kind": "line",
+       "n": 17,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 1,
+       "power": 100,
+       "page": "olipop"
+      }
+     ]
+    },
+    {
+     "text": "OLIPOP Cream Soda",
+     "box": {
+      "x": 0.5764,
+      "y": 0.0889,
+      "w": 0.0673,
+      "h": 0.175,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Olipop",
+       "ko": "올리팝",
+       "kind": "line",
+       "n": 17,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 1,
+       "power": 100,
+       "page": "olipop"
+      }
+     ]
+    },
+    {
+     "text": "OLIPOP Ginger Ale",
+     "box": {
+      "x": 0.641,
+      "y": 0.0832,
+      "w": 0.049,
+      "h": 0.1807,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Olipop",
+       "ko": "올리팝",
+       "kind": "line",
+       "n": 17,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": 1,
+       "power": 100,
+       "page": "olipop"
+      }
+     ]
+    },
+    {
+     "text": "poppi Strawberry Lemon",
+     "box": {
+      "x": 0.3161,
+      "y": 0.1003,
+      "w": 0.0741,
+      "h": 0.1636,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Watermelon",
+     "box": {
+      "x": 0.3814,
+      "y": 0.1043,
+      "w": 0.0684,
+      "h": 0.1613,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Wild Berry",
+     "box": {
+      "x": 0.4472,
+      "y": 0.0946,
+      "w": 0.0665,
+      "h": 0.1693,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Lemon Lime",
+     "box": {
+      "x": 0.4244,
+      "y": 0.3608,
+      "w": 0.1026,
+      "h": 0.0741,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Grape",
+     "box": {
+      "x": 0.31,
+      "y": 0.3722,
+      "w": 0.1163,
+      "h": 0.1955,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Minecraft",
+     "box": {
+      "x": 0.4206,
+      "y": 0.4292,
+      "w": 0.1083,
+      "h": 0.1408,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Orange",
+     "box": {
+      "x": 0.527,
+      "y": 0.4292,
+      "w": 0.114,
+      "h": 0.1408,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Raspberry",
+     "box": {
+      "x": 0.6296,
+      "y": 0.3779,
+      "w": 0.0604,
+      "h": 0.1921,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "OLIPO Ginger Ale",
+     "box": {
+      "x": 0.6382,
+      "y": 0.0941,
+      "w": 0.0749,
+      "h": 0.1887,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "OLIPO Classic Grape",
+     "box": {
+      "x": 0.7028,
+      "y": 0.0901,
+      "w": 0.079,
+      "h": 0.1938,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "OLIPO Lemon Lime",
+     "box": {
+      "x": 0.7709,
+      "y": 0.0918,
+      "w": 0.0802,
+      "h": 0.1921,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "OLIPO Strawberry Vanilla",
+     "box": {
+      "x": 0.8955,
+      "y": 0.0844,
+      "w": 0.0904,
+      "h": 0.2012,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "poppi Strawberry",
+     "box": {
+      "x": 0.7256,
+      "y": 0.3842,
+      "w": 0.1357,
+      "h": 0.1345,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Raspberry",
+     "box": {
+      "x": 0.6238,
+      "y": 0.3825,
+      "w": 0.1227,
+      "h": 0.1237,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Orange",
+     "box": {
+      "x": 0.7435,
+      "y": 0.4919,
+      "w": 0.1341,
+      "h": 0.0781,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Watermelon",
+     "box": {
+      "x": 0.867,
+      "y": 0.4948,
+      "w": 0.117,
+      "h": 0.0752,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Cheerwine",
+     "box": {
+      "x": 0.0923,
+      "y": 0.6711,
+      "w": 0.1068,
+      "h": 0.1003,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Red Rock Original",
+     "box": {
+      "x": 0.3082,
+      "y": 0.7304,
+      "w": 0.0483,
+      "h": 0.1391,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Red Rock",
+     "box": {
+      "x": 0.3511,
+      "y": 0.7332,
+      "w": 0.0289,
+      "h": 0.1322,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "poppi Cherry Limeade",
+     "box": {
+      "x": 0,
+      "y": 0.43,
+      "w": 0.1193,
+      "h": 0.1972,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Classic Cola",
+     "box": {
+      "x": 0.0878,
+      "y": 0.43,
+      "w": 0.1357,
+      "h": 0.1944,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Doe Pop",
+     "box": {
+      "x": 0.2014,
+      "y": 0.43,
+      "w": 0.1189,
+      "h": 0.1972,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Grape",
+     "box": {
+      "x": 0.3055,
+      "y": 0.43,
+      "w": 0.0745,
+      "h": 0.2012,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Dr. Zevia Zero Sugar Soda",
+     "box": {
+      "x": 0.2804,
+      "y": 0.9054,
+      "w": 0.0798,
+      "h": 0.0741,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Zevia",
+       "ko": "제비아 소다",
+       "kind": "line",
+       "n": 8,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 47,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "IBC Root Beer",
+     "box": {
+      "x": 0,
+      "y": 0.784,
+      "w": 0.1303,
+      "h": 0.0695,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "boardgames",
+       "local": "Root",
+       "ko": null,
+       "kind": "product",
+       "n": 5,
+       "of": 60,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 31,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "RED ROCK Hudson Valley Cider Apple",
+     "box": {
+      "x": 0.31,
+      "y": 0.7338,
+      "w": 0.0384,
+      "h": 0.1339,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "poppi Grape 4 Pack Probiotic Soda",
+     "box": {
+      "x": 0.31,
+      "y": 0.43,
+      "w": 0.1106,
+      "h": 0.2024,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi MINECRAFT Lemon Lime 4 Pack Probiotic Soda",
+     "box": {
+      "x": 0.4191,
+      "y": 0.43,
+      "w": 0.1125,
+      "h": 0.2024,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Orange 4 Pack Probiotic Soda",
+     "box": {
+      "x": 0.5277,
+      "y": 0.43,
+      "w": 0.1159,
+      "h": 0.2024,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Raspberry 4 Pack Probiotic Soda",
+     "box": {
+      "x": 0.636,
+      "y": 0.43,
+      "w": 0.054,
+      "h": 0.2024,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "zevia Orange Zero Sugar Soda",
+     "box": {
+      "x": 0.5726,
+      "y": 0.7082,
+      "w": 0.1174,
+      "h": 0.1739,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Zevia",
+       "ko": "제비아 소다",
+       "kind": "line",
+       "n": 8,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 47,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "zevia Cherry Cola Zero Sugar Soda",
+     "box": {
+      "x": 0.356,
+      "y": 0.9077,
+      "w": 0.0901,
+      "h": 0.0855,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Zevia",
+       "ko": "제비아 소다",
+       "kind": "line",
+       "n": 8,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 47,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "zevia Creamy Root Beer Zero Sugar Soda",
+     "box": {
+      "x": 0.5251,
+      "y": 0.9105,
+      "w": 0.0836,
+      "h": 0.0895,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Zevia",
+       "ko": "제비아 소다",
+       "kind": "line",
+       "n": 8,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 47,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "evia Zero Sugar Soda",
+     "box": {
+      "x": 0.62,
+      "y": 0.6489,
+      "w": 0.1011,
+      "h": 0.114,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "Cream Soda",
+     "box": {
+      "x": 0.8875,
+      "y": 0.9168,
+      "w": 0.1125,
+      "h": 0.0832,
+      "cut": true
+     },
+     "match": []
+    },
+    {
+     "text": "poppi Raspberry Rose",
+     "box": {
+      "x": 0.62,
+      "y": 0.43,
+      "w": 0.1436,
+      "h": 0.2041,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Strawberry Lemon",
+     "box": {
+      "x": 0.7431,
+      "y": 0.43,
+      "w": 0.1296,
+      "h": 0.2086,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "poppi Raspberry Lemon",
+     "box": {
+      "x": 0.8575,
+      "y": 0.43,
+      "w": 0.125,
+      "h": 0.2018,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Poppi",
+       "ko": "파피 소다",
+       "kind": "line",
+       "n": 14,
+       "of": 54,
+       "ai": 6,
+       "ofAi": 6,
+       "rank": null,
+       "power": 82,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "zevia Zero Sugar Soda Black Cherry",
+     "box": {
+      "x": 0.7074,
+      "y": 0.6489,
+      "w": 0.1231,
+      "h": 0.2246,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Zevia",
+       "ko": "제비아 소다",
+       "kind": "line",
+       "n": 8,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 47,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "zevia Zero Sugar Soda Cola",
+     "box": {
+      "x": 0.9103,
+      "y": 0.6318,
+      "w": 0.0897,
+      "h": 0.2417,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Zevia",
+       "ko": "제비아 소다",
+       "kind": "line",
+       "n": 8,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 47,
+       "page": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "file": "us-juice",
+   "name": "주스",
+   "by": "Nielsoncaetanosalmeron",
+   "license": "CC BY 4.0 (자름)",
+   "page": "https://commons.wikimedia.org/wiki/File:Publix_fruit_juices.jpg",
+   "place": "올랜도 슈퍼",
+   "size": [
+    1800,
+    2400
+   ],
+   "reads": [
+    {
+     "text": "Dole Pineapple Juice",
+     "box": {
+      "x": 0.361,
+      "y": 0.2867,
+      "w": 0.1049,
+      "h": 0.1454,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Simple Orange",
+     "box": {
+      "x": 0.5373,
+      "y": 0.2964,
+      "w": 0.0882,
+      "h": 0.1613,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Minute Maid Fruit Punch",
+     "box": {
+      "x": 0.0289,
+      "y": 0.2525,
+      "w": 0.136,
+      "h": 0.1567,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Minute Maid",
+       "ko": null,
+       "kind": "product",
+       "n": 4,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 24,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Simply Orange Juice",
+     "box": {
+      "x": 0.62,
+      "y": 0.3089,
+      "w": 0.0471,
+      "h": 0.155,
+      "cut": true
+     },
+     "match": [
+      {
+       "tier": "hit",
+       "item": "softdrinks",
+       "local": "Simply Orange",
+       "ko": null,
+       "kind": "product",
+       "n": 6,
+       "of": 54,
+       "ai": 5,
+       "ofAi": 6,
+       "rank": null,
+       "power": 35,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Tropicana Orange Juice",
+     "box": {
+      "x": 0.81,
+      "y": 0.3637,
+      "w": 0.0327,
+      "h": 0.1134,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Tropicana",
+       "ko": null,
+       "kind": "product",
+       "n": 4,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 24,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Tropicana Apple Juice",
+     "box": {
+      "x": 0.8366,
+      "y": 0.3637,
+      "w": 0.035,
+      "h": 0.1134,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Tropicana",
+       "ko": null,
+       "kind": "product",
+       "n": 4,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 24,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Tropicana Pineapple Juice",
+     "box": {
+      "x": 0.8693,
+      "y": 0.3688,
+      "w": 0.0334,
+      "h": 0.1123,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Tropicana",
+       "ko": null,
+       "kind": "product",
+       "n": 4,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 24,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Tropicana Grapefruit Juice",
+     "box": {
+      "x": 0.8989,
+      "y": 0.3688,
+      "w": 0.0342,
+      "h": 0.1146,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Tropicana",
+       "ko": null,
+       "kind": "product",
+       "n": 4,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 24,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Tropicana Mango Juice",
+     "box": {
+      "x": 0.943,
+      "y": 0.3848,
+      "w": 0.0281,
+      "h": 0.1003,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Tropicana",
+       "ko": null,
+       "kind": "product",
+       "n": 4,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 24,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Tropicana Cranberry Juice",
+     "box": {
+      "x": 0.9704,
+      "y": 0.3859,
+      "w": 0.0281,
+      "h": 0.0992,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Tropicana",
+       "ko": null,
+       "kind": "product",
+       "n": 4,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 24,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Tropicana Strawberry Juice",
+     "box": {
+      "x": 0.6565,
+      "y": 0.3215,
+      "w": 0.0486,
+      "h": 0.1425,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Tropicana",
+       "ko": null,
+       "kind": "product",
+       "n": 4,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 24,
+       "page": null
+      }
+     ]
+    },
+    {
+     "text": "Simply Cranberry Cocktail",
+     "box": {
+      "x": 0.0509,
+      "y": 0.5828,
+      "w": 0.0988,
+      "h": 0.1476,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Simply Strawberry",
+     "box": {
+      "x": 0.263,
+      "y": 0.5799,
+      "w": 0.0965,
+      "h": 0.1214,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Simply Watermelon",
+     "box": {
+      "x": 0.4431,
+      "y": 0.5731,
+      "w": 0.0722,
+      "h": 0.1083,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Simply Grape",
+     "box": {
+      "x": 0.5183,
+      "y": 0.5685,
+      "w": 0.0654,
+      "h": 0.1015,
+      "cut": false
+     },
+     "match": []
+    },
+    {
+     "text": "Tropicana Orange Juice",
+     "box": {
+      "x": 0.8146,
+      "y": 0.503,
+      "w": 0.0266,
+      "h": 0.1254,
+      "cut": false
+     },
+     "match": [
+      {
+       "tier": "brand",
+       "item": "softdrinks",
+       "local": "Tropicana",
+       "ko": null,
+       "kind": "product",
+       "n": 4,
+       "of": 54,
+       "ai": 4,
+       "ofAi": 6,
+       "rank": null,
+       "power": 24,
+       "page": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

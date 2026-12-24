@@ -5,16 +5,14 @@ import { t } from '../lib/copy.js';
 ---
 <template id="known-row">
   <div class="known">
-    <div class="route"><p class="route-from"><span class="route-q"></span></p>
-      <ol class="route-to" style="--n:2">
-        <li class="stop" style="--i:0"><a class="stop-in" target="_blank" rel="noopener"><span class="stop-tongue"></span><strong class="stop-name"></strong></a></li>
-        <li class="stop here" style="--i:1"><a class="stop-in" target="_blank" rel="noopener"><span class="stop-tongue"></span><strong class="stop-name"></strong></a></li>
-      </ol>
-    </div>
+    <h3 class="route-q"></h3>
+    <ol class="three">
+      <li><a class="stop-in" target="_blank" rel="noopener"><span class="three-t"></span><strong></strong></a></li>
+      <li class="here"><a class="stop-in" target="_blank" rel="noopener"><span class="three-t"></span><strong></strong></a></li>
+    </ol>
     <p class="known-say"></p>
     <p class="known-local local"></p>
     <p class="known-ko"></p>
-    <div class="board-acts"><button type="button" class="primary" data-show><Icon name="show" />{t('home.show')}</button><a class="second"></a></div>
-    <p class="from"></p>
+    <div class="known-acts"><button type="button" class="primary" data-show><Icon name="show" size={22} />{t('home.show')}</button><a class="second"></a></div>
   </div>
 </template>

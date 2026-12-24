@@ -18,16 +18,15 @@ const asks = p.kind === 'brand' ? ask.brand(p.noun) : ask.product;
 ---
 <Base seo={productSeo(p, item, book)} book={book} line={item.color} tint={item.tint} bodyClass="item">
   <main id="main" class="spread" data-seen={item.slug} data-seen-country={book.id}>
-    <Station item={item} p={p} book={book} alone />
+    <Station item={item} p={p} book={book} alone views={[{ id: 'v-say', name: t('view.say') }, { id: 'v-others', name: t('view.others') }]} />
     <div class="page-right">
-      <section aria-labelledby="say-h">
+      <section class="view" id="v-say" data-panel="v-say" aria-labelledby="say-h">
         <h2 id="say-h">{t('product.say', { tongue: book.tongue })}</h2>
         <ul class="says">{asks.map(([local, ko]) => <li><b lang={book.lang}>{local}</b><span>{ko}</span></li>)}</ul>
       </section>
-      <section aria-labelledby="more-h">
+      <section class="view" id="v-others" data-panel="v-others" aria-labelledby="more-h">
         <h2 id="more-h">{t('product.more', { item: item.name })}</h2>
-        <ul class="others">{item.products.filter((x) => x !== p).map((x) => <OtherRow item={item} p={x} top={p} />)}</ul>
-        <p class="more-link"><a href={item.href}>{t('product.all', { country: book.name, item: item.name })}</a></p>
+        <ul class="others" data-pages>{item.products.filter((x) => x !== p).map((x) => <OtherRow item={item} p={x} top={p} />)}</ul>
       </section>
     </div>
   </main>

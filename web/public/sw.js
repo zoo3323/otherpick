@@ -1,10 +1,10 @@
 // 매장에서 전파가 약해도 열리게 하는 서비스워커.
 // 등록할 때 데이터 판 번호를 붙인다: navigator.serviceWorker.register('/sw.js?v=2026-11-29')
 // 번호가 바뀌면 새 판을 먼저 받아 두고, 그다음에 옛 저장분을 지운다. 이 파일의 동작을 바꾸면 REV를 올린다.
-const REV = 8;
+const REV = 17;
 const PREFIX = 'local-pick-';
 const CACHE = `${PREFIX}${REV}-${new URL(self.location).searchParams.get('v') || 'dev'}`;
-const CORE = ['/', '/us/', '/list/', '/my/'];
+const CORE = ['/', '/us/', '/shelf/', '/list/', '/my/'];
 const PAGE_TIMEOUT = 3000;
 const WAIT_LIMIT = 15000; // 저장된 것이 없을 때 기다리는 한도
 const INSTALL_LIMIT = 40000;
@@ -98,9 +98,9 @@ self.addEventListener('activate', (event) => {
   })());
 });
 
-const OFFLINE = `<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>아직 저장되지 않은 화면이에요</title>
+const OFFLINE = `<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>저장되지 않은 화면</title>
 <style>body{margin:0;padding:12vh 20px;font:500 17px/1.55 "Pretendard Sub",Pretendard,"Apple SD Gothic Neo",sans-serif;color:#14171c;background:#fff;word-break:keep-all}h1{font-size:30px;line-height:1.2;letter-spacing:-.03em;margin:0 0 10px}p{margin:0 0 28px}a{display:flex;align-items:center;justify-content:center;min-height:56px;margin-bottom:8px;border-radius:10px;background:#f3f5f7;color:#14171c;font-weight:800;text-decoration:none}a.go{background:#ffd21f}</style>
-<h1>아직 저장되지 않은 화면이에요</h1><p>인터넷이 연결되면 다시 열어 주세요. 한 번 연 품목은 인터넷 없이도 열려요.</p><a class="go" href="">다시 열기</a><a href="/">저장된 첫 화면으로</a></html>`;
+<h1>저장되지 않은 화면</h1><p>인터넷이 연결되면 열 수 있습니다. 한 번 연 품목은 인터넷 없이도 열립니다.</p><a class="go" href="">다시 열기</a><a href="/">저장된 첫 화면으로</a></html>`;
 
 /** 새로 받지 못해 저장본을 보여줄 때 그 화면에 까닭을 알린다. why: slow(늦음), error(서버 오류), offline(연결 안 됨) */
 async function tellWhy(event, why) {

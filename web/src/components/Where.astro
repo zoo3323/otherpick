@@ -1,9 +1,9 @@
 ---
-// 어느 나라에서 살지 고른다. 나라마다 주소가 따로 있다.
+// 어느 나라에서 살지 고른다. 나라마다 주소가 따로 있다. to: 그 나라에서 열 화면
 import { books } from '../lib/site.js';
 import { t } from '../lib/copy.js';
-const { current } = Astro.props;
+const { current, to = (b) => b.home } = Astro.props;
 ---
 <nav class="where" aria-label={t('where.label')}>
-  {Object.values(books).map((b) => <a href={b.home} aria-current={b.id === current ? 'page' : undefined}>{b.name}<span lang={b.lang}>{b.native}</span></a>)}
+  {Object.values(books).map((b) => <a href={to(b)} aria-current={b.id === current ? 'page' : undefined}>{b.name}</a>)}
 </nav>

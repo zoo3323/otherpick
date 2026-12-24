@@ -1,46 +1,35 @@
 ---
-// 첫 화면. 나라마다 같은 틀을 쓴다: / 는 일본, /us/ 는 미국.
-import { getImage } from 'astro:assets';
+// 첫 화면. 나라마다 같은 틀을 쓴다: / 는 일본, /us/ 는 미국. 측정기, 품목 진열대, 세 언어 1위가 한 화면에 들어간다.
 import Base from '../layouts/Base.astro';
-import Lines from './Lines.astro';
+import Tabs from './Tabs.astro';
 import Tile from './Tile.astro';
-import Route from './Route.astro';
+import Three from './Three.astro';
 import From from './From.astro';
 import Where from './Where.astro';
 import Icon from './Icon.astro';
 import KnownRow from './KnownRow.astro';
-import { otherBook, imageOf, mixedOf, moved } from '../lib/site.js';
+import MiniScope from './MiniScope.astro';
+import { compared, otherBook } from '../lib/site.js';
 import { split, total as asked } from '../lib/same.js';
 import { homeSeo } from '../lib/seo.js';
 import { buildIndex } from '../lib/search.js';
+import { shelfRows } from '../lib/shelves.js';
 import { t, rich } from '../lib/copy.js';
-import { showAttrs, showData } from '../lib/show.js';
 import { knownOf, leadsOf } from '../lib/known.js';
 import aliases from '../../content/aliases.json';
 const { book } = Astro.props;
-const { items, bySlug, chapters } = book;
-const other = otherBook(book);
-// 첫 화면에서 바로 직원에게 보여줄 수 있는 예시. 세 언어 1위가 모두 매장에서 살 수 있는 품목만 쓰고, 없으면 묶음마다 하나씩 채운다.
-const good = (s) => { const i = bySlug[s], o = other.bySlug[s]; return i?.koTop && [i, o].every((x) => x?.products[0].rank === 1 && x.products[0].ko); };
-// 세 언어 1위의 종류가 같은 품목만 놓는다. 종류가 다르면 언어 때문에 달라진 것처럼 보인다.
-const LEAD = ['toner', 'snacks', 'beer', 'energy', 'suncare', 'water'].filter((s) => good(s) && !mixedOf(s));
-const picks = (LEAD.length > 2 ? LEAD : chapters.map((c) => c.items.find(good)).filter(Boolean)).map((s) => bySlug[s]);
-const demo = await Promise.all(picks.map(async (i) => {
-  const o = other.bySlug[i.slug], p = i.products[0], img = async (size) => (await getImage({ src: imageOf[i.slug], width: size, height: size, quality: 84 })).src;
-  return {
-    slug: i.slug, name: i.name, mixed: mixedOf(i.slug), ask: t('route.ask', { item: i.name }), line: i.color, tint: i.tint, img: await img(560), thumb: await img(112),
-    ko: i.koTop, [book.id]: p.ko, [other.id]: o.products[0].ko, href: o.href, here: i.href,
-    made: { ko: i.koPlace, [book.id]: i.place, [other.id]: o.place },
-    show: showData(i, p),
-    from: { ko: i.koFrom, [book.id]: i.from, [other.id]: o.from },
-  };
-}));
-const first = showAttrs(picks[0], picks[0].products[0]);
+const { items, bySlug } = book, other = otherBook(book), [jp, us] = book.id === 'jp' ? [book, other] : [other, book];
+const chapters = shelfRows(book.chapters);
+// 세 언어의 1위. 종류가 같은 품목만 놓는다. 종류가 다르면 언어 때문에 달라진 것처럼 보인다.
+const three = Object.fromEntries(compared.filter((r) => !r.mixed && bySlug[r.slug]).map((r) => [r.slug, { name: r.name, line: r.color, cells: r.cells.map((c) => [c.name, c.place]), from: r.cells.map((c) => c.from) }]));
+const lead = ['toner', 'snacks', 'beer', 'water'].find((s) => three[s]) ?? Object.keys(three)[0], first = three[lead];
+const tongues = [['ko', '한국어', jp.edition.koWeek], ['jp', '일본어', jp.edition.week], ['us', '영어', us.edition.week]];
 // 다른 나라에만 있는 품목도 찾아 주고 그쪽으로 잇는다.
 const away = other.items.filter((i) => !bySlug[i.slug]);
 // 매장 진열대에 적힌 말로도 찾는다.
 const words = Object.fromEntries([...items, ...away].map((i) => [i.slug, [...(aliases[i.slug] ?? []), ...[book, other].map((b) => b.bySlug[i.slug]?.shelf.text).filter(Boolean)]]));
 const products = [book, other].flatMap((b) => b.items.flatMap((i) => i.products.map((p) => ({ ko: p.ko, local: p.local, href: p.href, item: b === book ? i.name : `${b.name} ${i.name}`, far: b === book ? 0 : 1 }))));
+const scan = book.id === 'jp' ? '/shelf/' : '/us/shelf/';
 const safe = (v) => JSON.stringify(v).replace(/</g, '\\u003c');
 ---
 <Base seo={homeSeo(book)} book={book} bodyClass="home">
@@ -50,54 +39,51 @@ const safe = (v) => JSON.stringify(v).replace(/</g, '\\u003c');
       try { if (localStorage.getItem('country') === 'us' && matchMedia('(display-mode: standalone)').matches && !location.hash && !document.referrer.startsWith(location.origin)) location.replace('/us/'); } catch {}
     </script>
   )}
-  <header class="hero">
-    <div class="hero-head">
-      <h1>{t('site.name')}</h1>
-      <a href="/list/" class="bar-link"><Icon name="bag" />{t('bar.list')}<span class="count" data-list-count hidden></span></a>
-      <p class="lead">{t('home.lead', { country: book.name, tongue: book.tongue })}</p>
-    </div>
-    <div class="find">
-      <Where current={book.id} />
+  <header class="home-top">
+    <h1>{t('site.name')}</h1>
+    <p>{t('home.lead')}</p>
+    <Where current={book.id} />
+    <a href="/list/" class="bar-link" aria-label={t('bar.list')}><Icon name="bag" /><span class="wide">{t('bar.list')}</span><span class="count" data-list-count hidden></span></a>
+  </header>
+  <main id="main" class="home-main">
+    <section class="eye" aria-label={t('home.scan.title')}>
+      <MiniScope book={book} href={scan} />
+      <div class="eye-acts">
+        <a class="primary" href={`${scan}#start`}><Icon name="camera" />{t('scan.shoot')}</a>
+        <a class="second" href={`${scan}#sample-1`} data-mini-go>{t('home.scan.sample')}</a>
+      </div>
+    </section>
+    <section class="pick" aria-label={t('bar.home')}>
       <form class="search" role="search" action={book.home} data-country={book.id} data-away={other.id} data-away-name={other.name}>
-        <label for="q">{t('search.label')}</label>
+        <label for="q" class="sr">{t('search.label')}</label>
         <Icon name="search" />
         <input id="q" name="q" type="text" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder={t(`hint.${book.id}`)} />
         <button type="reset" aria-label={t('search.clear')}><Icon name="close" size={20} /></button>
       </form>
-      <div id="found" class="found" aria-live="polite" hidden></div>
-      <p class="to-my"><a href={book.id === 'jp' ? '/my/' : `/my/?in=${book.id}`}>{t('home.my')}<Icon name="next" size={20} /></a></p>
-    </div>
-    <section class="board" data-demo style={`--line:${picks[0].color};--tint:${picks[0].tint}`} aria-label={t('home.examples')}>
-      <div class="board-picks" role="group" aria-label={t('home.examples')}>
-        {demo.map((d, n) => <button type="button" data-pick={n} aria-pressed={n === 0 ? 'true' : 'false'}><img src={d.thumb} alt="" width="40" height="40" />{d.name}</button>)}
+      <div id="found" class="results" aria-live="polite" data-pages hidden></div>
+      <Tabs chapters={chapters} />
+      <div class="shelves">
+        {chapters.map((c, n) => (
+          <section id={c.id} class:list={['bay', n === 0 && 'on']} data-panel={c.id} style={`--line:${c.color};--tint:${c.tint};--cols:${c.cols}`} aria-labelledby={`tab-${c.id}`}>
+            <h2 class="sr">{c.name}</h2>
+            {c.rows.map((r) => <ul class="shelf" style={`--n:${r.items.length};--span:${r.span};order:${r.order}`}>{r.items.map((s) => <li><Tile item={bySlug[s]} eager={n === 0} /></li>)}</ul>)}
+          </section>
+        ))}
       </div>
-      <a class="board-img" href={demo[0].here} tabindex="-1" aria-hidden="true"><img src={demo[0].img} alt="" width="280" height="280" fetchpriority="high" /></a>
-      <Route item={picks[0]} book={book} other={{ book: other, item: other.bySlug[picks[0].slug] }} showLocal />
-      <p class="mixed" data-mixed hidden={!mixedOf(picks[0].slug)}>{mixedOf(picks[0].slug)}</p>
-      <div class="board-acts">
-        <button type="button" class="primary" data-show data-board-show {...first}><Icon name="show" />{t('home.show')}</button>
-        <a class="second" href={demo[0].here} data-board-more>{t('home.more')}</a>
-      </div>
-      <From links={[{ id: 'ko', href: demo[0].from.ko, text: t('from.rank', { tongue: '한국어' }), week: book.edition.koWeek }, ...[book, other].map((b) => ({ id: b.id, href: demo[0].from[b.id], text: t('from.rank', { tongue: b.tongue }), week: b.edition.week }))]} />
     </section>
-    <p class="stat"><a href="/ai/"><span set:html={rich('home.stat', { total: asked, n: split[2] })} /> <b>{t('home.stat.go')}</b><Icon name="next" size={20} /><span class="splits" aria-hidden="true">{[2, 1, 0].flatMap((k) => Array.from({ length: split[k] }, () => <i class={`k${k + 1}`}></i>))}</span></a></p>
-    {moved.rows.length > 0 && <p class="news"><a href="/diff/#moved"><span set:html={rich('home.moved', { n: moved.rows.length })} /><Icon name="next" size={20} /></a></p>}
-  </header>
-  <p class="left" data-left hidden><a href="/list/"><Icon name="bag" /><span></span><Icon name="next" size={20} /></a></p>
-  <p class="seen" data-seen-list hidden><span>{t('home.seen')}</span></p>
-  <Lines chapters={chapters} />
-  <main id="main" class="chapters">
-    {chapters.map((c, n) => (
-      <section id={c.id} class={`chapter chapter-${c.id}`} style={`--line:${c.color};--tint:${c.tint};--cols:${c.items.length % 4 === 3 ? 4 : 3}`} aria-labelledby={`${c.id}-h`}>
-        <h2 id={`${c.id}-h`} class="band">{c.name}</h2>
-        <ul class="tiles">{c.items.map((s, i) => <li><Tile item={bySlug[s]} eager={n === 0 && i < 6} /></li>)}</ul>
-      </section>
-    ))}
+    <section class="tongues" data-tongues style={`--line:${first.line}`} aria-labelledby="tongues-h">
+      <h2 id="tongues-h">{t('route.ask', { item: first.name })}</h2>
+      <Three rows={tongues.map(([id, tongue], n) => ({ id, tongue: t('route.in', { tongue }), name: first.cells[n][0], place: first.cells[n][1], here: id === book.id }))} />
+      <From links={tongues.map(([id, tongue, week], n) => ({ id, href: first.from[n], text: tongue, week }))} />
+      <p class="ways">
+        <a href="/ai/"><span set:html={rich('home.stat', { total: asked, n: split[2] })} /><Icon name="next" size={18} /></a>
+      </p>
+    </section>
   </main>
   <script is:inline type="application/json" id="search-index" set:html={safe(buildIndex([...items, ...away], words))} />
   <script is:inline type="application/json" id="product-index" set:html={safe(products)} />
   <KnownRow />
   <script is:inline type="application/json" id="known" set:html={safe({ known: knownOf(book), leads: leadsOf(book) })} />
-  <script is:inline type="application/json" id="demo" set:html={safe(demo)} />
+  <script is:inline type="application/json" id="three" set:html={safe(three)} />
   <script>import '../scripts/home.js';</script>
 </Base>

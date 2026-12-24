@@ -1,9 +1,12 @@
 ---
 import Icon from './Icon.astro';
 import { t } from '../lib/copy.js';
-const { back = '/', label = t('bar.home'), list = true } = Astro.props;
+// scan: 진열대 재는 화면으로 가는 주소
+const { back = '/', label = t('bar.home'), list = true, scan = null } = Astro.props;
 ---
 <header class="topbar">
-  <a href={back} class="bar-link"><Icon name="back" />{label}</a>
-  {list && <a href="/list/" class="bar-link"><Icon name="bag" />{t('bar.list')}<span class="count" data-list-count hidden></span></a>}
+  <a href={back} class="bar-link"><Icon name="back" size={22} />{label}</a>
+  <slot />
+  {scan && <a href={scan} class="bar-link"><Icon name="camera" size={22} />{t('item.scan')}</a>}
+  {list && <a href="/list/" class="bar-link"><Icon name="bag" size={22} />{t('bar.list')}<span class="count" data-list-count hidden></span></a>}
 </header>

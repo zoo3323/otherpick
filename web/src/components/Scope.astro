@@ -1,0 +1,23 @@
+---
+// 측정기. 카메라 위에 표시를 그리는 전체 화면. 움직임은 scripts/scope.js 와 stage.js 에 있다.
+import Icon from './Icon.astro';
+import SamplePicks from './SamplePicks.astro';
+import { t } from '../lib/copy.js';
+const { country } = Astro.props;
+---
+<dialog class="scope" data-scope aria-label={t('scope.label')}>
+  <div class="stage" data-stage>
+    <video playsinline muted></video>
+    <canvas data-base aria-hidden="true"></canvas>
+    <canvas data-hud aria-hidden="true"></canvas>
+    <div class="tags" data-tags></div>
+  </div>
+  <div class="scope-top" data-scope-top>
+    <button type="button" class="scope-btn" data-scope-close aria-label={t('scope.close')}><Icon name="close" /></button>
+    <p class="scope-note" data-scope-note></p>
+    <button type="button" class="scope-btn" data-scope-sound aria-pressed="false" aria-label={t('scope.sound')}><Icon name="sound" /></button>
+  </div>
+  <p class="scope-lost" data-scope-lost role="status" hidden>{t('scope.lost')}</p>
+  <div class="scope-panel" data-scope-panel tabindex="-1" aria-live="polite"></div>
+  <div hidden><SamplePicks country={country} data-scope-picks /><label class="second" data-scope-album>{t('scan.album')}<input type="file" accept="image/*" data-scan-file /></label></div>
+</dialog>

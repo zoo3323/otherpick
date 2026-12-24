@@ -96,10 +96,11 @@ test('1위가 빠진 품목은 1위라고 부르지 않는다', () => {
 
 test('문구: 자리표시가 모두 채워지고, 쓰지 않기로 한 말투가 없다', () => {
   const read = (f) => JSON.parse(readFileSync(new URL(`../content/${f}.json`, import.meta.url), 'utf8'));
-  const all = Object.entries({ ...read('copy'), ...read('copy-ui') });
+  const notes = ['jp', 'us'].flatMap((c) => Object.values(read(`${c}/notes`)).filter((g) => typeof g === 'object').flatMap((g) => Object.entries(g).map(([k, v]) => [`${c} ${k}`, v.text ?? v])));
+  const all = [...Object.entries({ ...read('copy'), ...read('copy-ui') }), ...notes.filter(([, v]) => typeof v === 'string')];
   for (const [key, text] of all) {
     assert.ok(text.trim(), `${key}가 비어 있음`);
-    assert.doesNotMatch(text, /—|!|습니다|(?:이|한|했|된)다\.|\p{Extended_Pictographic}/u, `${key}: ${text}`);
+    assert.doesNotMatch(text, /—|!|(?<!필)요(?=[\s.,?!)”’"]|$)|\p{Extended_Pictographic}/u, `${key}: ${text}`);
   }
   assert.throws(() => t('home.stat', {}));
   assert.throws(() => t('없는.문구'));
@@ -132,7 +133,7 @@ test('JSON-LD: 태그를 끊을 수 없고, 되읽으면 같고, 주소는 절�
 test('sitemap과 robots', () => {
   const xml = buildSitemap([{ ...jp, items: [item(), item({ slug: 'toner' })] }, { ...us, items: [item()] }], SITE);
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  assert.deepEqual(locs, ['/', '/jp/cleansing/', '/jp/toner/', '/us/', '/us/cleansing/', '/diff/', '/ai/', '/my/', '/about/'].map((p) => SITE + p));
+  assert.deepEqual(locs, ['/', '/jp/cleansing/', '/jp/toner/', '/us/', '/us/cleansing/', '/shelf/', '/us/shelf/', '/diff/', '/ai/', '/my/', '/about/'].map((p) => SITE + p));
   assert.ok(buildRobots(SITE).includes(`Sitemap: ${SITE}/sitemap.xml`));
 });
 

@@ -1,0 +1,5 @@
+---
+// 나라 깃발. 물은 언어나 브랜드가 시작된 나라를 글 대신 보여준다. code: 두 글자 나라 부호. label: 읽어 줄 말, 없으면 꾸밈으로 본다
+const { code, label = '', size = 24 } = Astro.props;
+---
+{code ? <img class="flag" src={`/flags/${code.toLowerCase()}.svg`} alt={label} width={size} height={size * 0.75} loading="lazy" decoding="async" /> : <span class="flag none" role="img" aria-label={label} style={`width:${size}px;height:${size * 0.75}px`}>?</span>}

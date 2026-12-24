@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import TopBar from '../components/TopBar.astro';
 import Votes from '../components/Votes.astro';
+import Views from '../components/Views.astro';
 import { books } from '../lib/site.js';
 import { pageSeo } from '../lib/seo.js';
 import { t, rich } from '../lib/copy.js';
@@ -19,7 +20,9 @@ const style = (n) => `--line:${lines[n].line};--tint:${lines[n].tint}`;
   <TopBar />
   <main id="main" class="sheet about">
     <h1>{t('about.title')}</h1>
-    <ol class="steps">
+    <Views views={[{ id: 'v-how', name: t('view.how') }, { id: 'v-notes', name: t('view.notes') }]} label={t('view.label')} />
+    <section class="view on" id="v-how" data-panel="v-how">
+    <ol class="steps" data-pages>
       <li style={style(0)}>
         <div class="step-text"><h2>{t('about.1.title')}</h2><p>{t('about.1.body', { jpTotal: jp.diff.total, jpAway: jp.diff.away, usTotal: us.diff.total, usAway: us.diff.away })} <a class="nb" href="/diff/#far-jp">{t('about.1.jp', { n: jp.diff.away })}</a> <a class="nb" href="/diff/#far-us">{t('about.1.us', { n: us.diff.away })}</a></p></div>
         <p class="step-art asks-art"><span>세안제 추천해 줘</span><span lang="ja">おすすめの<wbr />洗顔料は？</span><span lang="en">What are the best face washes?</span></p>
@@ -33,9 +36,10 @@ const style = (n) => `--line:${lines[n].line};--tint:${lines[n].tint}`;
         <p class="step-art nums-art" aria-hidden="true">{[1, 2, 3].map((rank) => <span class="num">{t('route.place', { rank })}</span>)}</p>
       </li>
     </ol>
-    <section>
+    </section>
+    <section class="view rest" id="v-notes" data-panel="v-notes">
       <h2>{t('about.notes')}</h2>
-      <ul class="notes">{[1, 2, 3, 4, 5, 6, 7, 8].map((n) => <li>{t(`about.note.${n}`)}</li>)}{jp.edition.got && <li>{t('about.note.9', { day: day(jp.edition.got) })}</li>}</ul>
+      <ul class="notes" data-pages>{[1, 2, 3, 4, 5, 6].map((n) => <li>{t(`about.note.${n}`)}</li>)}{jp.edition.got && <li>{t('about.note.7', { day: day(jp.edition.got) })}</li>}</ul>
     </section>
   </main>
 </Base>

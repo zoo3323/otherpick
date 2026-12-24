@@ -1,5 +1,5 @@
 ---
-// 상품 하나를 역 안내판처럼 크게 보여주는 왼쪽 면. 품목 화면(그 품목의 첫 상품)과 제품 화면이 함께 쓴다.
+// 상품 하나를 역 안내판처럼 크게 보여주는 면. 품목 화면(그 품목의 첫 상품)과 제품 화면이 함께 쓴다.
 import { Image } from 'astro:assets';
 import TopBar from './TopBar.astro';
 import LocalName from './LocalName.astro';
@@ -7,43 +7,45 @@ import Votes from './Votes.astro';
 import From from './From.astro';
 import Sign from './Sign.astro';
 import Icon from './Icon.astro';
+import Views from './Views.astro';
 import { imageOf } from '../lib/site.js';
 import { photoUrl } from '../lib/name.js';
 import { showAttrs } from '../lib/show.js';
 import { t } from '../lib/copy.js';
-const { item, p, book, alone = false, next = null } = Astro.props; // alone: 제품 화면
+const { item, p, book, alone = false, views = [] } = Astro.props; // alone: 제품 화면, views: 좁은 화면에서 이 면과 번갈아 보는 다른 면
 const missingTop = !alone && p.rank !== 1 && item.skipped.find((s) => s.rank === 1);
 const show = showAttrs(item, p);
+const what = [p.what, p.kind === 'brand' && t('item.brand'), missingTop && t('item.dropped', { name: missingTop.ko }), p.reason].filter(Boolean);
 ---
 <div class="page-left"><div class="stay">
-  <TopBar back={alone ? item.href : book.home} label={alone ? t('bar.item', { item: item.name }) : t('bar.items', { country: book.name })} />
-  <div class:list={['subject', alone && 'subject-product']}>
+  <TopBar back={alone ? item.href : book.home} label={alone ? t('bar.item', { item: item.name }) : t('bar.items', { country: book.name })} scan={`${book.id === 'jp' ? '/shelf/' : '/us/shelf/'}?item=${item.slug}`} />
+  <div class="subject">
     <div>
       <h1>{alone ? p.ko || p.local : item.name}</h1>
-      <p class="shelf" aria-hidden="true">{t('item.shelf')}</p>
       <Sign shelf={p.shelf} lang={book.lang} skip={item.name} />
     </div>
     <Image src={imageOf[item.slug]} alt="" width={440} height={440} quality={84} loading="eager" class="subject-img" />
   </div>
+  <Views views={[{ id: 'v-top', name: p.rank && !alone ? t('route.place', { rank: p.rank }) : t('view.top') }, ...views]} label={t('view.label')} />
+  <div class="view on top-view" id="v-top" data-panel="v-top">
   <section class="station" aria-label={t('item.asked', { tongue: book.tongue })}>
     <p class="asked">{p.rank && <b class="num">{t('route.place', { rank: p.rank })}</b>}{t('item.asked', { tongue: book.tongue })}</p>
     <h2 id="p0"><LocalName name={p.local} lang={book.lang} class="huge" /></h2>
     {!alone && <p class="ko"><a href={p.href}>{p.ko || t('item.detail')}</a></p>}
-    <div class:list={['station-band', !next && 'thin']}>{next && <a href={`#p${next.rank}`}><span>{t('item.next', { rank: next.rank, name: next.ko || next.local })}</span><Icon name="next" size={20} /></a>}</div>
+    {what.length > 0 && <p class="what">{what.join(' ')}</p>}
+    {(p.korean || p.korea) && <p class="korean">{p.korean ?? p.korea}</p>}
+    {(p.note || item.note) && <p class="note"><Icon name="alert" size={20} />{p.note || item.note}</p>}
   </section>
   <div class="acts">
     <button type="button" class="primary" data-show="p0" {...show}><Icon name="show" />{t('item.show')}</button>
     <button type="button" class="second" data-save {...show} aria-pressed="false"><Icon name="bag" /><span>{t('list.save')}</span></button>
     <button type="button" class="second" data-share={p.href} data-title={t('share.title', { name: p.ko || p.local })}><Icon name="send" /><span>{t('share.send')}</span></button>
-    <a class="second" href={photoUrl(p.local)} target="_blank" rel="noopener" aria-label={t('row.photoOf', { name: p.ko || p.local })}><Icon name="photo" />{t('row.photo')}</a>
+    <a class="second" href={photoUrl(p.local)} target="_blank" rel="noopener" aria-label={t('row.photoOf', { name: p.ko || p.local })}><Icon name="photo" /><span>{t('row.photo')}</span></a>
   </div>
   <div class="facts">
-    {(p.what || p.kind === 'brand') && <p class="what">{p.what}{p.kind === 'brand' && <>. {t('item.brand')}</>}</p>}
-    {missingTop && <p class="what">{t('item.dropped', { name: missingTop.ko })}</p>}
-    {p.reason && <p class="what">{p.reason}</p>}
-    {(p.korean || p.korea) && <p class="korean">{p.korean ?? p.korea}</p>}
-    {(p.note || item.note) && <p class="note"><Icon name="alert" size={20} />{p.note || item.note}</p>}
-    {p.ais && <Votes ais={p.ais} total={p.aisTotal} question={p.questionKo} href={p.asked} from={p.askedFrom} />}
-    <From links={[{ href: item.from, text: t('from.item', { tongue: book.tongue, item: item.name }), week: book.edition.week }, ...(p.from ? [{ href: p.from, text: t(p.kind === 'brand' ? 'from.thisBrand' : 'from.thisProduct'), week: book.edition.week }] : [])]} />
+    {p.ais && <Votes ais={p.ais} total={p.aisTotal} question={p.questionKo} href={p.asked} />}
+    <From links={[{ href: item.from, text: t('from.item', { item: item.name }), week: book.edition.week }, ...(p.from ? [{ href: p.from, text: t(p.kind === 'brand' ? 'from.thisBrand' : 'from.thisProduct'), week: book.edition.week }] : []), ...(p.askedFrom ? [{ href: p.askedFrom, text: t('from.answers'), week: book.edition.week }] : [])]} />
+  </div>
   </div>
 </div></div>
+<script>import '../scripts/station.js';</script>

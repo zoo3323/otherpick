@@ -6,11 +6,10 @@ export function useOf(slug, ko) {
   return groups ? Object.keys(groups).find((name) => groups[name].includes(ko)) ?? null : '';
 }
 export const sameUse = (a, b) => a !== null && a === b;
-/** 세 언어 1위의 쓰임이 서로 다르면 그 까닭을 한 문장으로, 같거나 견줄 수 없으면 null. tops: [[언어, 한국어 이름]] */
+/** 세 언어 1위의 쓰임이 서로 다르면 그 까닭을 한 줄로, 같거나 견줄 수 없으면 null. tops: [[언어, 한국어 이름]] */
 export function mixedText(slug, tops) {
   const by = new Map();
   for (const [tongue, ko] of tops) { const use = useOf(slug, ko); if (use) by.set(use, [...(by.get(use) ?? []), tongue]); }
   if (by.size < 2) return null;
-  const text = [...by].map(([use, tongues]) => `${tongues.join('와 ')}는 ${use}`).join(', '), code = text.charCodeAt(text.length - 1) - 0xac00;
-  return `${text}${code >= 0 && code % 28 ? '이에요' : '예요'}.`;
+  return [...by].map(([use, tongues]) => `${tongues.join('와 ')}는 ${use}`).join(', ');
 }

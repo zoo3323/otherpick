@@ -1,0 +1,8 @@
+---
+// 묶음 다섯 개를 고르는 탭. 고른 묶음만 보인다. 움직임은 scripts/tabs.js. 자바스크립트가 없으면 탭은 감추고 모두 보여준다.
+import { t } from '../lib/copy.js';
+const { chapters } = Astro.props;
+---
+<div class="tabs" role="tablist" aria-label={t('lines.label')}>
+  {chapters.map((c, n) => <button type="button" role="tab" id={`tab-${c.id}`} data-tab={c.id} aria-controls={c.id} aria-selected={n === 0 ? 'true' : 'false'} tabindex={n === 0 ? undefined : -1} style={`--line:${c.color};--tint:${c.tint}`}>{c.name}</button>)}
+</div>

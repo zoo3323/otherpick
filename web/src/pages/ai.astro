@@ -1,87 +1,86 @@
 ---
 // 같은 AI에 똑같은 질문을 한국어, 일본어, 영어로 물으면 맨 먼저 무엇을 추천하는지 나란히 보여준다.
+// 왼쪽에서 질문을 고르면 오른쪽에 세 언어의 답이 나온다. 아래는 모든 질문을 센 결과. 움직임은 scripts/ai.js.
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import TopBar from '../components/TopBar.astro';
 import Icon from '../components/Icon.astro';
+import Fold from '../components/Fold.astro';
+import Views from '../components/Views.astro';
+import Flag from '../components/Flag.astro';
+import AiIcon from '../components/AiIcon.astro';
 import { books, imageOf } from '../lib/site.js';
-import { ais, asked, questions, repeat, split, TONGUES, total, week } from '../lib/same.js';
+import { ais, asked, best, homes, questions, repeat, split, TONGUES, total, week } from '../lib/same.js';
+import { shortOf } from '../lib/ai-names.js';
 import { day } from '../lib/genrank.js';
 import { pageSeo } from '../lib/seo.js';
 import { t, rich } from '../lib/copy.js';
 const itemsOf = (slug) => [books.jp, books.us].map((b) => b.bySlug[slug]).filter(Boolean);
-const again = repeat && [['ko', 'ai.again.ko', repeat.ko], ['jp', 'ai.again.jp', repeat.jp], ['us', 'ai.again.us', repeat.us]];
-// 한국어일 때와 다른 언어일 때, 물은 언어의 나라 브랜드를 추천한 비율이 가장 크게 벌어진 AI
-const rate = (a, n) => a.home[n] / a.of[n];
-const wide = ais.flatMap((a) => [1, 2].map((n) => ({ a, n, gap: rate(a, n) - rate(a, 0) }))).sort((x, y) => y.gap - x.gap)[0], every = ais.every((a) => rate(a, 1) > rate(a, 0) && rate(a, 2) > rate(a, 0));
-const gap = repeat && Math.round((Date.parse(repeat.week) - Date.parse(week)) / 6048e5), retold = questions.filter((q) => q.rows.some((r) => 'again' in r));
+const order = books.jp.chapters.map((c) => c.id), asks = questions.map((q) => ({ ...q, items: itemsOf(q.item), item: itemsOf(q.item)[0] })).sort((a, b) => order.indexOf(a.item.chapter) - order.indexOf(b.item.chapter));
+const gap = repeat && Math.round((Date.parse(repeat.week) - Date.parse(week)) / 6048e5), pct = (n, of) => Math.round((n / of) * 100);
+const [KR, JP, US] = TONGUES;
+// 도형 셋: 같은 도형은 같은 브랜드
+const SHAPES = { 3: 'osv', 2: 'oov', 1: 'ooo' }, draw = { o: (x) => `<circle cx="${x + 7}" cy="8" r="6"/>`, s: (x) => `<rect x="${x + 1}" y="2" width="12" height="12" rx="1.5"/>`, v: (x) => `<path d="M${x + 7} 1.500l6.800 12.500h-13.600z"/>` };
+const shapes = (k) => [...SHAPES[k]].map((s, n) => draw[s](n * 17)).join('');
+const cards = [
+  { id: 'first', title: t('ai.first', { total }), rows: [3, 2, 1].map((k) => ({ shape: shapes(k), text: t(`ai.first.${k}`), n: split[k - 1], p: pct(split[k - 1], total), on: k === 3, unit: t('ai.times') })) },
+  { id: 'home', title: t('ai.home'), rows: TONGUES.map((l, n) => ({ flag: l, text: t('ai.home.row', { country: l.country }), n: pct(...homes[n]), p: pct(...homes[n]), on: n === 0, unit: '%' })) },
+  ...(repeat ? [{ id: 'again', title: t('ai.again', { gap }), rows: [[KR, 'ko'], [JP, 'jp'], [US, 'us']].map(([l, id], n) => ({ flag: l, text: t(`ai.again.${id}`), n: pct(repeat[id], repeat.total), p: pct(repeat[id], repeat.total), on: n === 0, unit: '%' })) }] : []),
+];
 const seo = pageSeo({ title: t('ai.title'), description: t('seo.ai.desc', { questions: questions.length, ais: ais.length, total, n: split[2] }), path: '/ai/', image: '/og/ai.png' });
 ---
 <Base seo={seo} bodyClass="plain">
   <TopBar />
-  <main id="main" class="sheet diff">
-    <h1>{t('ai.title')}</h1>
-    <p class="lead" set:html={rich('ai.lead', { questions: questions.length, ais: ais.length, total, n: split[2] })} />
-    <div class="splits" role="img" aria-label={t('ai.split', { all: split[0], two: split[1], none: split[2] })}>
-      {[2, 1, 0].flatMap((k) => Array.from({ length: split[k] }, () => <i class={`k${k + 1}`}></i>))}
+  <main id="main" class="ai" data-first={best.slug}>
+    <div class="ai-head">
+      <h1>{t('ai.title')}</h1>
+      <p class="lead" set:html={rich('ai.lead', { total, n: split[2] })} />
+      <p class="from">{t('from.source')} {t('from.week', { week: day(week, false) })}</p>
     </div>
-    <p class="key"><i class="k3"></i>{t('ai.key.3', { n: split[2] })}<i class="k2"></i>{t('ai.key.2', { n: split[1] })}<i class="k1"></i>{t('ai.key.1', { n: split[0] })}</p>
-    <details class="srcs"><summary>{t('ai.src', { week: day(week), n: questions.length * 3 })}<Icon name="next" size={20} /></summary>
-      <ul>{questions.map((q) => <li><span>{q.texts[0]}</span>{TONGUES.map((l, n) => <a href={q.from[n]} target="_blank" rel="noopener">{t('ai.sample', { tongue: l.tongue })}</a>)}</li>)}</ul>
-    </details>
-    <button type="button" class="second" data-share="/ai/" data-title={t('ai.title')}><Icon name="send" /><span>{t('share.page')}</span></button>
-    {repeat && (
-      <section aria-labelledby="again-h">
-        <h2 id="again-h">{t('ai.again')}</h2>
-        {repeat.ko >= 2 * Math.max(repeat.jp, repeat.us) && <p class="finding">{t('ai.again.find')}</p>}
-        <p>{t('ai.again.why', { week: day(repeat.week, false), gap, all: total, total: repeat.total })}</p>
-        <div class="again">{again.map(([id, key, n]) => <p class={`bar bar-${id}`}><span>{t(key)}</span><i style={`--p:${Math.round((n / repeat.total) * 100)}%`}></i><b>{n}<small>/{repeat.total}</small></b></p>)}</div>
-        <details class="srcs"><summary>{t('ai.again.src', { week: day(repeat.week), n: retold.length })}<Icon name="next" size={20} /></summary>
-          <ul>{retold.map((q) => <li><span>{q.texts[0]}</span><a href={q.from[0]} target="_blank" rel="noopener">{t('ai.sample', { tongue: '한국어' })}</a></li>)}</ul>
-        </details>
-      </section>
-    )}
-    <section aria-labelledby="who-h">
-      <h2 id="who-h">{t('ai.who')}</h2>
-      {wide.gap > 0 && <p>{every && `${t('ai.who.every')} `}{t('ai.who.find', { ai: wide.a.ai, tongue: TONGUES[wide.n].tongue, country: TONGUES[wide.n].country, n: wide.a.home[wide.n], total: wide.a.of[wide.n], koN: wide.a.home[0], koTotal: wide.a.of[0] })}</p>}
-      <ul class="who">
-        {ais.map((a) => (
-          <li><h3>{a.ai}</h3>
-            {TONGUES.map((l, n) => <p class={`bar bar-${l.id}`}><span>{t('ai.who.row', { tongue: l.tongue, country: l.country })}</span><i style={`--p:${Math.round((a.home[n] / a.of[n]) * 100)}%`}></i><b>{a.home[n]}<small>/{a.of[n]}</small></b></p>)}
-          </li>
-        ))}
-      </ul>
+    <Views views={[{ id: 'v-answers', name: t('view.answers') }, { id: 'v-asks', name: t('view.asks', { n: questions.length }) }, { id: 'v-counts', name: t('view.counts') }]} label={t('view.label')} />
+    <section class="ai-board view" id="v-asks" data-panel="v-asks" aria-label={t('view.asks', { n: questions.length })}>
+      <ul>{asks.map((q) => (
+        <li><a class="tile" href={`#${q.slug}`} data-q={q.slug} style={`--line:${q.item.color};--tint:${q.item.tint};--len:${[...q.short].reduce((n, c) => n + (c === ' ' ? 0.35 : 0.9), 0).toFixed(2)}`}>
+          <span class="tile-img"><Image src={imageOf[q.item.slug]} alt="" width={240} height={240} quality={80} loading="eager" /></span><span class="tile-ko">{q.short}</span>
+        </a></li>
+      ))}</ul>
     </section>
-    <section aria-labelledby="q-h">
-      <h2 id="q-h">{t('ai.each', { n: questions.length })}</h2>
-      {questions.map((q, i) => {
-        const pair = itemsOf(q.item), item = pair[0];
-        return (
-          <details class="group ask" id={q.slug} style={`--line:${item.color};--tint:${item.tint}`} open={i === 0}>
-            <summary><Image src={imageOf[item.slug]} alt="" width={96} height={96} quality={78} loading="lazy" /><span class="group-name">{q.texts[0]}</span><span class="splits" role="img" aria-label={t('ai.split', { all: q.rows.filter((r) => r.kinds === 1).length, two: q.rows.filter((r) => r.kinds === 2).length, none: q.rows.filter((r) => r.kinds === 3).length })}>{[...q.rows].sort((a, b) => b.kinds - a.kinds).map((r) => <i class={`k${r.kinds}`}></i>)}</span><Icon name="next" size={20} /></summary>
-            <ul class="table">
-              <li class="ask-langs">{TONGUES.map((l, n) => <p class="cell"><a class="cell-from" href={q.from[n]} target="_blank" rel="noopener" aria-label={t('ai.answers', { tongue: l.tongue })}>{l.tongue}</a>{n > 0 && <span lang={l.lang}>{q.texts[n]}</span>}</p>)}</li>
-              {q.rows.map((r) => (
-                <li>
-                  <p class="table-item"><span>{r.ai}</span></p>
-                  {r.cells.map((c) => <div class="cell"><b class="cell-name">{c.ko}</b>{c.place && <span>{c.place}</span>}</div>)}
-                </li>
-              ))}
-            </ul>
-            <p class="more-link links">{pair.map((i) => <a href={i.href}>{t('product.all', { country: books[i.country].name, item: i.name })}</a>)}</p>
-          </details>
-        );
-      })}
+    <section class="ai-answers view on" id="v-answers" data-panel="v-answers" style={`--tint:${asks.find((q) => q.slug === best.slug).item.tint}`} aria-label={t('view.answers')}>
+      <div class="ai-nav" data-ask-nav hidden><button type="button" data-step="-1" aria-label={t('ai.prev')}><Icon name="back" size={22} /></button><button type="button" data-step="1" aria-label={t('ai.next')}><Icon name="next" size={22} /></button></div>
+      {asks.map((q) => (
+        <article class:list={['answer', q.slug === best.slug && 'on']} id={q.slug} data-answer={q.slug} style={`--line:${q.item.color};--tint:${q.item.tint}`} aria-labelledby={`${q.slug}-h`}>
+          <header>
+            <Image src={imageOf[q.item.slug]} alt="" width={160} height={160} quality={80} loading="lazy" />
+            <h2 id={`${q.slug}-h`} tabindex="-1">{q.texts[0]}</h2>
+            <p class="answer-items">{q.items.map((i) => <a href={i.href}><Flag code={i.country === 'jp' ? 'JP' : 'US'} size={20} /><span set:html={rich('ai.item', { country: books[i.country].name, item: i.name })} /></a>)}</p>
+          </header>
+          <table role="table">
+            <thead role="rowgroup"><tr role="row"><td role="cell"></td>{TONGUES.map((l, n) => <th scope="col" role="columnheader"><a href={q.from[n]} target="_blank" rel="noopener" aria-label={t('ai.answers', { tongue: l.tongue })}><Flag code={l.code} size={28} /><span>{l.tongue}</span><Icon name="out" size={16} /></a></th>)}</tr></thead>
+            <tbody role="rowgroup">{q.rows.map((r) => { const [name, more] = shortOf(r.ai); return (
+              <tr role="row"><th scope="row" role="rowheader"><AiIcon ai={r.ai} size={32} /><span><b>{name}</b><small>{more}</small></span></th>
+                {r.cells.map((c) => <td role="cell" class:list={[r.cells.filter((x) => x.brand === c.brand).length > 1 && 'same', [...c.ko].length > 12 ? 'long' : [...c.ko].length > 8 && 'mid-len']}><Flag code={c.from} label={c.place ?? t('ai.unknown')} size={28} /><span>{c.ko}</span></td>)}</tr>
+            ); })}</tbody>
+          </table>
+        </article>
+      ))}
+      <p class="ai-key"><span><Flag code="KR" size={20} /><Flag code="JP" size={20} /><Flag code="US" size={20} />{t('ai.key.flag')}</span><span><i></i>{t('ai.key.same')}</span></p>
     </section>
-    <section>
-      <h2>{t('diff.how')}</h2>
-      <ul class="notes">{[1, 2, 3, 4].map((n) => <li>{t(`ai.how.${n}`, { week: day(week) })}</li>)}<li>{t('ai.how.5', { questions: questions.length, ais: ais.length, asked, left: asked - total })}</li></ul>
-      <p class="more-link"><a href="/diff/">{t('diff.title')}</a></p>
+    <section class="ai-counts view" id="v-counts" data-panel="v-counts" aria-label={t('view.counts')}>
+      {cards.map((c) => (
+        <div class="count-card"><h2>{c.title}</h2>
+          <ul>{c.rows.map((r) => <li class={r.on ? 'on' : undefined} style={`--p:${r.p}%`}>{r.shape ? <svg viewBox="0 0 48 16" width="42" height="14" aria-hidden="true" set:html={r.shape} /> : <Flag code={r.flag.code} size={28} />}<span>{r.text}</span><i></i><b>{r.n}<small>{r.unit}</small></b></li>)}</ul>
+        </div>
+      ))}
+      <div class="count-more">
+        <Fold id="n-byai" title={t('ai.by')}>
+          <p class="rates-say">{t('ai.home')}</p>
+          <div class="ai-rates"><p><span></span>{TONGUES.map((l) => <span><Flag code={l.code} size={28} />{t('ai.home.row', { country: l.country })}</span>)}</p>
+            {ais.map((a) => { const [name, more] = shortOf(a.ai); return <p><span><AiIcon ai={a.ai} size={32} /><span><b>{name}</b> <small>{more}</small></span></span>{TONGUES.map((l, n) => <span style={`--p:${pct(a.home[n], a.of[n])}%`}><b>{pct(a.home[n], a.of[n])}<small>%</small></b><small>{t('ai.of', { of: a.of[n], n: a.home[n] })}</small></span>)}</p>; })}</div>
+        </Fold>
+        <Fold id="n-how" title={t('diff.how')}><ul class="notes" data-pages>{repeat && <li>{t('ai.again.why', { week: day(repeat.week, false), gap, all: total, total: repeat.total })}</li>}{[1, 2, 3, 4].map((n) => <li>{t(`ai.how.${n}`, { week: day(week) })}</li>)}<li>{t('ai.how.5', { questions: questions.length, ais: ais.length, asked, left: asked - total })}</li></ul></Fold>
+        <button type="button" class="fold" data-share="/ai/" data-title={t('ai.title')}><span>{t('share.page')}</span><Icon name="send" size={20} /></button>
+      </div>
     </section>
   </main>
-  <script>
-    // 주소 끝에 질문 이름이 있으면 그 질문을 펴 놓는다.
-    const go = () => { const el = location.hash && document.getElementById(location.hash.slice(1)); if (el instanceof HTMLDetailsElement) { el.open = true; el.scrollIntoView(); } };
-    addEventListener('hashchange', go); go();
-  </script>
+  <script>import '../scripts/ai.js';</script>
 </Base>

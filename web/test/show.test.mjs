@@ -22,12 +22,12 @@ test('같은 브랜드도 품목이 다르면 따로 담기고 따로 빠진다'
   list.toggle(cheese); assert.equal(list.has(ice), true); assert.equal(list.read().length, 1);
 });
 test('직원의 답은 담은 것에만 남는다', () => {
-  list.note({ country: 'us', slug: 'icecream', local: 'Tillamook' }, '없어요');
-  assert.equal(list.read()[0].reply, '없어요');
-  list.note({ country: 'us', slug: 'beer', local: 'x' }, '있어요');
+  list.note({ country: 'us', slug: 'icecream', local: 'Tillamook' }, '없습니다');
+  assert.equal(list.read()[0].reply, '없습니다');
+  list.note({ country: 'us', slug: 'beer', local: 'x' }, '있습니다');
   assert.equal(list.read().length, 1);
 });
-test('없어요 다음에 보여줄 것은 같은 품목의 다른 제품뿐이고 순위가 앞선다', () => {
+test('없습니다 다음에 보여줄 것은 같은 품목의 다른 제품뿐이고 순위가 앞선다', () => {
   const p = (rank, local) => ({ rank, local, ko: local, kind: 'product', noun: 'n', href: '/' });
   const item = { country: 'jp', slug: 's', color: '#000', products: [p(1, 'a'), p(2, 'b'), p(null, 'c')] };
   const next = JSON.parse(showAttrs(item, item.products[0])['data-next']);
@@ -59,8 +59,8 @@ test('쓰임표: 품목이 있고, 한 제품을 두 쓰임에 넣지 않는다'
   assert.equal(useOf('cleaning', '처음 보는 것'), null);
   assert.equal(useOf('suncare', '아무거나'), '');
 });
-test('1위의 쓰임이 갈리면 까닭을 한 문장으로 적는다', () => {
-  assert.equal(mixedText('cleaning', [['한국어', '자연퐁 스팀워시'], ['일본어', '어택 항균 EX 세탁세제'], ['영어', '타이드 프리 앤 젠틀 액체 세탁세제']]), '한국어는 주방세제, 일본어와 영어는 빨래 세제예요.');
+test('1위의 쓰임이 갈리면 까닭을 한 줄로 적는다', () => {
+  assert.equal(mixedText('cleaning', [['한국어', '자연퐁 스팀워시'], ['일본어', '어택 항균 EX 세탁세제'], ['영어', '타이드 프리 앤 젠틀 액체 세탁세제']]), '한국어는 주방세제, 일본어와 영어는 빨래 세제');
   assert.equal(mixedText('suncare', [['한국어', 'a'], ['일본어', 'b']]), null);
 });
 test('측정 주가 바뀌면 1위가 달라진 품목만 남긴다', () => {

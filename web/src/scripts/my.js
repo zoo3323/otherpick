@@ -2,6 +2,7 @@ import { t } from '../lib/copy-ui.js';
 import { send, refreshList } from './app.js';
 import { knownCard, showOf } from './known.js';
 import { has, toggle } from './list.js';
+import { openTab } from './tabs.js';
 
 const data = JSON.parse(document.querySelector('#my-data').textContent), $ = (s) => document.querySelector(s), chips = [...document.querySelectorAll('[data-chip]')];
 const asked = new URLSearchParams(location.search);
@@ -28,8 +29,8 @@ function draw() {
   $('[data-mine-say]').textContent = t(hit === 0 ? 'my.none' : hit === list.length ? 'my.all' : 'my.some', { total: list.length, n: hit, tongue });
   $('[data-mine-note]').textContent = [other && t('my.brand', { n: other }), seen && t('my.seen', { n: seen, tongue })].filter(Boolean).join(' ');
   for (const li of document.querySelectorAll('.my-group [data-slug]')) { li.toggleAttribute('data-away', !leads[li.dataset.slug]); if (leads[li.dataset.slug]) li.querySelector('p span').textContent = leads[li.dataset.slug].name; }
-  $('[data-mine-dots]').replaceChildren(...[...list].sort((a, b) => !a.hit - !b.hit).map((k) => { const i = document.createElement('i'); i.className = k.hit ? 'on' : ''; i.style.setProperty('--line', leads[k.slug].line); return i; }));
   $('[data-mine-cards]').replaceChildren(...[...list].reverse().map((k) => knownCard(k, leads[k.slug], country)));
+  if (list.length) $('[data-mine-from]').textContent = t('known.from', { week: leads[list[0].slug].week });
   history.replaceState(null, '', address());
   saveLabel(); find(); more();
 }
@@ -42,19 +43,20 @@ function find() {
     for (const c of chipsIn) c.hidden = !!q && !all && !flat(c.textContent).includes(q);
     li.hidden = li.hasAttribute('data-away') || chipsIn.every((c) => c.hidden);
   }
-  let left = 0;
-  for (const g of document.querySelectorAll('.my-group')) { const n = g.querySelectorAll('[data-slug]:not([hidden])').length; g.hidden = !n; left += n; }
-  $('[data-mine-nofind]').hidden = left > 0;
+  // 찾은 것이 없는 묶음은 탭도 감추고, 보던 묶음이 비면 찾은 묶음을 연다
+  const left = [...document.querySelectorAll('.my-group')].filter((g) => { const any = !!g.querySelector('[data-slug]:not([hidden])'); document.querySelector(`[data-tab="${g.dataset.panel}"]`).hidden = !any; return any; });
+  if (left.length && !left.some((g) => g.classList.contains('on'))) openTab(left[0].dataset.panel);
+  $('[data-panels]').hidden = !left.length; $('[data-mine-nofind]').hidden = left.length > 0;
 }
 $('[data-mine-find]').addEventListener('input', find);
-/* 결과가 화면 위로 지나가 있으면 아래에 돌아가는 단추를 띄운다 */
-let away = false;
-function more() { const b = $('[data-mine-more]'), n = rows().length; b.hidden = !n || !away; b.textContent = t('my.more', { n }); }
-new IntersectionObserver(([e]) => { away = !e.isIntersecting && e.boundingClientRect.bottom < 90; more(); }, { rootMargin: '-80px 0px 0px 0px' }).observe($('[data-mine]'));
-$('[data-mine-more]').addEventListener('click', () => { $('[data-mine]').scrollIntoView(); $('[data-mine-say]').focus({ preventScroll: true }); });
+/* 좁은 화면에서는 고르는 면과 결과 면을 번갈아 보여준다. 넓은 화면에서는 나란히 있다 */
+const page = $('.my'), view = (name) => { page.dataset.view = name; };
+function more() { const n = rows().length; $('[data-mine-more]').hidden = !n; $('[data-mine-more]').textContent = t('my.more', { n }); if (!n) view('pick'); }
+$('[data-mine-more]').addEventListener('click', () => { view('result'); $('[data-mine-say]').focus({ preventScroll: true }); });
+$('[data-mine-back]').addEventListener('click', () => { view('pick'); $('[data-mine-find]').focus({ preventScroll: true }); });
 for (const c of chips) c.addEventListener('click', () => { const id = c.dataset.chip; picked = picked.includes(id) ? picked.filter((x) => x !== id) : [...picked, id]; draw(); });
 for (const b of document.querySelectorAll('[data-in]')) b.addEventListener('click', () => { country = b.dataset.in; draw(); });
-$('[data-mine-clear]').addEventListener('click', () => { picked = []; draw(); $('#pick-h').scrollIntoView(); });
+$('[data-mine-clear]').addEventListener('click', () => { picked = []; draw(); });
 $('[data-mine-send]').addEventListener('click', (e) => send(e.currentTarget, { title: document.title, text: $('[data-mine-say]').textContent, url: new URL(address(), location.origin).href }));
 $('[data-mine-save]').addEventListener('click', (e) => {
   const ok = picks().filter((p) => !has(p)).every((p) => toggle(p).ok);
@@ -63,3 +65,4 @@ $('[data-mine-save]').addEventListener('click', (e) => {
 });
 addEventListener('pageshow', saveLabel);
 draw();
+view(rows().length ? 'result' : 'pick'); // 받은 주소로 들어오면 결과부터 보인다

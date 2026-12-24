@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "prep": "npm run data && npm run fonts && npm run og",
-    "data": "node scripts/build-data.mjs && node scripts/build-same.mjs",
+    "data": "node scripts/build-data.mjs && node scripts/build-same.mjs && node scripts/build-shelf.mjs && node scripts/read-samples.mjs --data",
     "fonts": "node scripts/build-fonts.mjs",
     "og": "node scripts/build-og.mjs",
     "dev": "astro dev",

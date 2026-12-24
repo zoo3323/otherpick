@@ -6,7 +6,6 @@ import { t, rich } from '../lib/copy.js';
 import '../styles/global.css';
 const { seo, line, tint, book = null, bodyClass = '' } = Astro.props;
 const shown = book ? [book] : Object.values(books);
-const indexes = shown.map((b) => `${t(`index.${b.id}`)} ${b.edition.label}`).join(', ');
 ---
 <!doctype html>
 <html lang="ko" data-version={version}>
@@ -16,6 +15,7 @@ const indexes = shown.map((b) => `${t(`index.${b.id}`)} ${b.edition.label}`).joi
     <Seo {...seo} />
     <link rel="preload" href="/fonts/pretendard-800.woff2" as="font" type="font/woff2" crossorigin />
     {book && <link rel="preload" href={book.lang === 'ja' ? '/fonts/sign-ja.woff2' : '/fonts/sign-en.woff2'} as="font" type="font/woff2" crossorigin />}
+    <script is:inline>document.documentElement.classList.add('js');</script>
     <slot name="head" />
   </head>
   <body class={bodyClass} style={line ? `--line:${line};--tint:${tint}` : undefined}>
@@ -23,8 +23,8 @@ const indexes = shown.map((b) => `${t(`index.${b.id}`)} ${b.edition.label}`).joi
     <p class="notice" role="status" data-notice data-weeks={shown.map((b) => b.edition.week).filter(Boolean).sort()[0]} hidden></p>
     <slot />
     <footer class="foot">
-      <p>{t('foot.1', { tongues: shown.map((b) => b.tongue).join('와 ') })}</p>
-      <p><span set:html={rich('foot.2', { indexes })} /> <a href="/my/">{t('foot.my')}</a> <a href="/ai/">{t('foot.ai')}</a> <a href="/diff/">{t('foot.diff')}</a> <a href="/about/">{t('foot.how')}</a> <a href="https://github.com/zoo3323/otherpick" target="_blank" rel="noopener">{t('foot.code')}</a></p>
+      <p><span set:html={rich('foot.2')} />, {t('foot.1')}, {t('foot.pic')}</p>
+      <nav aria-label={t('foot.label')}><a href="/my/">{t('foot.my')}</a><a href="/diff/">{t('foot.diff')}</a><a href="/ai/">{t('foot.ai')}</a><a href="/about/">{t('foot.how')}</a><a href="https://github.com/zoo3323/otherpick" target="_blank" rel="noopener">{t('foot.code')}</a></nav>
     </footer>
     <ShowDialog />
     <script>

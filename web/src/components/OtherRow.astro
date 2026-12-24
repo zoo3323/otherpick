@@ -1,30 +1,29 @@
 ---
-// 글 부분을 눌러도 직원에게 보여주는 화면이 열린다. 키보드와 화면 읽기는 아래 "보여주기" 단추를 쓴다.
+// 추천 제품 한 줄. 글 부분을 눌러도 직원에게 보여주는 화면이 열린다. 키보드와 화면 읽기는 "보여주기" 단추를 쓴다.
 import LocalName from './LocalName.astro';
-import Votes from './Votes.astro';
 import Icon from './Icon.astro';
 import Sign from './Sign.astro';
-import { photoUrl } from '../lib/name.js';
 import { showAttrs } from '../lib/show.js';
-import { t } from '../lib/copy.js';
-const { item, p, top } = Astro.props;
+import { rich, t } from '../lib/copy.js';
+// votes: { ais, total, by } 질문 화면에서는 그 질문의 수를 넘겨받는다
+const { item, p, top = null, votes = p.ais ? { ais: p.ais, total: p.aisTotal, href: p.asked } : null } = Astro.props;
 const d = showAttrs(item, p);
 ---
-<li id={p.rank ? `p${p.rank}` : undefined} class:list={[p.rank && 'ranked']}>
-  {p.rank && <span class="num">{t('route.place', { rank: p.rank })}</span>}
+<li id={p.rank ? `p${p.rank}` : undefined} class:list={['goods', p.rank && top && 'ranked']}>
+  {p.rank && top && <b class="num">{t('route.place', { rank: p.rank })}</b>}
   <div class="row" data-show {...d}>
     <LocalName name={p.local} lang={item.lang} class="mid" />
-    {p.ko && <p class="ko"><a href={p.href}>{p.ko}</a></p>}
-    {p.what && <p class="what">{p.what}</p>}
-    {p.shelf.text !== top.shelf.text && <Sign shelf={p.shelf} lang={item.lang} />}
+    <p class="ko">{p.ko && <a href={p.href}>{p.ko}</a>}{p.what && <small>{p.what}</small>}</p>
+    {top && p.shelf.text !== top.shelf.text && <Sign shelf={p.shelf} lang={item.lang} />}
     {(p.korean || p.korea) && <p class="korean">{p.korean ?? p.korea}</p>}
-    {p.note && <p class="note"><Icon name="alert" size={20} />{p.note}</p>}
-    {p.ais && <Votes ais={p.ais} total={p.aisTotal} question={p.questionKo} href={p.asked} from={p.askedFrom} />}
+    {p.note && <p class="note"><Icon name="alert" size={18} />{p.note}</p>}
+    <p class="proof">
+      {votes && <><span class="dots" aria-hidden="true">{Array.from({ length: votes.total }, (_, i) => <i class={i < votes.ais ? 'on' : ''}></i>)}</span><a href={votes.href} title={votes.by?.length ? t('votes.by', { names: votes.by.join(', ') }) : undefined} set:html={rich('votes.short', votes)} /></>}
+      {p.from && <a href={p.from} target="_blank" rel="noopener" aria-label={t(p.kind === 'brand' ? 'from.brand' : 'from.product')}>GenRank</a>}
+    </p>
   </div>
-  {p.from && <p class="from"><a href={p.from} target="_blank" rel="noopener">{t(p.kind === 'brand' ? 'from.brand' : 'from.product')}</a></p>}
   <div class="other-acts">
-    <button type="button" class="small dark" data-show {...d}><Icon name="show" size={20} />{t('row.show')}</button>
+    <button type="button" class="small dark" data-show {...d}><Icon name="show" size={20} /><span>{t('row.show')}</span></button>
     <button type="button" class="small" data-save {...d} aria-pressed="false"><Icon name="bag" size={20} /><span>{t('list.save')}</span></button>
-    <a class="small" href={photoUrl(p.local)} target="_blank" rel="noopener" aria-label={t('row.photoOf', { name: p.ko || p.local })}><Icon name="photo" size={20} />{t('row.photo')}</a>
   </div>
 </li>

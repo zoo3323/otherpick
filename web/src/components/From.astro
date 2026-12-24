@@ -7,4 +7,4 @@ const { links, class: cls = '' } = Astro.props;
 const weeks = [...new Set(links.map((l) => l.week))];
 const groups = weeks.map((w) => ({ week: w, links: links.filter((l) => l.week === w) }));
 ---
-<p class:list={['from', cls]}>{t('from.source')} {groups.map((g, i) => <>{i > 0 && ', '}{g.links.map((l, j) => <>{j > 0 && ', '}<a href={l.href} target="_blank" rel="noopener" data-from={l.id}>{l.text}</a></>)}{g.week && <> <span class="nb">{t('from.week', { week: day(g.week) })}</span></>}</>)}</p>
+<p class:list={['from', cls]}>{t('from.source')} {groups.map((g, i) => <>{i > 0 && ', '}{g.links.map((l, j) => <>{j > 0 && ', '}<a href={l.href} target="_blank" rel="noopener" data-from={l.id}>{l.text}</a></>)}{g.week && <> <span class="nb">{t('from.week', { week: day(g.week, false) })}</span></>}</>)}</p>

@@ -41,7 +41,9 @@ for (const ch of cfg.chapters) {
     const buf = Buffer.alloc(side * side * 3), M = 34; // 그림자가 이어지는 폭
     for (let y = 0; y < side; y++) for (let x = 0; x < side; x++) {
       const X = left + x, Y = top + y, o = (y * side + x) * 3;
-      const inside = X >= 0 && Y >= 0 && X < W && Y < H;
+      // 옆 칸 물건이 끼어들면 그 자리는 바탕으로 덮는다.
+      const own = X >= c.x0 && X <= c.x1 && Y >= c.y0 && Y <= c.y1, theirs = !own && cells.some((o, k) => k !== n && X >= o.x0 - 14 && X <= o.x1 + 14 && Y >= o.y0 - 14 && Y <= o.y1 + 14);
+      const inside = X >= 0 && Y >= 0 && X < W && Y < H && !theirs;
       // 물건에서 멀어질수록 바탕색으로 넘어가 옆 칸 물건이 들어오지 않게 한다.
       const d = Math.max(c.x0 - X, X - c.x1, c.y0 - Y, Y - c.y1, 0); let keep = inside ? Math.max(0, Math.min(1, (M - d) / (M * 0.6))) : 0;
       const off = inside ? Math.hypot(...[0, 1, 2].map((k) => data[(Y * W + X) * 3 + k] - near[k])) : 0, s = Math.max(0, Math.min(1, (off - 5) / 11));
