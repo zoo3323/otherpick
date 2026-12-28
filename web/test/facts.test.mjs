@@ -13,4 +13,4 @@ test('한국어 1~3위와 일본어 1~3위가 겹치는 수가 README 와 같다
   const o = overlap('jp');
   assert.match(readme, new RegExp(`한국어로 물은 1~3위 ${o.asked}개 중 일본어 1~3위에도 있는 같은 제품 \\| \\*\\*${o.same.length}개\\*\\* \\(브랜드까지 넓혀도 ${o.near}개\\)`));
 });
-test('README 는 앞부분만 읽어도 다 보이게 7,000자를 넘지 않는다', () => assert.ok(readme.length <= 7000, `${readme.length}자`));
+test('README 는 앞부분만 읽어도 다 보이게 5,000자를 넘지 않는다', () => assert.ok(readme.length <= 5000, `${readme.length}자`));

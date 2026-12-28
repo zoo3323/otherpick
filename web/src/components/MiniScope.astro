@@ -16,6 +16,8 @@ const list = await Promise.all(samplesOf(book.id).map(async (s) => {
 }));
 // 처음에는 추천 제품이 가장 많이 잡힌 사진
 const on = list.reduce((best, s, n) => (s.hits.length > list[best].hits.length ? n : best), 0), first = list[on], top = first.hits[0];
+/** 사진 위 이름표와 같은 내용을 글로. 그림이 aria-hidden 이라 화면낭독기는 이 글로 읽는다. */
+const said = (s) => t('home.scope.said', { n: s.hits.length, list: s.hits.map((h) => `${h.ko}${h.power ? ` ${t('scope.power')} ${h.power}` : ''}`).join(', ') });
 const at = `${((top.box.x + top.box.w / 2) * 100).toFixed(1)}% ${((top.box.y + top.box.h / 2) * 100).toFixed(1)}%`;
 ---
 <div class="mini-scope" data-mini-scope>
@@ -23,11 +25,12 @@ const at = `${((top.box.x + top.box.w / 2) * 100).toFixed(1)}% ${((top.box.y + t
     <img src={first.src} alt="" style={`object-position:${at}`} fetchpriority="high" />
     <canvas data-base></canvas><canvas data-hud></canvas><div class="tags" data-tags></div>
   </a>
+  <p class="sr" data-mini-said>{said(first)}</p>
   <p class="credit">
     <span>{t('from.source')} <span data-mini-srcs>{first.srcs.map((s, n) => <>{n > 0 && ', '}<a href={s.href} target="_blank" rel="noopener">{s.name}</a></>)}</span>, {t('from.week', { week: day(book.edition.week, false) })}</span>
     <a href={first.page} rel="noopener" data-mini-credit>{first.credit}</a>
   </p>
 </div>
 <SamplePicks country={book.id} attr="data-mini" on={on} />
-<script is:inline type="application/json" id="mini-scope" set:html={JSON.stringify({ on, list, label: t('scope.power') }).replace(/</g, '\\u003c')} />
+<script is:inline type="application/json" id="mini-scope" set:html={JSON.stringify({ on, list: list.map((s) => ({ ...s, said: said(s) })), label: t('scope.power') }).replace(/</g, '\\u003c')} />
 <script>import '../scripts/mini-scope.js';</script>

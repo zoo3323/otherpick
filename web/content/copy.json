@@ -213,6 +213,7 @@
   "scope.label": "진열대 측정기",
   "scope.sound": "소리와 진동",
   "scope.lost": "방금 잰 진열대로 다시 비추기",
+  "home.scope.said": "이 진열대에서 찾은 추천 제품 {n}개: {list}",
   "home.scope.real": "실제 {place} 진열대, 사진 {by}, {license}",
   "foot.label": "다른 화면",
   "votes.short": "AI {total}개 중 **{ais}개**",

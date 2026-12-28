@@ -2,7 +2,7 @@
 import { createStage } from './stage.js';
 import { playDemo, tagOf } from './demo.js';
 
-const root = document.querySelector('[data-mini-scope]'), stageBox = root.querySelector('[data-mini-stage]'), credit = root.querySelector('[data-mini-credit]'), srcs = root.querySelector('[data-mini-srcs]'), { on: first, list, label } = JSON.parse(document.querySelector('#mini-scope').textContent);
+const root = document.querySelector('[data-mini-scope]'), stageBox = root.querySelector('[data-mini-stage]'), credit = root.querySelector('[data-mini-credit]'), srcs = root.querySelector('[data-mini-srcs]'), said = root.querySelector('[data-mini-said]'), { on: first, list, label } = JSON.parse(document.querySelector('#mini-scope').textContent);
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, picks = [...document.querySelectorAll('[data-mini]')], links = document.querySelectorAll('[data-mini-go]');
 const photos = new Map();
 const load = (n) => { if (!photos.has(n)) photos.set(n, (async () => { const img = new Image(); img.src = list[n].src; await img.decode(); const c = Object.assign(document.createElement('canvas'), { width: img.naturalWidth, height: img.naturalHeight }); c.getContext('2d').drawImage(img, 0, 0); return c; })()); return photos.get(n); };
@@ -18,6 +18,7 @@ async function pick(n) {
   now = n;
   for (const b of picks) b.setAttribute('aria-pressed', String(Number(b.dataset.mini) === n));
   for (const a of links) a.hash = `#sample-${n + 1}`;
+  said.textContent = list[n].said;
   credit.textContent = list[n].credit; credit.href = list[n].page;
   srcs.replaceChildren(...list[n].srcs.flatMap((s, k) => [k ? ', ' : '', Object.assign(document.createElement('a'), { href: s.href, target: '_blank', rel: 'noopener', textContent: s.name })]));
   try { const c = await load(n); if (now !== n) return; photo = c; play(); } catch { photos.delete(n); }
