@@ -226,6 +226,10 @@ test('한국어 1위는 현지어와 같은 주의 순위를 쓰고, 그 주 순
   assert.deepEqual(same.items[0].koWeeks, [{ week: '2026-11-29', name: '나' }, { week: '2026-12-20', name: '가' }]);
   const late = buildData({ ...base, ko, history, runs: runs('2026-10-04') });
   assert.deepEqual([late.edition.koWeek, late.items[0].koTop], ['2026-12-20', '가 cleansing']);
+  // 한국어 순위가 나중에 처음 생긴 품목은 비워 두고, 다른 품목은 같은 주로 계속 견준다.
+  const young = { ...one, weeks: [{ week_start: '2026-12-20' }], points: one.points.filter((p) => p.week_start === '2026-12-20') };
+  const mixed = buildData({ ...base, ko, history: { items: { ...history.items, [CONFIG.items[0].key]: young } }, runs: runs('2026-11-29') });
+  assert.deepEqual([mixed.edition.koWeek, mixed.items[0].koTop, mixed.items[0].koWeeks, mixed.items[1].koTop], ['2026-11-29', null, [], '나']);
 });
 
 test('답변 560개를 섞어 넣어도 결과가 글자까지 같고 원문은 새지 않는다', () => {

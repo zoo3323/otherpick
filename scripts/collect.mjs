@@ -45,12 +45,13 @@ function twins() {
 }
 
 const jobs = [];
+let cut = false; // 한도 때문에 다 받지 못하고 멈췄는지
 for (const lang of LANGS.filter((l) => l !== 'ko')) {
   fs.mkdirSync(dirOf(lang), { recursive: true });
   const done = received(lang);
   if (ONLY) { if (!done.has(ONLY)) jobs.push({ lang, slugs: [ONLY] }); continue; }
   const questions = await siteQuestions(lang);
-  if (!questions) continue;
+  if (!questions) { cut = true; continue; }
   const slugs = questions.filter((q) => !done.has(q));
   jobs.push({ lang, slugs });
   console.log(`${lang}: 사이트용 질문 ${questions.length}, 받은 것 ${questions.length - slugs.length}, 받을 것 ${slugs.length}`);
@@ -77,10 +78,10 @@ async function each(file, week, keys, get) {
   if (!kept || kept.week !== week) kept = { week, items: {} };
   let n = 0;
   for (const key of keys.filter((k) => !(k in kept.items))) {
-    if (budget <= 0 || (quota.left != null && quota.left <= RESERVE)) { console.log(`멈춤: ${file} 나머지는 다음에 받는다`); break; }
+    if (budget <= 0 || (quota.left != null && quota.left <= RESERVE)) { console.log(`멈춤: ${file} 나머지는 다음에 받는다`); cut = true; break; }
     let r;
     try { r = await get(key); } catch (e) { if (!/^4/.test(e.message)) throw e; r = {}; } // 그 주에 없는 질문
-    if (!r) break;
+    if (!r) { cut = true; break; }
     kept.items[key] = r; budget -= 1; n += 1;
     fs.writeFileSync(file, JSON.stringify(kept)); await sleep(PAUSE);
   }
@@ -97,3 +98,5 @@ if (LANGS.includes('ko') && !ONLY) {
   await each(HISTORY, lastWeek(runs.ko), config.filter((i) => locals[i.slug]).map((i) => i.key), (key) => genrank.history(key, 'ko', 8));
 }
 console.log(JSON.stringify({ 이번에받음: got, 못받음: missing, 사이트용남음: jobs.reduce((n, j) => n + j.slugs.length, 0), 하루남음: quota.left, 달남음: quota.month }));
+// 자동 갱신은 다 받았을 때만 화면 데이터를 바꾼다.
+if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `complete=${!cut && jobs.every((j) => !j.slugs.length)}\n`);

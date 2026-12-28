@@ -50,11 +50,16 @@ export function buildSame(answers, names, slugOf, later = []) {
   return { week, repeat, asked: questions.length * enough.size, ais: [...enough].sort(), questions: kept.sort((a, b) => (a.slug < b.slug ? -1 : 1)), missing: [...missing] };
 }
 
+/** 브랜드를 아직 적지 않은 이름은 다른 브랜드로 세어져 숫자가 틀린다. 같은 주를 견준 전 결과가 있으면 이름을 적을 때까지 그것을 그대로 쓴다. */
+export const settle = (before, data, missing) => (missing.length && before?.week === data.week ? before : data);
+
 if (process.argv[1] && fs.realpathSync(process.argv[1]) === fs.realpathSync(fileURLToPath(import.meta.url))) {
   const load = (l) => { const d = at(`../data/raw/${l}`); return fs.existsSync(d) ? fs.readdirSync(d).filter((f) => /^a_.*\.json$/.test(f)).sort().flatMap((f) => JSON.parse(fs.readFileSync(`${d}/${f}`, 'utf8'))) : []; };
   const slugOf = Object.fromEntries(read('content/items.config.json').items.map((i) => [i.key, i.slug]));
   const korean = Object.values(read('../data/raw/ko/same_week.json', { items: {} }).items).filter((r) => r.question);
-  const { missing, ...data } = buildSame({ ko: korean, ja: load('ja'), en: load('en') }, read('content/same-names.json', {}), slugOf, [...load('ko'), ...Object.values(read('../data/raw/ko/again.json', { items: {} }).items).filter((r) => r.question)]);
+  const { missing, ...made } = buildSame({ ko: korean, ja: load('ja'), en: load('en') }, read('content/same-names.json', {}), slugOf, [...load('ko'), ...Object.values(read('../data/raw/ko/again.json', { items: {} }).items).filter((r) => r.question)]);
+  const data = settle(read('src/data/same.json', null), made, missing);
+  if (data !== made) console.log('정리할 이름이 있어 언어 비교는 전에 만든 것을 그대로 둠');
   fs.writeFileSync(at('src/data/same.json'), JSON.stringify(data, null, 1) + '\n');
   const rows = data.questions.flatMap((q) => q.rows), n = (k) => rows.filter((r) => r.kinds === k).length;
   console.log(`${data.week} 주 같은 질문 ${data.questions.length}개, 물은 답 ${data.asked}번, AI ${data.ais.length}개, 견준 답 ${rows.length}번: 모두 같음 ${n(1)}, 둘만 같음 ${n(2)}, 모두 다름 ${n(3)}`);

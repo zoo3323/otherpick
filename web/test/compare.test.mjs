@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { productId } from '../src/lib/product.js';
-import { buildSame } from '../scripts/build-same.mjs';
+import { buildSame, settle } from '../scripts/build-same.mjs';
 const json = (p) => JSON.parse(readFileSync(new URL('../' + p, import.meta.url), 'utf8'));
 const data = { jp: json('src/data/jp.json'), us: json('src/data/us.json') }, origin = json('content/origin.json');
 
@@ -31,4 +31,12 @@ test('같은 질문 비교: 같은 주의 답만 쓰고, 다시 물은 한국어
   assert.deepEqual([d.week, d.questions.length, d.questions[0].rows[0].kinds, d.missing], ['2026-11-29', 1, 3, []]);
   assert.deepEqual(d.repeat, { week: '2026-12-20', total: 1, ko: 1, jp: 0, us: 0 });
   assert.equal(buildSame({ ...all, ja: [answer('a-ja', '2026-11-22', 'ポッキー')] }, names, { k: 'snacks' }).questions.length, 0);
+});
+
+test('브랜드를 적지 않은 이름이 있으면 같은 주의 전 결과를 그대로 둔다', () => {
+  const before = { week: '2026-11-29', repeat: 1 }, made = { week: '2026-11-29', repeat: 2 };
+  assert.equal(settle(before, made, ['새 이름']), before);
+  assert.equal(settle(before, made, []), made);
+  assert.equal(settle({ week: '2026-10-04' }, made, ['새 이름']), made);
+  assert.equal(settle(null, made, ['새 이름']), made);
 });

@@ -27,22 +27,31 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 24, cache: npm, cache-dependency-path: web/package-lock.json }
-      - uses: actions/cache@v4 # 받은 원본 응답은 저장소에 올리지 않고 여기에만 둔다
+      - uses: actions/cache/restore@v4 # 받은 원본 응답은 저장소에 올리지 않고 여기에만 둔다
         with: { path: data/raw, key: 'raw-${{ github.run_id }}', restore-keys: raw- }
-      - run: node scripts/refresh.mjs
+      - id: fetch
+        run: node scripts/refresh.mjs
         env: { GENRANK_API_KEY: '${{ secrets.GENRANK_API_KEY }}' }
-      - run: npm ci
+      - if: always() # 중간에 멈춰도 받은 것은 남겨 다음 실행이 이어받는다
+        uses: actions/cache/save@v4
+        with: { path: data/raw, key: 'raw-${{ github.run_id }}-${{ github.run_attempt }}' }
+      # 아래는 응답을 다 받았을 때만 한다. 덜 받은 데이터로 화면을 바꾸지 않는다.
+      - if: steps.fetch.outputs.complete == 'true'
+        run: npm ci
         working-directory: web
-      - run: npm run prep | tee -a "$GITHUB_STEP_SUMMARY" # 번역이 빠진 이름과 다시 확인할 손글이 실행 결과 첫 화면에 남는다
+      - if: steps.fetch.outputs.complete == 'true'
+        run: npm run prep | tee -a "$GITHUB_STEP_SUMMARY" # 번역이 빠진 이름과 다시 확인할 손글이 실행 결과 첫 화면에 남는다
         shell: bash
         working-directory: web
-      - run: npm test && npm run build
+      - if: steps.fetch.outputs.complete == 'true'
+        run: npm test && npm run build
         working-directory: web
-      - run: |
+      - if: steps.fetch.outputs.complete == 'true' # 글꼴은 올리지 않는다. 여기에는 진열대 이름표가 없어 글자가 빠진 글꼴이 나온다
+        run: |
           git config user.name 'data-refresh'
           git config user.email 'data-refresh@users.noreply.github.com'
           echo '{"ok":true}' > web/public/status.json
-          git add web/src/data web/public/fonts web/public/og web/public/status.json
+          git add web/src/data web/public/og web/public/status.json
           git diff --cached --quiet || (git commit -m '새 측정으로 데이터 갱신' && git push)
       - if: failure() # 실패하면 전에 받은 순위를 그대로 두고, 화면 맨 위에 그 사실만 알린다
         run: |

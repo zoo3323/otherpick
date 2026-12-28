@@ -338,14 +338,18 @@ export function buildData({ country, config, locals, index, ko, history = null, 
   const edition = buildEdition(latest, index?.meta?.generated_at, country, runs);
   // 언어 차이만 보려고 한국어도 현지어와 같은 주의 순위를 쓴다. 한 품목이라도 그 주 순위가 없으면 모두 최신 순위를 쓴다.
   const mine = config.items.filter((item) => own(locals, item.slug) && korea.get(item.key)?.length);
-  const sameWeek = edition.week && history && mine.every((item) => leadersAt(history.items?.[item.key], edition.week));
-  const koOf = (key) => (sameWeek ? leadersAt(history.items[key], edition.week) : korea.get(key)?.slice(0, 3)) ?? [];
+  // 한국어 순위가 그 주보다 나중에 처음 생긴 품목은 견줄 값이 원래 없던 것이라, 다른 품목의 비교를 막지 않고 비워 둔다.
+  const born = (key) => (history?.items?.[key]?.weeks ?? []).map((w) => w.week_start).sort(cmp)[0] ?? null;
+  const newborn = (key) => Boolean(edition.week && born(key) && cmp(born(key), edition.week) > 0);
+  const old = mine.filter((item) => !newborn(item.key));
+  const sameWeek = edition.week && history && old.length > 0 && old.every((item) => leadersAt(history.items?.[item.key], edition.week));
+  const koOf = (key) => (sameWeek ? leadersAt(history.items?.[key], edition.week) : korea.get(key)?.slice(0, 3)) ?? [];
   const items = config.items
     .filter((item) => own(locals, item.slug))
     .map((item) => buildItem({ ...item, name: locals[item.slug].name ?? item.name }, {
       leaders: here.get(item.key) ?? [],
       results: latest.filter((r) => (r.question.categories ?? []).includes(item.key)),
-      koTop: koOf(item.key)[0]?.name ?? null, koPage: koOf(item.key)[0]?.slug ?? null, koLeaders: koOf(item.key).map((x) => x.name), koWeeks: topsByWeek(history?.items?.[item.key]), names, questionsKo, reasons,
+      koTop: koOf(item.key)[0]?.name ?? null, koPage: koOf(item.key)[0]?.slug ?? null, koLeaders: koOf(item.key).map((x) => x.name), koWeeks: sameWeek && newborn(item.key) ? [] : topsByWeek(history?.items?.[item.key]), names, questionsKo, reasons,
     }))
     .filter((item) => item.products.length);
   const slugs = new Set(items.map((i) => i.slug));
