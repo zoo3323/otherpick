@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/75e1643a-7922-4fef-8916-c1fc9f8570a1
 
 <p align="center"><img src="docs/diagram.jpg" width="820" alt="구조: GenRank.com API로 만든 추천 목록과 진열대 사진에서 읽은 이름을 맞춰, 추천 제품만 색으로 표시하고 직원에게 보여주기와 담아 두기로 이어진다"></p>
 
-- **추천 목록**: 추천은 그 나라 말로 물은 답에서 가져옵니다. 한국어로 물은 1~3위 123개 중 일본어 1~3위에도 있는 같은 제품은 **3개**뿐이고, 같은 AI에 같은 질문을 세 언어로 물은 111번 중 **77번**은 첫 추천 브랜드가 모두 달랐습니다.
+- **추천 목록**: 추천은 그 나라 말로 물은 답에서 가져옵니다. 한국어로 물은 3위 안 123개 중 일본어 3위 안에도 있는 같은 제품은 **3개**뿐이고, 같은 AI에 같은 질문을 세 언어로 물은 111번 중 **77번**은 첫 추천 브랜드가 모두 달랐습니다.
 - **이름 읽기**: 사진을 여러 칸으로 나눠 Gemma 4가 포장의 글자를 읽습니다. 모델에 추천 목록을 주면 진열대에 없는 제품도 있다고 답해서, 모델은 글자만 읽고 맞추기는 코드가 합니다.
 - **맞추기**: 추천 목록(일본 959개, 미국 3,110개)과 대조하고, 크게 잘라 한 번 더 읽어 두 번 모두 같은 제품일 때만 인정합니다.
 - **표시**: 주변은 흑백이 되고 추천 제품만 색이 남습니다. 휴대폰을 움직여도 이름표가 제품을 따라갑니다. 사진은 저장하지 않습니다.
@@ -35,7 +35,7 @@ https://github.com/user-attachments/assets/75e1643a-7922-4fef-8916-c1fc9f8570a1
 
 ## 기술
 
-Astro (미리 만든 HTML 880여 쪽), Cloudflare Pages, Workers AI (Gemma 4), D1, 서비스 워커, GitHub Actions, GenRank.com API v2
+Astro (미리 만든 HTML 880여 쪽), Cloudflare Pages, Workers AI (Gemma 4), D1, 서비스 워커, GenRank.com API v2
 
 - 쓴 GenRank.com API: `/runs`, `/categories`, `/categories/{key}/history`, `/categories/{key}/questions`, `/questions/results`, `/questions/{slug}/results`. [`genrank-api.js`](web/src/lib/genrank-api.js) 한 파일에서 부르고, 응답을 저장해 두었다가 [새 측정 주일 때만](scripts/refresh.mjs) 다시 받습니다.
 - 기획과 확인은 직접 했고, 코드는 Claude로 작성했습니다.
