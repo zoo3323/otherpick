@@ -4,6 +4,7 @@
   "home.lead": "진열대를 비추면 추천 제품만 표시",
   "route.in": "{tongue}로",
   "route.place": "{rank}위",
+  "home.fact": "AI 답 {answers}편 중 포장 색을 알려준 답 **{color}편**",
   "home.stat": "언어만 바꿔도 {total}번 중 **{n}번** 첫 추천이 다름",
   "where.label": "나라 고르기",
   "search.label": "한국에서 쓰던 제품이나 품목 찾기",

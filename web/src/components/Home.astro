@@ -17,6 +17,7 @@ import { shelfRows } from '../lib/shelves.js';
 import { t, rich } from '../lib/copy.js';
 import { knownOf, leadsOf } from '../lib/known.js';
 import aliases from '../../content/aliases.json';
+import facts from '../../content/jp/answer-facts.json';
 const { book } = Astro.props;
 const { items, bySlug } = book, other = otherBook(book), [jp, us] = book.id === 'jp' ? [book, other] : [other, book];
 const chapters = shelfRows(book.chapters);
@@ -76,7 +77,9 @@ const safe = (v) => JSON.stringify(v).replace(/</g, '\\u003c');
       <Three rows={tongues.map(([id, tongue], n) => ({ id, tongue: t('route.in', { tongue }), name: first.cells[n][0], place: first.cells[n][1], here: id === book.id }))} />
       <From links={tongues.map(([id, tongue, week], n) => ({ id, href: first.from[n], text: tongue, week }))} />
       <p class="ways">
-        <a href="/ai/"><span set:html={rich('home.stat', { total: asked, n: split[2] })} /><Icon name="next" size={18} /></a>
+        {book.id === 'jp' /* 세어 본 것은 일본어 답뿐이라 미국 화면에는 언어 비교를 그대로 둔다 */
+          ? <a href="/about/#v-notes"><span set:html={rich('home.fact', { answers: facts.answers, color: facts.color.length })} /><Icon name="next" size={18} /></a>
+          : <a href="/ai/"><span set:html={rich('home.stat', { total: asked, n: split[2] })} /><Icon name="next" size={18} /></a>}
       </p>
     </section>
   </main>
