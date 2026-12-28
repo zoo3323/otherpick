@@ -4,7 +4,7 @@
 
 GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작(0403)이고, 예선을 통과했습니다. ([작품 페이지](https://www.genrank.com/ko-kr/contest/works/dev/0403))
 
-1인 개발 · 2026.12 ~ · 일본 45개, 미국 41개 품목 · 테스트 347개 · **[바로 써 보기](https://otherpick.pages.dev)**
+1인 개발 · 2026.12 ~ · 일본 45개, 미국 41개 품목 · 테스트 348개 · **[바로 써 보기](https://otherpick.pages.dev)**
 
 ## 시연 영상
 
