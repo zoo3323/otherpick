@@ -2,6 +2,19 @@
 
 [README](../README.md)에 줄여 적은 것을 여기에 모았습니다.
 
+## 데이터에서 찾은 것
+
+AI 답 원문을 세어 알게 된 것입니다. 모두 GenRank.com 2026년 11월 29일 주 측정입니다.
+
+| 세어 본 것 | 결과 |
+|---|---|
+| 일본어로 물은 답 882편(질문 158개, AI 6개) 중 포장 색을 알려준 답 | **9편** |
+| 같은 882편 중 매장 안 어디에 있는지 알려준 답 | **6편** |
+| 한국어로 물은 1~3위 123개 중 일본어 1~3위에도 있는 같은 제품 | **3개** (브랜드까지 넓혀도 12개) |
+| 같은 AI에 같은 질문을 세 언어로 물은 111번 중 첫 추천 브랜드가 모두 다른 것 | **77번** |
+
+AI는 무엇을 살지는 말해도 진열대에서 어떻게 알아보는지는 거의 말하지 않습니다. 그래서 그 나라 말로 물은 추천을 진열대 위에 바로 표시합니다. 포장 색을 말한 답의 예는 [진](https://www.genrank.com/ja-jp/q/gins-ja)의 "파란 병"입니다. [세는 코드](../web/scripts/count-answers.mjs), [찾은 답 목록](../web/content/jp/answer-facts.json)(낱말로 뽑고 Claude가 읽어 골랐습니다).
+
 ## 진열대 재기
 
 `/shelf/`(일본)와 `/us/shelf/`(미국)에서 카메라로 진열대를 비추거나 찍어 둔 사진을 고릅니다.
@@ -18,12 +31,38 @@
 - 작은 글자, 세로로 쓴 글자, 멀리서 찍은 사진은 놓칠 수 있습니다. 선반 한두 단만 나오게 가까이 비추는 편이 잘 됩니다.
 - 예시 사진은 실제 매장 사진이고 결과는 같은 방법으로 미리 읽어 두었습니다. 찍은 사람과 이용 조건은 이 문서의 `사진`에 있습니다.
 
-## 화면 규칙
+## 화면
+
+<p><img src="phone-home.webp" width="190" alt="첫 화면"> <img src="phone-scan.webp" width="190" alt="진열대를 잰 화면"> <img src="phone-result.webp" width="190" alt="결과"> <img src="phone-show.webp" width="190" alt="직원에게 보여주는 화면"> <img src="phone-ai.webp" width="190" alt="언어별 답"></p>
 
 - 품목 묶음 다섯 개마다 노선 색이 하나씩 있고, 노란색(`#FFD21F`)은 가장 중요한 버튼과 숫자가 가장 높은 제품에 씁니다. 화면 아이콘으로 이모지를 쓰지 않습니다.
 - 기본은 휴대폰 화면이고 폭 700px, 960px, 1100px부터 넓은 배치로 바뀝니다. 내용이 많으면 탭과 쪽 넘기기로 나눕니다.
 - 일본어는 멀리서도 읽기 쉬운 BIZ UDPGothic, 영어는 도로 표지판 글꼴에서 나온 Overpass입니다.
 - 확인한 크기: 360x640, 390x664, 390x844, 768x1024, 1024x768, 1366x650, 1440x790, 1440x900, 1920x1080. 크롬에서 크기만 바꿔 쟀고 실제 휴대폰에서 잰 것은 아닙니다.
+
+휴대폰 규칙은 [`global.css`](../web/src/styles/global.css)에 있습니다.
+
+```css
+body { min-height: 100dvh; }                                                  /* 주소창이 접혀도 꼭 맞게 */
+.show-card { padding: max(1.25rem, env(safe-area-inset-top)) var(--pad) 0; }  /* 카메라 구멍을 피해서 */
+.huge { font-size: clamp(1.75rem, min(calc(96cqi / var(--len)), calc(66cqi / var(--area))), 4.25rem); }  /* 긴 이름도 안 잘리게 */
+@media (max-height: 500px) and (min-width: 560px) { … }                       /* 옆으로 눕힌 휴대폰 */
+```
+
+## 다시 여는 까닭
+
+- 살 것을 담아 두고 매장에서 하나씩 지웁니다. 담은 뒤 순위가 바뀌면 "담을 때 1위, 지금 3위"처럼 알려 줍니다.
+- 순위는 매주 다시 측정됩니다. 12월 20일 주에는 품목 41개 중 8개의 한국어 1위가 [지난주와 달라졌습니다](https://otherpick.pages.dev/diff/).
+- 한 번 연 화면은 인터넷이 안 되는 매장에서도 열립니다.
+
+## 주소와 출처 링크
+
+883쪽을 미리 만든 HTML로 올립니다. 쪽마다 제목, 설명, 공유 그림이 다릅니다. 순위, 제품, 질문 바로 옆에 그것이 나온 GenRank.com 페이지 링크와 측정 주를 적습니다.
+
+| 이 사이트 | 바로 옆의 GenRank.com 링크 |
+|---|---|
+| 품목 [`/jp/beer/`](https://otherpick.pages.dev/jp/beer/) | [ja-jp/c/products-food-beer](https://www.genrank.com/ja-jp/c/products-food-beer) |
+| 질문 [`/jp/q/gins-ja/`](https://otherpick.pages.dev/jp/q/gins-ja/) | [ja-jp/q/gins-ja](https://www.genrank.com/ja-jp/q/gins-ja) |
 
 ## 다른 기능
 
@@ -143,7 +182,7 @@ if (saved) event.waitUntil(tellWhy(event, e.message === 'timeout' ? 'slow' : 'of
 - 미국 생수와 음료, 아이스크림, 주스: Nielsoncaetanosalmeron, CC BY 4.0, 일부만 자름
 - 미국 탄산음료: Nielsoncaetanosalmeron, CC BY 4.0
 
-README의 휴대폰 그림 가운데 진열대가 보이는 세 장은 술과 음료 사진이 들어 있어 CC BY-SA 2.0을 따릅니다. 공유 그림 `web/public/og/home.png`와 `shelf.png`는 에너지 음료 사진을 고쳐 만들었으므로 CC BY-SA 4.0을 따릅니다.
+이 문서의 휴대폰 그림 가운데 진열대가 보이는 세 장은 술과 음료 사진이 들어 있어 CC BY-SA 2.0을 따릅니다. 공유 그림 `web/public/og/home.png`와 `shelf.png`는 에너지 음료 사진을 고쳐 만들었으므로 CC BY-SA 4.0을 따릅니다.
 
 글꼴은 [Pretendard](https://github.com/orioncactus/pretendard), BIZ UDPGothic, Overpass를 썼습니다. 모두 SIL Open Font License 1.1입니다.
 
