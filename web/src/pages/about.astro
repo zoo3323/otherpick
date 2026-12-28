@@ -7,6 +7,7 @@ import { books } from '../lib/site.js';
 import { pageSeo } from '../lib/seo.js';
 import { t, rich } from '../lib/copy.js';
 import { day } from '../lib/genrank.js';
+import facts from '../../content/jp/answer-facts.json';
 const { jp, us } = books;
 const lines = jp.chapters.map((c) => ({ line: c.color, tint: c.tint }));
 const sample = jp.bySlug.cleansing.products[0];
@@ -39,7 +40,7 @@ const style = (n) => `--line:${lines[n].line};--tint:${lines[n].tint}`;
     </section>
     <section class="view rest" id="v-notes" data-panel="v-notes">
       <h2>{t('about.notes')}</h2>
-      <ul class="notes" data-pages>{[1, 2, 3, 4, 5, 6].map((n) => <li>{t(`about.note.${n}`)}</li>)}{jp.edition.got && <li>{t('about.note.7', { day: day(jp.edition.got) })}</li>}</ul>
+      <ul class="notes" data-pages><li set:html={rich('about.note.0', { answers: facts.answers, color: facts.color.length, place: facts.place.length, week: day(facts.week, false) })} />{[1, 2, 3, 4, 5, 6].map((n) => <li>{t(`about.note.${n}`)}</li>)}{jp.edition.got && <li>{t('about.note.7', { day: day(jp.edition.got) })}</li>}</ul>
     </section>
   </main>
 </Base>

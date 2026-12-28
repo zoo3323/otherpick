@@ -1,0 +1,25 @@
+{
+ "_설명": "일본어로 물은 AI 답 원문을 세어 확인한 것. 낱말로 후보를 뽑고(scripts/count-answers.mjs) Claude가 문장을 하나씩 읽어 골랐다. words 는 답에 적힌 말, ai 는 답한 AI, q 는 GenRank.com 질문 주소(https://www.genrank.com/ja-jp/q/{q}).",
+ "week": "2026-11-29",
+ "questions": 158,
+ "answers": 882,
+ "color": [
+  { "q": "beauty-bath-best-general-ja", "ai": "google/gemini-3.5-flash-lite", "words": "青缶" },
+  { "q": "beauty-bath-best-general-ja", "ai": "serpapi/google-ai-mode", "words": "青缶" },
+  { "q": "face-moisturizers-ja", "ai": "anthropic/claude-haiku-5.5", "words": "青缶" },
+  { "q": "food-condiments-best-dashi", "ai": "google/gemini-3.5-flash-lite", "words": "赤パック" },
+  { "q": "food-spirits-best-gift-ja", "ai": "serpapi/google-ai-mode", "words": "赤いワックス" },
+  { "q": "food-storage-containers-ja", "ai": "yahoo-japan/agent-i", "words": "白い容器" },
+  { "q": "gins-ja", "ai": "google/gemini-3.5-flash-lite", "words": "ブルーのボトル" },
+  { "q": "gins-ja", "ai": "serpapi/google-ai-mode", "words": "青いボトル" },
+  { "q": "niche-fragrance-brands-ja", "ai": "serpapi/google-ai-mode", "words": "赤と白のアイコニックなボトル" }
+ ],
+ "place": [
+  { "q": "baby-food-best-general-3-ja", "ai": "serpapi/google-ai-mode", "words": "冷凍食品売り場" },
+  { "q": "bedding-bed-sheet-brands-ja", "ai": "google/gemini-3.5-flash-lite", "words": "寝具売り場" },
+  { "q": "food-bread-best-sweet-buns", "ai": "anthropic/claude-haiku-5.5", "words": "新商品コーナー" },
+  { "q": "food-energy-drinks-transactional-stamina-fatigue-ja", "ai": "google/gemini-3.5-flash-lite", "words": "パックコーナー" },
+  { "q": "food-energy-drinks-transactional-stamina-fatigue-ja", "ai": "serpapi/google-ai-mode", "words": "棚の下段やレジ横" },
+  { "q": "pens-everyday-writing-ja", "ai": "google/gemini-3.5-flash-lite", "words": "文房具売り場" }
+ ]
+}

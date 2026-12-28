@@ -1,5 +1,6 @@
 // 검색·공유에 쓰는 글과 구조화 데이터. 브라우저 없이 Node에서도 그대로 돈다.
 import { t } from './copy.js';
+import facts from '../../content/jp/answer-facts.json' with { type: 'json' };
 export const SITE_NAME = t('site.name');
 export const THEME_COLOR = '#FFFFFF';
 
@@ -36,6 +37,7 @@ function joinWithin(sentences, max = DESCRIPTION_MAX) {
 export function homeSeo(book) {
   const description = joinWithin([
     t('seo.home.1', { country: book.name, tongue: book.tongue }),
+    book.id === 'jp' && t('seo.home.fact', { tongue: book.tongue, answers: facts.answers, color: facts.color.length }), // 세어 본 것은 일본어 답뿐이다
     t('seo.home.2', { country: book.name, tongue: book.tongue }),
     NOT_A_SURVEY,
   ]);
