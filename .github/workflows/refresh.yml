@@ -51,7 +51,8 @@ jobs:
           git config user.name 'data-refresh'
           git config user.email 'data-refresh@users.noreply.github.com'
           echo '{"ok":true}' > web/public/status.json
-          git add web/src/data web/public/og web/public/status.json
+          git add web/src/data web/public/status.json
+          git diff --cached --quiet -- web/src/data || git add web/public/og # 순위가 그대로면 공유 그림도 그대로 둔다
           git diff --cached --quiet || (git commit -m '새 측정으로 데이터 갱신' && git push)
       - if: failure() # 실패하면 전에 받은 순위를 그대로 두고, 화면 맨 위에 그 사실만 알린다
         run: |
