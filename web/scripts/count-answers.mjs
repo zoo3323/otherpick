@@ -1,6 +1,7 @@
 // AI 답 원문에서 세어 본 것을 다시 확인한다. README 의 "데이터에서 찾은 것"과 /about/ 의 숫자가 여기서 나온다.
 //   1. 일본어 답 가운데 포장 색, 매장 안 자리를 알려준 답은 몇 편인가 (data/raw 가 있을 때만)
 //   2. 한국어로 물은 1~3위가 현지어 1~3위에도 있는가 (저장소만 받아도 된다)
+//   3. 현지어 1~3위에 든 한국 제품이 같은 주 한국어 1~3위에도 있는가 (저장소만 받아도 된다)
 // 사용: node scripts/count-answers.mjs
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -26,11 +27,18 @@ export function overlap(country) {
   return out;
 }
 
+/** 현지어 1~3위에 든 한국 제품. away 는 같은 주 한국어 1~3위에 그 브랜드가 없는 것. 브랜드는 한국어 이름의 첫 낱말로 본다. */
+export function koreanAbroad() {
+  return ['jp', 'us'].flatMap((country) => json(`src/data/${country}.json`).items.flatMap((i) => i.products.filter((p) => p.kr && p.rank).map((p) => ({ country, item: i.name, rank: p.rank, ko: p.ko, away: i.koLeaders?.length > 0 && !i.koLeaders.some((k) => k.includes(p.ko.split(' ')[0])) }))));
+}
+
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   for (const [id, tongue] of [['jp', '일본어'], ['us', '영어']]) {
     const o = overlap(id);
     console.log(`한국어 1~3위 ${o.asked}개 중 ${tongue} 1~3위에도 있는 것 ${o.near}개, 제품까지 같은 것 ${o.same.length}개 (${o.same.join(', ')}). 품목 ${o.items}개 중 ${o.none}개는 하나도 안 겹침`);
   }
+  const kr = koreanAbroad();
+  console.log(`현지어 1~3위에 든 한국 제품 ${kr.length}개 중 같은 주 한국어 1~3위에 그 브랜드가 없는 것 ${kr.filter((k) => k.away).length}개: ${kr.map((k) => `${k.ko}(${k.country} ${k.item} ${k.rank}위, 한국어 1~3위에 ${k.away ? '없음' : '있음'})`).join(', ')}`);
   const facts = json('content/jp/answer-facts.json');
   if (!fs.existsSync(new URL('../../data/raw/ja/', import.meta.url))) { console.log('data/raw 가 없어 답 원문은 세지 않음. 세어 둔 값은 content/jp/answer-facts.json'); process.exit(); }
   const { pickLatest, readInputs, validResponses } = await import('./build-data.mjs');

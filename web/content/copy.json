@@ -73,7 +73,7 @@
   "seo.home.title": "{country} 쇼핑 추천, {tongue}로 물은 결과",
   "seo.home.1": "진열대를 비추면 {tongue}로 AI에게 물어 추천받은 제품에 이름과 숫자를 표시합니다.",
   "seo.home.fact": "{tongue}로 물은 AI 답 {answers}편 중 포장 색을 알려준 답은 {color}편입니다.",
-  "seo.home.2": "{country} 매장에서 직원에게 보여줄 {tongue} 제품명을 크게 띄웁니다.",
+  "seo.home.2": "직원에게 보여줄 {tongue} 제품명을 크게 띄우고, 담아 둔 제품은 순위가 바뀌면 알려 줍니다.",
   "seo.notSurvey": "판매 순위나 현지인 설문이 아닙니다.",
   "seo.item.title": "{country} {item} 추천, {tongue}로 물은 결과",
   "seo.item.first": "{tongue}로 물었을 때 AI가 {item} 1위로 추천한 {name} 정보입니다.",
